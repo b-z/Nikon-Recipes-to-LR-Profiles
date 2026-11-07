@@ -11,7 +11,7 @@
 
 [Nikon Imaging Cloud](https://imagingcloud.nikon.com/) offers color recipes created by professional photographers. A recipe only changes the JPEGs your camera records; the RAW file stays as it is. If you edit RAW files, the only official way to use a recipe is Nikon's NX Studio, which does not fit the workflow of many photographers.
 
-This project recreates the recipes in **Lightroom and Photoshop Camera Raw**. Choose a recipe in the Profile Browser and set its strength with the **Amount** slider (0–200%). Exposure, white balance, curves and every other adjustment keep working as usual. The current release contains **236 recipes**, and in our tests most of them reproduce the colors of the original closely.
+This project recreates the recipes in **Lightroom and Photoshop Camera Raw**. Choose a recipe in the Profile Browser and set its strength with the **Amount** slider (0–200%). Exposure, white balance, curves and every other adjustment keep working as usual. Besides color, a recipe also sets sharpening and clarity; the profiles recreate only its color and tone ([details](#what-a-profile-includes)). The current release contains **236 recipes**, and in our tests most of them reproduce the colors of the original closely.
 
 [![KG200P1 on four test photographs. Top row: NX Studio. Bottom row: Lightroom with the converted profile.](docs/images/kg200p1-comparison.jpg)](https://nikon-recipes-to-lr-profiles.pages.dev/#KG200P1)
 
