@@ -1,7 +1,7 @@
 """Build the static gallery website from the template, the release manifests and an external image library.
 
 Output layout (deploy the whole directory, e.g. with Cloudflare Pages Direct Upload):
-  index.html, payment.js, _redirects, _headers
+  index.html, payment.js, insights.json, _redirects, _headers
   images/{nx,y9,y8}/<scene>_<recipe>.jpg   NX Studio, release 1.0 and release 0.2 previews
   images/{adobe,flex}/<scene>.jpg          base profiles without a recipe
   images/thumbs/<recipe>.jpg               list thumbnails
@@ -119,6 +119,10 @@ def main():
         raise ValueError("Unreplaced placeholder in the template")
     (out / "index.html").write_text(page, encoding="utf-8")
     shutil.copyfile(ROOT / "website/payment.js", out / "payment.js")
+    insights = json.loads((data / "insights.json").read_text(encoding="utf-8"))
+    if sorted(insights) != sorted(recipes):
+        raise ValueError("insights.json lists different recipes; rerun make_insights.py")
+    shutil.copyfile(data / "insights.json", out / "insights.json")
     # Addresses of the earlier gallery keep working.
     (out / "_redirects").write_text(
         "/docs/gallery.html / 301\n/docs/gallery / 301\n/gallery / 301\n/docs/* / 301\n", encoding="utf-8"

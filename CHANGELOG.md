@@ -8,6 +8,15 @@ Notable changes to the released profiles and tools. Profile releases are on the 
 - A dice button next to the previous/next arrows jumps to a random recipe (among the recipes the list currently shows).
 - The comparison source "Y8 · previous" is now called "Y8 · Adobe universal".
 
+## Unreleased
+
+### Website
+- **Color analysis** below the sample photos: tags such as "warm", "muted" or "orange lighter · blue darker", the recipe's tone curve, and a ring of 24 colors before and after the recipe, all measured from the profile relative to Camera Flexible Color. Black-and-white and selective-color recipes are recognized.
+- **Original recipe settings**, read from the NP3 file and checked against NX Studio: tone sliders or custom curve, saturation, Color Blender, Color Grading and detail settings.
+
+### Tools
+- `nikon_recipes_lr.np3.settings()` decodes a recipe's settings; `website/scripts/make_insights.py` writes `website/data/insights.json` for the website.
+
 ## 1.2.0 — 2026-10-23
 
 ### Profiles

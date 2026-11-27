@@ -140,6 +140,25 @@ main { min-width: 0; padding: 24px 32px 40px; }
 .subtle-link { font-size: 13px; color: var(--muted); text-decoration: underline; text-underline-offset: 3px; display: inline-flex; align-items: center; gap: 4px; }
 .subtle-link:hover { color: var(--link); }
 .subtle-link .icon { width: 13px; height: 13px; }
+.insights { border: 1px solid var(--line); border-radius: 8px; background: var(--panel); margin: 18px 0; }
+.insights > summary { cursor: pointer; list-style: none; padding: 9px 14px; font-weight: 600; font-size: 14px; display: flex; align-items: center; gap: 8px; }
+.insights > summary::-webkit-details-marker { display: none; }
+.insights > summary::before { content: "▸"; color: var(--muted); }
+.insights[open] > summary::before { content: "▾"; }
+.ins-body { padding: 0 14px 12px; }
+.ins-tags { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 8px; }
+.ins-tag { border: 1px solid var(--line); border-radius: 999px; padding: 1px 9px; font-size: 12px; color: var(--accent); }
+.ins-figs { display: grid; grid-template-columns: repeat(2, minmax(0, 220px)); gap: 18px; }
+.ins-fig svg { display: block; width: 100%; height: auto; }
+.ins-cap { color: var(--muted); font-size: 12px; text-align: center; margin-top: 2px; }
+.ins-settings { margin-top: 10px; border-top: 1px solid var(--line); padding-top: 8px; }
+.ins-settings > h3 { margin: 0; color: var(--muted); font-size: 13px; font-weight: 600; }
+.set-grid { display: grid; grid-template-columns: max-content 1fr; gap: 6px 14px; margin: 8px 0 0; font-size: 13px; align-items: center; }
+.set-grid dt { color: var(--muted); }
+.set-grid dd { margin: 0; display: flex; flex-wrap: wrap; gap: 4px 12px; align-items: center; }
+.set-v { font-variant-numeric: tabular-nums; }
+.dot { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 4px; vertical-align: -1px; border: 1px solid rgba(255,255,255,.25); }
+.set-note { color: var(--muted); font-size: 12px; }
 .actions { display: flex; flex-wrap: wrap; gap: 10px; margin: 0 0 18px; }
 .controls { display: grid; grid-template-columns: repeat(3, minmax(0, 220px)); gap: 12px; margin: 0 0 16px; }
 .controls label { font-size: 12px; color: var(--muted); }
@@ -203,6 +222,7 @@ footer.site p { margin: 0 0 8px; }
   .actions .button { flex: 1 1 auto; white-space: nowrap; }
   .labels { font-size: 11px; }
   .slider { height: 36px; }
+  .ins-figs { grid-template-columns: 1fr 1fr; gap: 10px; }
 }
 @media (max-width: 420px) { .brand-mark { display: none; } .brand { gap: 0; } .brand-long { display: none; } }
 @media (max-width: 360px) { .topbar { gap: 6px; } .brand { min-width: 0; } .brand .brand-text { font-size: 13px; overflow: hidden; text-overflow: ellipsis; } }
@@ -338,6 +358,10 @@ footer.site p { margin: 0 0 8px; }
     </div>
     <p class="mode-note" id="mode-note"></p>
     <div id="photos"></div>
+    <details class="insights" id="insights">
+      <summary><span data-i18n="insTitle">Color analysis</span></summary>
+      <div class="ins-body" id="ins-body"></div>
+    </details>
     <footer class="site">
       <p data-i18n-html="footerPhotos"></p>
       <p data-i18n-html="footerPreview"></p>
@@ -403,6 +427,15 @@ const STR = {
     srcNx: 'NX Studio original', srcAdobe: 'Adobe Standard (no recipe)', srcFlex: 'Camera Flexible Color (no recipe)', srcVersion: 'Our conversion {v}',
     ver10: 'Y9 · latest', ver02: 'Y8 · Adobe universal',
     scene9046: 'Landscape test 1', scene2849: 'Landscape test 2', scene2694: 'Banding test 1', scene2694note: 'out-of-focus transitions', scene5054: 'Banding test 2', scene5054note: 'smooth sky',
+    insTitle: 'Color analysis', insTone: 'Tone', insColor: 'Color: outer ring before, inner ring after', insSettings: 'Original recipe settings',
+    insToneHelp: 'Brightness before (horizontal) and after (vertical) along the gray scale; the dashed line means no change. The strip shows the grays after the recipe.',
+    insColorHelp: 'Outer ring: 24 colors as Camera Flexible Color renders them. Inner ring: the same colors after the recipe. The shape in the middle shows saturation: outside the dashed circle is more saturated, inside is more muted.',
+    insBasis: 'Measured from the profile, relative to Camera Flexible Color without a recipe.',
+    tag_warm: 'Warm', tag_cool: 'Cool', tag_magenta: 'Magenta tint', tag_green: 'Green tint', tag_vivid: 'Vivid', tag_muted: 'Muted', tag_split: 'Shadows {s} · highlights {h}', tag_contrasty: 'High contrast', tag_soft: 'Low contrast', tag_faded: 'Faded blacks', tag_bright: 'Bright', tag_dark: 'Dark', tag_mono: 'Black and white', tag_selective: 'Only {c} kept', tag_filter: '{hi} lighter · {lo} darker', tag_toned: '{c} toned',
+    hue_magenta: 'magenta', hue_red: 'red', hue_orange: 'orange', hue_yellow: 'yellow', 'hue_yellow-green': 'yellow-green', hue_green: 'green', hue_cyan: 'cyan', hue_blue: 'blue', hue_purple: 'purple',
+    setTone: 'Tone', setCurve: 'Custom tone curve', setContrast: 'Contrast', setHighlights: 'Highlights', setShadows: 'Shadows', setWhites: 'Whites', setBlacks: 'Blacks', setSaturation: 'Saturation',
+    setBlender: 'Color Blender', setBlenderHelp: 'hue / chroma / brightness', setUnchanged: 'unchanged', setGrading: 'Color Grading', setZone_shadows: 'Shadows', setZone_midtones: 'Mid-tones', setZone_highlights: 'Highlights', setBlending: 'Blending', setBalance: 'Balance',
+    setDetail: 'Detail', setSharpening: 'Sharpening', setMid: 'Mid-range sharpening', setClarity: 'Clarity', setDetailNote: 'not part of the profiles', setOtherBase: 'Built on another base Picture Control (monochrome); only detail and curve are shown.',
     sliderLabel: '{scene}: comparison divider', missingNx: 'No NX Studio reference for this scene.', favAdd: 'Add to favorites', favRemove: 'Remove from favorites', prev: 'Previous recipe', next: 'Next recipe', random: 'Random recipe',
     sponsorTitle: 'Support the project', sponsorText: 'This project is maintained in spare time. If the profiles are useful to you, a contribution helps keep it going. Sponsoring is entirely optional and does not affect how issues or pull requests are handled.', sponsorGithubNote: 'Card or PayPal', sponsorWechatNote: 'Scan with WeChat', loading: 'Loading…',
     footerPhotos: 'Photos © Zhou Bowei. Allowed only for testing and comparing this project; other uses need permission (<a href="' + LINKS.photoTerms + '">terms</a>).',
@@ -441,6 +474,15 @@ const STR = {
     srcNx: 'NX Studio 原版', srcAdobe: 'Adobe Standard（不套配方）', srcFlex: '相机 Flexible Color（不套配方）', srcVersion: '我们的转换 {v}',
     ver10: 'Y9 · 最新', ver02: 'Y8 · Adobe 通用版',
     scene9046: '风景测试 1', scene2849: '风景测试 2', scene2694: '断层测试 1', scene2694note: '焦外过渡', scene5054: '断层测试 2', scene5054note: '平滑天空',
+    insTitle: '色彩分析', insTone: '影调', insColor: '色彩：外圈原样，内圈配方后', insSettings: '原配方设置',
+    insToneHelp: '横轴是原始亮度，纵轴是配方后的亮度；虚线表示不变。下方色带是灰阶经过配方后的颜色。',
+    insColorHelp: '外圈是 24 种颜色在「相机 Flexible Color」下的样子，内圈是同样的颜色经过配方后的样子。中间的形状表示饱和度：超出虚线圆的方向更饱和，缩进去的方向更淡。',
+    insBasis: '由配置文件测量，相对于不套配方的「相机 Flexible Color」。',
+    tag_warm: '偏暖', tag_cool: '偏冷', tag_magenta: '偏品红', tag_green: '偏绿', tag_vivid: '高饱和', tag_muted: '低饱和', tag_split: '暗部{s} · 高光{h}', tag_contrasty: '高对比', tag_soft: '低对比', tag_faded: '褪色黑位', tag_bright: '明亮', tag_dark: '偏暗', tag_mono: '黑白', tag_selective: '局部保色·留{c}', tag_filter: '{hi}亮 · {lo}暗', tag_toned: '偏{c}调',
+    hue_magenta: '品红', hue_red: '红', hue_orange: '橙', hue_yellow: '黄', 'hue_yellow-green': '黄绿', hue_green: '绿', hue_cyan: '青', hue_blue: '蓝', hue_purple: '紫',
+    setTone: '影调', setCurve: '自定义色调曲线', setContrast: '对比度', setHighlights: '亮部', setShadows: '阴影', setWhites: '白电平', setBlacks: '黑电平', setSaturation: '饱和度',
+    setBlender: '颜色混合器', setBlenderHelp: '色相 / 色度 / 亮度', setUnchanged: '未调整', setGrading: '颜色分级', setZone_shadows: '阴影', setZone_midtones: '中间调', setZone_highlights: '亮部', setBlending: '混合', setBalance: '平衡',
+    setDetail: '细节', setSharpening: '锐化', setMid: '中等锐化', setClarity: '清晰度', setDetailNote: '配置文件不复刻这些', setOtherBase: '这款配方基于其他优化校准（单色），只显示细节和曲线。',
     sliderLabel: '{scene}：对比分界线', missingNx: '这个场景没有 NX Studio 参照图。', favAdd: '加入收藏', favRemove: '取消收藏', prev: '上一款', next: '下一款', random: '随机一款',
     sponsorTitle: '支持这个项目', sponsorText: '这个项目是在业余时间维护的。如果这些配置文件对你有帮助，欢迎赞助支持。赞助完全自愿，不会影响 Issue 和 Pull Request 的处理。', sponsorGithubNote: '信用卡或 PayPal', sponsorWechatNote: '微信扫码赞赏', loading: '载入中…',
     footerPhotos: '照片 © Zhou Bowei。仅限本项目的测试与对比使用，其他用途需另行许可（<a href="' + LINKS.photoTerms + '">条款</a>）。',
@@ -479,6 +521,15 @@ const STR = {
     srcNx: 'NX Studio オリジナル', srcAdobe: 'Adobe Standard（レシピなし）', srcFlex: 'Camera Flexible Color（レシピなし）', srcVersion: '私たちの変換 {v}',
     ver10: 'Y9 · 最新', ver02: 'Y8 · Adobe 汎用版',
     scene9046: '風景テスト 1', scene2849: '風景テスト 2', scene2694: '段差テスト 1', scene2694note: 'ボケの階調', scene5054: '段差テスト 2', scene5054note: '滑らかな空',
+    insTitle: '色の分析', insTone: '階調', insColor: '色：外側が元、内側がレシピ後', insSettings: '元のレシピの設定',
+    insToneHelp: '横軸が元の明るさ、縦軸がレシピ後の明るさです。破線は変化なし。下の帯はグレースケールがレシピ後にどうなるかを示します。',
+    insColorHelp: '外側の輪は Camera Flexible Color での 24 色、内側は同じ色のレシピ後です。中央の形は彩度を表し、破線の円より外は鮮やかに、内側は控えめになります。',
+    insBasis: 'プロファイルから測定。レシピなしの Camera Flexible Color との比較です。',
+    tag_warm: '暖色寄り', tag_cool: '寒色寄り', tag_magenta: 'マゼンタ寄り', tag_green: 'グリーン寄り', tag_vivid: '高彩度', tag_muted: '低彩度', tag_split: 'シャドー{s}・ハイライト{h}', tag_contrasty: 'ハイコントラスト', tag_soft: 'ローコントラスト', tag_faded: '黒浮き', tag_bright: '明るめ', tag_dark: '暗め', tag_mono: 'モノクロ', tag_selective: 'パートカラー（{c}）', tag_filter: '{hi}明るく・{lo}暗く', tag_toned: '{c}調',
+    hue_magenta: 'マゼンタ', hue_red: '赤', hue_orange: 'オレンジ', hue_yellow: '黄', 'hue_yellow-green': '黄緑', hue_green: '緑', hue_cyan: 'シアン', hue_blue: '青', hue_purple: '紫',
+    setTone: '階調', setCurve: 'カスタムトーンカーブ', setContrast: 'コントラスト', setHighlights: 'ハイライト', setShadows: 'シャドー', setWhites: '白レベル', setBlacks: '黒レベル', setSaturation: '彩度',
+    setBlender: 'カラーブレンダー', setBlenderHelp: '色相 / 彩度 / 明るさ', setUnchanged: '変更なし', setGrading: 'カラーグレーディング', setZone_shadows: 'シャドー', setZone_midtones: '中間調', setZone_highlights: 'ハイライト', setBlending: 'ブレンド', setBalance: 'バランス',
+    setDetail: 'ディテール', setSharpening: '輪郭強調', setMid: 'ミドルレンジシャープ', setClarity: '明瞭度', setDetailNote: 'プロファイルでは再現しません', setOtherBase: 'このレシピは別のベース（モノクロ）なので、ディテールとカーブだけを表示します。',
     sliderLabel: '{scene}：比較の境界線', missingNx: 'このシーンの NX Studio 参照画像はありません。', favAdd: 'お気に入りに追加', favRemove: 'お気に入りから削除', prev: '前のレシピ', next: '次のレシピ', random: 'ランダムなレシピ',
     sponsorTitle: 'プロジェクトを支援', sponsorText: 'このプロジェクトは空き時間に保守しています。プロファイルが役に立ったら、支援していただけるとうれしいです。支援は任意で、Issue やプルリクエストの扱いには影響しません。', sponsorGithubNote: 'カードまたは PayPal', sponsorWechatNote: 'WeChat でスキャン', loading: '読み込み中…',
     footerPhotos: '写真 © Zhou Bowei。本プロジェクトのテストと比較にのみ使用できます。その他の利用には許可が必要です（<a href="' + LINKS.photoTerms + '">条件</a>）。',
@@ -692,6 +743,97 @@ function scoreChip(label, value, levels, help) {
   return el('span', { class: 'chip lvl-' + color, title: help, tabindex: '0' },
     el('span', { class: 'dot', 'aria-hidden': 'true' }), label, el('span', { class: 'level', text: t(word) }), el('span', { class: 'num', text: value.toFixed(2) }));
 }
+/* ---------- color analysis ---------- */
+let insights = null, insightsLoading = null;
+function loadInsights() {
+  if (!insightsLoading) insightsLoading = fetch('insights.json').then(r => r.json()).then(d => { insights = d; renderInsights(); }).catch(() => {});
+  return insightsLoading;
+}
+const SVGNS = 'http://www.w3.org/2000/svg';
+function svgEl(tag, attrs = {}, parent) { const n = document.createElementNS(SVGNS, tag); for (const k in attrs) n.setAttribute(k, attrs[k]); if (parent) parent.append(n); return n; }
+function tagText(tg) {
+  const vars = {};
+  for (const k of ['s', 'h', 'c', 'hi', 'lo']) if (tg[k]) vars[k] = t('hue_' + tg[k]);
+  return t('tag_' + tg.k, vars);
+}
+function toneFigure(tone) {
+  const W = 200, H = 160, s = svgEl('svg', { viewBox: `0 0 ${W} ${H + 18}`, role: 'img', 'aria-label': t('insTone') });
+  const X = x => 4 + x / 100 * (W - 8), Y = y => H - 4 - y / 100 * (H - 8);
+  for (const g of [25, 50, 75]) { svgEl('line', { x1: X(g), y1: Y(0), x2: X(g), y2: Y(100), stroke: 'var(--line)' }, s); svgEl('line', { x1: X(0), y1: Y(g), x2: X(100), y2: Y(g), stroke: 'var(--line)' }, s); }
+  svgEl('line', { x1: X(0), y1: Y(0), x2: X(100), y2: Y(100), stroke: '#6b767c', 'stroke-dasharray': '3 3' }, s);
+  svgEl('polyline', { points: tone.x.map((x, i) => X(x) + ',' + Y(tone.y[i])).join(' '), fill: 'none', stroke: 'var(--text)', 'stroke-width': 2, 'stroke-linejoin': 'round' }, s);
+  const w = (W - 8) / tone.out.length;
+  tone.out.forEach((c, i) => svgEl('rect', { x: 4 + i * w, y: H + 6, width: w + .4, height: 10, fill: '#' + c }, s));
+  svgEl('title', {}, s).textContent = t('insToneHelp');
+  return s;
+}
+function ringFigure(f) {
+  const S = 200, c = S / 2, r = f.ring, n = r.inp.length, R1 = 96, R2 = 77, R3 = 58;
+  const s = svgEl('svg', { viewBox: `0 0 ${S} ${S}`, role: 'img', 'aria-label': t('insColor') });
+  const arc = (i, ro, ri, fill) => {
+    const a0 = (i * 360 / n - 7.5) * Math.PI / 180, a1 = (i * 360 / n + 7.5) * Math.PI / 180, p = (a, R) => [c + R * Math.cos(a), c - R * Math.sin(a)];
+    const [x0, y0] = p(a0, ro), [x1, y1] = p(a1, ro), [x2, y2] = p(a1, ri), [x3, y3] = p(a0, ri);
+    svgEl('path', { d: `M${x0},${y0}A${ro},${ro} 0 0 0 ${x1},${y1}L${x2},${y2}A${ri},${ri} 0 0 1 ${x3},${y3}Z`, fill: '#' + fill, stroke: 'var(--panel)', 'stroke-width': .6 }, s);
+  };
+  for (let i = 0; i < n; i++) { arc(i, R1, R2 + 2, r.inp[i]); arc(i, R2, R3, r.out[i]); }
+  if (f.kind !== 'mono') {
+    const k = 34 / 38, lim = R3 - 4;
+    const pts = r.ab.map(([a, b]) => { let x = a * k, y = b * k; const m = Math.hypot(x, y); if (m > lim) { x *= lim / m; y *= lim / m; } return [c + x, c - y]; });
+    svgEl('circle', { cx: c, cy: c, r: 34, fill: 'none', stroke: '#6b767c', 'stroke-dasharray': '3 3' }, s);
+    svgEl('polygon', { points: pts.map(p => p.join(',')).join(' '), fill: 'rgba(237,240,241,.08)', stroke: 'var(--text)', 'stroke-width': 1.4, 'stroke-linejoin': 'round' }, s);
+    pts.forEach((p, i) => svgEl('circle', { cx: p[0], cy: p[1], r: 2.6, fill: '#' + r.out[i], stroke: 'var(--panel)', 'stroke-width': .6 }, s));
+  }
+  svgEl('title', {}, s).textContent = t('insColorHelp');
+  return s;
+}
+function curveFigure(curve) {
+  const W = 120, H = 80, s = svgEl('svg', { viewBox: `0 0 ${W} ${H}`, width: W, height: H });
+  svgEl('rect', { x: .5, y: .5, width: W - 1, height: H - 1, fill: 'none', stroke: 'var(--line)' }, s);
+  svgEl('line', { x1: 0, y1: H, x2: W, y2: 0, stroke: '#6b767c', 'stroke-dasharray': '3 3' }, s);
+  svgEl('polyline', { points: curve.map((v, i) => (i / (curve.length - 1) * W) + ',' + (H - v * H)).join(' '), fill: 'none', stroke: 'var(--text)', 'stroke-width': 1.6 }, s);
+  return s;
+}
+const signed = (v, digits = 0) => (v > 0 ? '+' : v < 0 ? '−' : '') + Math.abs(v).toFixed(digits);
+const BLENDER_HEX = { red: '#e33', orange: '#f80', yellow: '#fd2', green: '#2c3', cyan: '#2dd', blue: '#25f', purple: '#93f', magenta: '#e3c' };
+function settingsList(s) {
+  const dl = el('dl', { class: 'set-grid' });
+  const row = (label, ...items) => dl.append(el('dt', { text: label }), el('dd', {}, ...items));
+  const v = (label, value, digits) => el('span', {}, label + ' ', el('span', { class: 'set-v', text: signed(value, digits) }));
+  if (!s.flexible_color) dl.append(el('dt', {}), el('dd', { class: 'set-note', text: t('setOtherBase') }));
+  if (s.curve) row(t('setTone'), curveFigure(s.curve), el('span', { class: 'set-note', text: t('setCurve') }));
+  else if (s.tone) row(t('setTone'), ...['contrast', 'highlights', 'shadows', 'whites', 'blacks'].filter(k => s.tone[k] !== null).map(k => v(t('set' + k[0].toUpperCase() + k.slice(1)), s.tone[k])));
+  if (s.saturation !== null) row(t('setSaturation'), el('span', { class: 'set-v', text: signed(s.saturation) }));
+  if (s.blender) {
+    const changed = s.blender.filter(b => b.hue || b.saturation || b.brightness);
+    row(t('setBlender'), ...(changed.length ? changed.map(b => el('span', { title: t('setBlenderHelp') }, el('span', { class: 'dot', style: 'background:' + BLENDER_HEX[b.color] }),
+      el('span', { class: 'set-v', text: [b.hue, b.saturation, b.brightness].map(x => signed(x)).join(' / ') }))) : [el('span', { class: 'set-note', text: t('setUnchanged') })]));
+  }
+  if (s.grading) {
+    const g = s.grading, used = g.zones.filter(z => z.saturation || z.brightness);
+    row(t('setGrading'), ...(used.length ? g.zones.map(z => el('span', {}, el('span', { class: 'dot', style: `background:hsl(${z.hue} 75% 55%)` }),
+      t('setZone_' + z.zone) + ' ', el('span', { class: 'set-v', text: `${z.hue}° ${z.saturation} ${signed(z.brightness)}` }))).concat(
+      [el('span', { class: 'set-note', text: `${t('setBlending')} ${g.blending} · ${t('setBalance')} ${signed(g.balance)}` })]) : [el('span', { class: 'set-note', text: t('setUnchanged') })]));
+  }
+  const detail = [['setSharpening', s.sharpening], ['setMid', s.mid_range_sharpening], ['setClarity', s.clarity]].filter(([, x]) => x !== null);
+  if (detail.length) row(t('setDetail'), ...detail.map(([k, x]) => v(t(k), x, 2)), el('span', { class: 'set-note', text: '(' + t('setDetailNote') + ')' }));
+  return dl;
+}
+function renderInsights() {
+  const box = $('#insights'), body = $('#ins-body');
+  if (!box.open) return;
+  if (!insights) { loadInsights(); return; }
+  const d = insights[selected];
+  if (!d) { body.replaceChildren(); return; }
+  const f = d.flavor;
+  const details = el('section', { class: 'ins-settings' }, el('h3', { text: t('insSettings') }), settingsList(d.settings));
+  body.replaceChildren(
+    el('div', { class: 'ins-tags' }, ...f.tags.map(tg => el('span', { class: 'ins-tag', text: tagText(tg) }))),
+    el('div', { class: 'ins-figs' },
+      el('div', { class: 'ins-fig' }, toneFigure(f.tone), el('div', { class: 'ins-cap', text: t('insTone'), title: t('insToneHelp') })),
+      el('div', { class: 'ins-fig' }, ringFigure(f), el('div', { class: 'ins-cap', text: t('insColor'), title: t('insColorHelp') }))),
+    details);
+  body.title = t('insBasis');
+}
 function show() {
   const r = data.find(x => x.recipe === selected) || data[0];
   const v = currentVersion(), m = metrics(r.recipe), f = files.get(r.recipe);
@@ -711,6 +853,7 @@ function show() {
   np3.replaceChildren(svgIcon(ICON_DOWNLOAD), t('downloadNp3'));
   $('#mode-note').textContent = t(modeSel.value === 'blink' ? 'modeNoteBlink' : 'modeNoteSlider');
   $('#photos').replaceChildren(...SCENES.map(s => sceneCard(s, r)));
+  renderInsights();
   startComparison();
 }
 function select(recipe, fromList) {
@@ -853,6 +996,8 @@ document.addEventListener('keydown', e => {
 window.addEventListener('hashchange', () => { const r = decodeURIComponent(location.hash.slice(1)); if (recipeIds.has(r) && r !== selected) select(r, false); });
 window.addEventListener('storage', e => { if (e.key === favoritesKey) { favorites = new Set((store.get(favoritesKey, []) || []).filter(id => recipeIds.has(id))); renderList(); } });
 
+$('#insights').open = store.get('nrlr-insights-open', true);
+$('#insights').ontoggle = () => { store.set('nrlr-insights-open', $('#insights').open); renderInsights(); };
 applyStatic();
 renderList();
 show();
