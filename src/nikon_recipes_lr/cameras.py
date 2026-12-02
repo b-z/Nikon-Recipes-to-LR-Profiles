@@ -61,8 +61,12 @@ def profile_uuid(camera, recipe):
 
 
 def short_group(group):
-    """A recipe's creator group as one short Profile Browser group: "ThirdParty/MGA/Nikon B&W Recipes" -> "MGA B&W Recipes"."""
-    group = re.sub(r"^(Nikon Recipes LR[^/]*/)?(ThirdParty/)?", "", group)
+    """A recipe's creator group as one short Profile Browser group: "ThirdParty/MGA/Nikon B&W Recipes" -> "MGA B&W Recipes".
+
+    Groups that already carry this project's prefix ("NRLR Y9 - Andy Smith", written by
+    build_release_profiles.py) keep only the creator part, so relabelling never doubles the prefix.
+    """
+    group = re.sub(r"^(NRLR \S+ - |Nikon Recipes LR[^/]*/)?(ThirdParty/)?", "", group)
     return group.replace("MGA/Nikon ", "MGA ").replace("/", " ")
 
 

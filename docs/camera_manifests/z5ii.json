@@ -28,7 +28,40 @@
       "face_jump_max": 1.0926453152895739,
       "face_jump_rms": 0.14043374051880822
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
+  },
+  {
+    "recipe": "400VC",
+    "display": "400VC",
+    "author": "Andy Smith",
+    "group": "ThirdParty/Andy Smith",
+    "picture_control": "400VC v7",
+    "file": "NikonRecipes_400VC.xmp",
+    "uuid": "A53883AFBCDD5449A3683F92BDB7F1E4",
+    "sha256": "c8344f342955cfa8bd055b2456225144d61ee15d6bf684cecabb2ada1173a8d7",
+    "source_table_id": "EBD1814CBC1ECAE4F2F4EB02FB7A635D",
+    "base": "Camera Flexible Color",
+    "camera": "Nikon Z 5 2",
+    "kit": "z5ii",
+    "fit": {
+      "mean": 0.4625406388628138,
+      "median": 0.3455730370888833,
+      "p95": 1.2449938290592648,
+      "sample_count": 21055,
+      "heldout": {
+        "count": 2063,
+        "mean": 0.4906183114704754,
+        "p95": 1.3006004199323147
+      }
+    },
+    "banding": {
+      "face_jump_p99": 0.371224940044841,
+      "face_jump_max": 0.6603965295818485,
+      "face_jump_rms": 0.11290510476703963
+    },
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes/tree/e3b71fb",
+    "added": "1.3.0"
   },
   {
     "recipe": "A-X+rossandhisjpegs",
@@ -59,7 +92,8 @@
       "face_jump_max": 0.7103430160224117,
       "face_jump_rms": 0.07291368436622016
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "AgU100",
@@ -90,7 +124,168 @@
       "face_jump_max": 0.6694341016148099,
       "face_jump_rms": 0.10568826800115891
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
+  },
+  {
+    "recipe": "Agfa-Optima-4",
+    "display": "Agfa Optima",
+    "author": "SerbanJPG",
+    "group": "ThirdParty/SerbanJPG",
+    "picture_control": "Agfa Optima",
+    "file": "NikonRecipes_Agfa-Optima-4.xmp",
+    "uuid": "3AF4A5CD3F895D29965461D0B3A3CDEB",
+    "sha256": "3ee69316c33352c475b8a5cacb28fc0ff2063129c28a6c54d9d4ff12480c303b",
+    "source_table_id": "200436930EB769CFA352BA9D71A4930D",
+    "base": "Camera Flexible Color",
+    "camera": "Nikon Z 5 2",
+    "kit": "z5ii",
+    "fit": {
+      "mean": 0.5413668147202493,
+      "median": 0.4205885727765326,
+      "p95": 1.357137337736747,
+      "sample_count": 21109,
+      "heldout": {
+        "count": 2086,
+        "mean": 0.5614043864064663,
+        "p95": 1.4030011387956942
+      }
+    },
+    "banding": {
+      "face_jump_p99": 0.44620992651423524,
+      "face_jump_max": 0.9435340294174882,
+      "face_jump_rms": 0.142680657720046
+    },
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes/tree/e3b71fb",
+    "added": "1.3.0"
+  },
+  {
+    "recipe": "Agfa-RSX-II-1",
+    "display": "Agfa RSX II",
+    "author": "SerbanJPG",
+    "group": "ThirdParty/SerbanJPG",
+    "picture_control": "Agfa RSX II",
+    "file": "NikonRecipes_Agfa-RSX-II-1.xmp",
+    "uuid": "007C7C8E2B7B5D47AC13A40C4BE81577",
+    "sha256": "30f50b803e27b592c54ebce08c83d56337908720ef8ea9f0082bb452544b595d",
+    "source_table_id": "58540328C776F494CE837A52DE1A9761",
+    "base": "Camera Flexible Color",
+    "camera": "Nikon Z 5 2",
+    "kit": "z5ii",
+    "fit": {
+      "mean": 0.777610858639612,
+      "median": 0.587098666880626,
+      "p95": 1.8754206009555872,
+      "sample_count": 17450,
+      "heldout": {
+        "count": 1768,
+        "mean": 0.7850669629208011,
+        "p95": 1.8561353755910523
+      }
+    },
+    "banding": {
+      "face_jump_p99": 0.42773942473101756,
+      "face_jump_max": 0.7449501104539207,
+      "face_jump_rms": 0.13471685790103904
+    },
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes/tree/e3b71fb",
+    "added": "1.3.0"
+  },
+  {
+    "recipe": "Agfa-Ultra",
+    "display": "Agfa Ultra",
+    "author": "SerbanJPG",
+    "group": "ThirdParty/SerbanJPG",
+    "picture_control": "Agfa Ultra",
+    "file": "NikonRecipes_Agfa-Ultra.xmp",
+    "uuid": "68A29D65EC835C3CB93A68765B7FFF72",
+    "sha256": "a1a21c9f5be629c09b4457b9aed9919cc494d578af13e89d4d26b4ddcf0c43cb",
+    "source_table_id": "7696B58B8E7E9422CC17B531600445E6",
+    "base": "Camera Flexible Color",
+    "camera": "Nikon Z 5 2",
+    "kit": "z5ii",
+    "fit": {
+      "mean": 0.7228862271627672,
+      "median": 0.5664509424623948,
+      "p95": 1.7774888681203633,
+      "sample_count": 18625,
+      "heldout": {
+        "count": 1844,
+        "mean": 0.7271814121653419,
+        "p95": 1.7631253077648439
+      }
+    },
+    "banding": {
+      "face_jump_p99": 0.5224864942583626,
+      "face_jump_max": 1.063477396770572,
+      "face_jump_rms": 0.1691787342752816
+    },
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes/tree/e3b71fb",
+    "added": "1.3.0"
+  },
+  {
+    "recipe": "Agfa-XPS-160-4",
+    "display": "Agfa XPS 160",
+    "author": "SerbanJPG",
+    "group": "ThirdParty/SerbanJPG",
+    "picture_control": "Agfa XPS 160",
+    "file": "NikonRecipes_Agfa-XPS-160-4.xmp",
+    "uuid": "44D7EE595DB3582487F9D44DC0C5587E",
+    "sha256": "e6ddea8329749af5ace6aad21469510585a41419191c6f21b868fb240859a280",
+    "source_table_id": "04B2A2F04E164935F437D94143F153F3",
+    "base": "Camera Flexible Color",
+    "camera": "Nikon Z 5 2",
+    "kit": "z5ii",
+    "fit": {
+      "mean": 0.41924560748109413,
+      "median": 0.31117540951307265,
+      "p95": 1.1073108491564285,
+      "sample_count": 23074,
+      "heldout": {
+        "count": 2273,
+        "mean": 0.43505578508813736,
+        "p95": 1.2194591362903218
+      }
+    },
+    "banding": {
+      "face_jump_p99": 0.28426309020065516,
+      "face_jump_max": 0.5642500573438365,
+      "face_jump_rms": 0.0936778762125789
+    },
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes/tree/e3b71fb",
+    "added": "1.3.0"
+  },
+  {
+    "recipe": "Agfachrome-Expired",
+    "display": "Agfachrome Expired",
+    "author": "SerbanJPG",
+    "group": "ThirdParty/SerbanJPG",
+    "picture_control": "Agfachrome Expired",
+    "file": "NikonRecipes_Agfachrome-Expired.xmp",
+    "uuid": "66ABA6D5880455A792B2302D57CA086F",
+    "sha256": "91bd7fa764539335a7a955df2fad7df14c632c86904105c26b5e35e6a7480bb9",
+    "source_table_id": "DFB2D1CA65C2B3F130E02E461028BE3B",
+    "base": "Camera Flexible Color",
+    "camera": "Nikon Z 5 2",
+    "kit": "z5ii",
+    "fit": {
+      "mean": 0.5440050535477893,
+      "median": 0.4313626494485014,
+      "p95": 1.3996438625584895,
+      "sample_count": 18323,
+      "heldout": {
+        "count": 1814,
+        "mean": 0.5555582077747669,
+        "p95": 1.3617562907194223
+      }
+    },
+    "banding": {
+      "face_jump_p99": 0.42258418163709377,
+      "face_jump_max": 0.6906392065156174,
+      "face_jump_rms": 0.1260904329941808
+    },
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes/tree/e3b71fb",
+    "added": "1.3.0"
   },
   {
     "recipe": "AirGreen_Gunji",
@@ -121,7 +316,8 @@
       "face_jump_max": 1.599897563973298,
       "face_jump_rms": 0.23244071876234337
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "ArmitageEktar100",
@@ -152,7 +348,8 @@
       "face_jump_max": 0.5295082899456691,
       "face_jump_rms": 0.1032572345978232
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "ArmitageKGold200",
@@ -183,7 +380,8 @@
       "face_jump_max": 0.4410793134888581,
       "face_jump_rms": 0.06247176898921528
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "ArmitageKPortra800",
@@ -214,7 +412,8 @@
       "face_jump_max": 1.0323870301459779,
       "face_jump_rms": 0.13901183621275076
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "ArmitageProvia100F",
@@ -245,7 +444,8 @@
       "face_jump_max": 0.8411122136567636,
       "face_jump_rms": 0.1261602427160451
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "ArmitageWarmAutumn",
@@ -276,7 +476,8 @@
       "face_jump_max": 0.6164453372782875,
       "face_jump_rms": 0.08650473324487455
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "At_Dusk_Woo",
@@ -307,7 +508,8 @@
       "face_jump_max": 0.6041424243495451,
       "face_jump_rms": 0.11603508119551316
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "B-7+rossandhisjpegs",
@@ -338,7 +540,8 @@
       "face_jump_max": 0.6418861105070525,
       "face_jump_rms": 0.12430213424982592
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "BleachBlue_Aparupa",
@@ -369,7 +572,8 @@
       "face_jump_max": 0.8499138951752814,
       "face_jump_rms": 0.10093281070916235
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "BleachBypass_01a",
@@ -400,7 +604,8 @@
       "face_jump_max": 0.39640056425242964,
       "face_jump_rms": 0.04628870636011547
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "BlueHour_Luna",
@@ -431,7 +636,8 @@
       "face_jump_max": 0.6189375988191235,
       "face_jump_rms": 0.07682686020837179
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "BlueM_LUIZCLAS",
@@ -462,7 +668,8 @@
       "face_jump_max": 0.6668490493730486,
       "face_jump_rms": 0.09609989334743262
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "Bluegrain_jyota",
@@ -493,7 +700,8 @@
       "face_jump_max": 0.754290432271719,
       "face_jump_rms": 0.10480016853825598
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "BohoLook_EmilieH",
@@ -524,7 +732,8 @@
       "face_jump_max": 1.0160248065112905,
       "face_jump_rms": 0.12730564795975852
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "BritFilmBW_Vincent",
@@ -555,7 +764,8 @@
       "face_jump_max": 0.7903625274211993,
       "face_jump_rms": 0.04475391939370975
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "CINENigRed_Fuji",
@@ -586,7 +796,8 @@
       "face_jump_max": 0.5349986579170407,
       "face_jump_rms": 0.08522877342048972
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "CRYSClear_Eisuke",
@@ -617,7 +828,8 @@
       "face_jump_max": 0.7857776187905074,
       "face_jump_rms": 0.11473288021368298
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "CUBANO",
@@ -648,7 +860,8 @@
       "face_jump_max": 1.0744181661399206,
       "face_jump_rms": 0.1352236527330396
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "CafeCat_yw",
@@ -679,7 +892,8 @@
       "face_jump_max": 0.48479911542912657,
       "face_jump_rms": 0.049668348066679885
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "CallItLove_Faloo_Mi",
@@ -710,7 +924,8 @@
       "face_jump_max": 0.8150446869740422,
       "face_jump_rms": 0.07990388435808869
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "CalmBreeze_Dondre",
@@ -741,7 +956,8 @@
       "face_jump_max": 0.5329751571350607,
       "face_jump_rms": 0.06083542498819816
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "Catgrain_yw",
@@ -772,7 +988,40 @@
       "face_jump_max": 0.48479911542912657,
       "face_jump_rms": 0.049668348066679885
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
+  },
+  {
+    "recipe": "Chromia",
+    "display": "Chromia",
+    "author": "Blair Maynes",
+    "group": "ThirdParty/Blair Maynes",
+    "picture_control": "Chromia",
+    "file": "NikonRecipes_Chromia.xmp",
+    "uuid": "551079E60E8758458ECC5FB141301F84",
+    "sha256": "c8c2848b3d9b4a7f1085403701159b9f8e41f58611dde12e3eb0fc92e8109bc3",
+    "source_table_id": "E2B5400948ADF15C823B516D4DDAFA60",
+    "base": "Camera Flexible Color",
+    "camera": "Nikon Z 5 2",
+    "kit": "z5ii",
+    "fit": {
+      "mean": 0.4757674222059824,
+      "median": 0.3868466713888655,
+      "p95": 1.154308927657606,
+      "sample_count": 18955,
+      "heldout": {
+        "count": 1871,
+        "mean": 0.5007935488358599,
+        "p95": 1.2073742671688248
+      }
+    },
+    "banding": {
+      "face_jump_p99": 0.37516211621004564,
+      "face_jump_max": 0.6666923319941523,
+      "face_jump_rms": 0.11496046423676776
+    },
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes/tree/e3b71fb",
+    "added": "1.3.0"
   },
   {
     "recipe": "CineAchromic",
@@ -803,7 +1052,8 @@
       "face_jump_max": 0.6349663638031933,
       "face_jump_rms": 0.0395036132203667
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "CineBias-BB",
@@ -834,7 +1084,8 @@
       "face_jump_max": 0.37391881585348374,
       "face_jump_rms": 0.04979443981066591
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "CineBias-C",
@@ -865,7 +1116,8 @@
       "face_jump_max": 0.48927049147186624,
       "face_jump_rms": 0.09190039265889274
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "CineBias-CC",
@@ -896,7 +1148,8 @@
       "face_jump_max": 0.6670025430050608,
       "face_jump_rms": 0.08842747178763605
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "CineBias-T",
@@ -927,7 +1180,8 @@
       "face_jump_max": 0.33672038811116395,
       "face_jump_rms": 0.052918422628895845
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "CineBias-TC",
@@ -958,7 +1212,8 @@
       "face_jump_max": 0.42008151604457966,
       "face_jump_rms": 0.084552765599867
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "CineBias-WC",
@@ -989,7 +1244,8 @@
       "face_jump_max": 0.6670025430050608,
       "face_jump_rms": 0.08842747178763605
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "CineBiasOffset",
@@ -1020,7 +1276,8 @@
       "face_jump_max": 0.4097119741054434,
       "face_jump_rms": 0.05752362096941762
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "CineBias_RED",
@@ -1051,7 +1308,8 @@
       "face_jump_max": 0.48479911542912657,
       "face_jump_rms": 0.049668348066679885
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "CineBlue_BrandonW",
@@ -1082,7 +1340,8 @@
       "face_jump_max": 0.7737384788261027,
       "face_jump_rms": 0.13799707614864087
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "CineM_LUIZCLAS",
@@ -1113,7 +1372,72 @@
       "face_jump_max": 0.5637168333387653,
       "face_jump_rms": 0.0639895123218934
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
+  },
+  {
+    "recipe": "Cinematic-Film-250D-1",
+    "display": "Cinematic Film 250D",
+    "author": "SerbanJPG",
+    "group": "ThirdParty/SerbanJPG",
+    "picture_control": "Cinematic Film 250D",
+    "file": "NikonRecipes_Cinematic-Film-250D-1.xmp",
+    "uuid": "4DA8B60B4E935DBCA42DBFD47E55486D",
+    "sha256": "cdd0dcf7b86d269ec330e3575f4dbe2a826c0cc937722ce8663a54dcfed08f5c",
+    "source_table_id": "F51B8F40F6CA02FAC1DABBB9491DDDDF",
+    "base": "Camera Flexible Color",
+    "camera": "Nikon Z 5 2",
+    "kit": "z5ii",
+    "fit": {
+      "mean": 0.45073124095512246,
+      "median": 0.35295262382769754,
+      "p95": 1.1192505558371282,
+      "sample_count": 23304,
+      "heldout": {
+        "count": 2295,
+        "mean": 0.47356663695553136,
+        "p95": 1.1563942413161556
+      }
+    },
+    "banding": {
+      "face_jump_p99": 0.2995831711777057,
+      "face_jump_max": 0.7077657467804697,
+      "face_jump_rms": 0.08994187141261717
+    },
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes/tree/e3b71fb",
+    "added": "1.3.0"
+  },
+  {
+    "recipe": "Civic",
+    "display": "Civic",
+    "author": "Blair Maynes",
+    "group": "ThirdParty/Blair Maynes",
+    "picture_control": "Civic",
+    "file": "NikonRecipes_Civic.xmp",
+    "uuid": "1DCEFD5E061051679988EE7C337FC154",
+    "sha256": "42f55d88f0283d5fb6f4a9cb70df7f2582372fda24cc319fe442f0250ef2fd55",
+    "source_table_id": "B2BE6D223A77EFC335014386A74FB717",
+    "base": "Camera Flexible Color",
+    "camera": "Nikon Z 5 2",
+    "kit": "z5ii",
+    "fit": {
+      "mean": 0.4137920152009961,
+      "median": 0.33680234097898887,
+      "p95": 1.0087774557119022,
+      "sample_count": 21708,
+      "heldout": {
+        "count": 2117,
+        "mean": 0.44294473252026206,
+        "p95": 1.1362602447206245
+      }
+    },
+    "banding": {
+      "face_jump_p99": 0.30761771394019793,
+      "face_jump_max": 0.5768445169675954,
+      "face_jump_rms": 0.09004317593323398
+    },
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes/tree/e3b71fb",
+    "added": "1.3.0"
   },
   {
     "recipe": "Classic_Chrome",
@@ -1144,7 +1468,8 @@
       "face_jump_max": 0.4649920239241188,
       "face_jump_rms": 0.08163961348200358
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "CloudyForest_Y2",
@@ -1175,7 +1500,8 @@
       "face_jump_max": 0.46659120965987977,
       "face_jump_rms": 0.07038061322116124
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "ClrMode_Bu_01a",
@@ -1206,7 +1532,8 @@
       "face_jump_max": 0.5608745834357313,
       "face_jump_rms": 0.09422540199904589
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "ClrMode_Bu_01b",
@@ -1237,7 +1564,8 @@
       "face_jump_max": 0.5058246829046409,
       "face_jump_rms": 0.10087814667834785
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "ClrMode_Gn_01a",
@@ -1268,7 +1596,8 @@
       "face_jump_max": 0.5644738691493895,
       "face_jump_rms": 0.10612995922684443
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "ClrMode_Gn_01b",
@@ -1299,7 +1628,8 @@
       "face_jump_max": 0.5694784244727326,
       "face_jump_rms": 0.11224519643070967
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "ClrMode_TealOr_01a",
@@ -1330,7 +1660,8 @@
       "face_jump_max": 0.6835241212560913,
       "face_jump_rms": 0.11197588717257628
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "ClrMode_TealOr_01b",
@@ -1361,7 +1692,8 @@
       "face_jump_max": 0.7634983297234241,
       "face_jump_rms": 0.1272254962708616
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "ClrMode_Ye_01a",
@@ -1392,7 +1724,8 @@
       "face_jump_max": 0.5170134324144959,
       "face_jump_rms": 0.09290711031132413
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "ClrMode_Ye_01b",
@@ -1423,7 +1756,8 @@
       "face_jump_max": 0.882888321865538,
       "face_jump_rms": 0.10894362465731898
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "ClrPortrait_TSakai",
@@ -1454,7 +1788,40 @@
       "face_jump_max": 0.5235829595338585,
       "face_jump_rms": 0.08485989812887997
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
+  },
+  {
+    "recipe": "Clubhouse_BW",
+    "display": "Clubhouse BW",
+    "author": "Blair Maynes",
+    "group": "ThirdParty/Blair Maynes",
+    "picture_control": "Clubhouse BW",
+    "file": "NikonRecipes_Clubhouse_BW.xmp",
+    "uuid": "33FDF9C23E2456F69200E55B0C8E2FDC",
+    "sha256": "3669df71395731c39533b6601b16cb5427b48432f49c5892eb56822024b69ed3",
+    "source_table_id": "4C8186D8DC64322588ACA40E12D96BB5",
+    "base": "Camera Flexible Color",
+    "camera": "Nikon Z 5 2",
+    "kit": "z5ii",
+    "fit": {
+      "mean": 0.07490236603664828,
+      "median": 0.04661745830155378,
+      "p95": 0.22849270457936238,
+      "sample_count": 24080,
+      "heldout": {
+        "count": 2367,
+        "mean": 0.07133663900425814,
+        "p95": 0.21718270380165536
+      }
+    },
+    "banding": {
+      "face_jump_p99": 0.164994148780522,
+      "face_jump_max": 0.5221746321234617,
+      "face_jump_rms": 0.05036659577913477
+    },
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes/tree/e3b71fb",
+    "added": "1.3.0"
   },
   {
     "recipe": "Coastal_Glow_NM",
@@ -1485,7 +1852,8 @@
       "face_jump_max": 0.9573104005007976,
       "face_jump_rms": 0.13463444018620696
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "ColorSplash_Gilmar",
@@ -1516,7 +1884,8 @@
       "face_jump_max": 0.686213477788029,
       "face_jump_rms": 0.11081490868807846
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "CozyAutumn_Leno",
@@ -1547,7 +1916,8 @@
       "face_jump_max": 0.7489045851480691,
       "face_jump_rms": 0.0490362629463944
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "Cyanora_EyesOfBelga",
@@ -1578,7 +1948,8 @@
       "face_jump_max": 1.1592385380018533,
       "face_jump_rms": 0.1827412024885058
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "DGFilmLook_DannyG",
@@ -1609,7 +1980,8 @@
       "face_jump_max": 0.3448558305951178,
       "face_jump_rms": 0.05718444246200555
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "DawnHues_Leno",
@@ -1640,7 +2012,40 @@
       "face_jump_max": 0.6980491773755425,
       "face_jump_rms": 0.0871238677309317
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
+  },
+  {
+    "recipe": "Downshift",
+    "display": "Downshift",
+    "author": "SerbanJPG",
+    "group": "ThirdParty/SerbanJPG",
+    "picture_control": "Downshift",
+    "file": "NikonRecipes_Downshift.xmp",
+    "uuid": "1698EC8A996557C68BC22AA9DBE6BDEC",
+    "sha256": "040693ec109064baa63c5bd86e339d521f44d2a457e5b2db84e68c1e405f6510",
+    "source_table_id": "C9CAA2BC6DBA839E2318C3C639C4ADF7",
+    "base": "Camera Flexible Color",
+    "camera": "Nikon Z 5 2",
+    "kit": "z5ii",
+    "fit": {
+      "mean": 0.3811417828487358,
+      "median": 0.3139991315998752,
+      "p95": 0.9259013770012938,
+      "sample_count": 22671,
+      "heldout": {
+        "count": 2232,
+        "mean": 0.4062578983937083,
+        "p95": 0.9957699725997794
+      }
+    },
+    "banding": {
+      "face_jump_p99": 0.26671701833212047,
+      "face_jump_max": 0.4770372390557985,
+      "face_jump_rms": 0.07872455624500974
+    },
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes/tree/e3b71fb",
+    "added": "1.3.0"
   },
   {
     "recipe": "E100",
@@ -1671,7 +2076,40 @@
       "face_jump_max": 1.2553316479980838,
       "face_jump_rms": 0.16868051939955178
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
+  },
+  {
+    "recipe": "EGGLE",
+    "display": "EGGLE",
+    "author": "Andy Smith",
+    "group": "ThirdParty/Andy Smith",
+    "picture_control": "EGGLE v6",
+    "file": "NikonRecipes_EGGLE.xmp",
+    "uuid": "AD966B2FD5445791ABDE797D948BC1DA",
+    "sha256": "961d1f4e7f40bc670abce19c8d188678096c43c243e9c5169b6bbe2f30a88a58",
+    "source_table_id": "84EA89E7B0620F952A115AB11A0BA3EF",
+    "base": "Camera Flexible Color",
+    "camera": "Nikon Z 5 2",
+    "kit": "z5ii",
+    "fit": {
+      "mean": 0.7330305105329064,
+      "median": 0.5982711978263028,
+      "p95": 1.8393370457076283,
+      "sample_count": 16322,
+      "heldout": {
+        "count": 1638,
+        "mean": 0.7606030327226423,
+        "p95": 1.9150989948014356
+      }
+    },
+    "banding": {
+      "face_jump_p99": 0.5591400892455185,
+      "face_jump_max": 1.8626842061405124,
+      "face_jump_rms": 0.18033141902763425
+    },
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes/tree/e3b71fb",
+    "added": "1.3.0"
   },
   {
     "recipe": "EmotionalB&W_Wazika",
@@ -1702,7 +2140,8 @@
       "face_jump_max": 0.6562684611694977,
       "face_jump_rms": 0.03339523442595579
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "EuroFilmBW_Vincent",
@@ -1733,7 +2172,8 @@
       "face_jump_max": 0.5044228893449441,
       "face_jump_rms": 0.041040025839433295
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "F400H",
@@ -1764,7 +2204,8 @@
       "face_jump_max": 0.4577734787939779,
       "face_jump_rms": 0.0657430409395502
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "FILMICBW",
@@ -1795,7 +2236,8 @@
       "face_jump_max": 0.5473000400264985,
       "face_jump_rms": 0.04962701254356659
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "FILMSTILLFilmic",
@@ -1826,7 +2268,8 @@
       "face_jump_max": 0.6165941409511603,
       "face_jump_rms": 0.10916850444778452
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "FIlmstill's_Nostalgic_Negative",
@@ -1857,7 +2300,8 @@
       "face_jump_max": 0.7069978866352927,
       "face_jump_rms": 0.10944115712501438
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "FProvia100F",
@@ -1888,7 +2332,8 @@
       "face_jump_max": 0.9471599305263303,
       "face_jump_rms": 0.13120030377310823
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "FSol100",
@@ -1919,7 +2364,8 @@
       "face_jump_max": 0.7834232656063713,
       "face_jump_rms": 0.10634515929216264
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "FadedBlue_Hinami",
@@ -1950,7 +2396,8 @@
       "face_jump_max": 0.7731587257810801,
       "face_jump_rms": 0.08873392040246485
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "Fern_IanHarland",
@@ -1981,7 +2428,8 @@
       "face_jump_max": 0.5733063114912957,
       "face_jump_rms": 0.08553745339855763
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "FilmPop_Leno",
@@ -2012,7 +2460,8 @@
       "face_jump_max": 0.8612710527933704,
       "face_jump_rms": 0.12512189996258552
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "Filmic_Fabio",
@@ -2043,7 +2492,8 @@
       "face_jump_max": 0.7233929220543661,
       "face_jump_rms": 0.10432900485578499
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "FilmstilGoldmatic",
@@ -2074,7 +2524,8 @@
       "face_jump_max": 0.6888473482177625,
       "face_jump_rms": 0.10980738151101549
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "Filmstill's_ARTE_B&W",
@@ -2105,7 +2556,8 @@
       "face_jump_max": 0.6478023581219563,
       "face_jump_rms": 0.09528069059755684
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "Filmstill's_Astia",
@@ -2136,7 +2588,8 @@
       "face_jump_max": 0.68884263819207,
       "face_jump_rms": 0.104444462291229
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "Filmstill's_Classic_Neg",
@@ -2167,7 +2620,8 @@
       "face_jump_max": 1.0441139857275779,
       "face_jump_rms": 0.13011220188030756
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "Filmstill's_Portra",
@@ -2198,7 +2652,8 @@
       "face_jump_max": 0.8511511547771655,
       "face_jump_rms": 0.1475756051403464
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "Filmstill's_Velvia",
@@ -2229,7 +2684,72 @@
       "face_jump_max": 0.6656789882045573,
       "face_jump_rms": 0.11972686053105434
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
+  },
+  {
+    "recipe": "Flagstone",
+    "display": "Flagstone",
+    "author": "Blair Maynes",
+    "group": "ThirdParty/Blair Maynes",
+    "picture_control": "Flagstone",
+    "file": "NikonRecipes_Flagstone.xmp",
+    "uuid": "58DDC7B147615E05A92191712273574B",
+    "sha256": "e54eb14e539d0abede325c5bb64d937ffccbf78bb704325e7684469571db95a3",
+    "source_table_id": "6C9C44758BBE6197F5F6065AD47A2A87",
+    "base": "Camera Flexible Color",
+    "camera": "Nikon Z 5 2",
+    "kit": "z5ii",
+    "fit": {
+      "mean": 0.3302557683002123,
+      "median": 0.26002344879162176,
+      "p95": 0.7918961821803991,
+      "sample_count": 23096,
+      "heldout": {
+        "count": 2280,
+        "mean": 0.3425048404342545,
+        "p95": 0.8447566862871848
+      }
+    },
+    "banding": {
+      "face_jump_p99": 0.261294310762364,
+      "face_jump_max": 0.5138080074703135,
+      "face_jump_rms": 0.07917999346754928
+    },
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes/tree/e3b71fb",
+    "added": "1.3.0"
+  },
+  {
+    "recipe": "Fujicolor-S",
+    "display": "Fujicolor S",
+    "author": "SerbanJPG",
+    "group": "ThirdParty/SerbanJPG",
+    "picture_control": "Fujicolor S",
+    "file": "NikonRecipes_Fujicolor-S.xmp",
+    "uuid": "3C81670BF5875FD1ADD4420E5288B97E",
+    "sha256": "2d8621c71408ec01d1b8c84ed5704b35cc179b029abf5153bb0364a2530a84b4",
+    "source_table_id": "09F9F5AC38887B0CAFD0DAAB941B6602",
+    "base": "Camera Flexible Color",
+    "camera": "Nikon Z 5 2",
+    "kit": "z5ii",
+    "fit": {
+      "mean": 0.3688076967296785,
+      "median": 0.2795493593791693,
+      "p95": 0.966440982114286,
+      "sample_count": 19921,
+      "heldout": {
+        "count": 2012,
+        "mean": 0.3785585178634458,
+        "p95": 1.0028074455022933
+      }
+    },
+    "banding": {
+      "face_jump_p99": 0.33618901819907687,
+      "face_jump_max": 0.589485706421114,
+      "face_jump_rms": 0.09623053918511595
+    },
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes/tree/e3b71fb",
+    "added": "1.3.0"
   },
   {
     "recipe": "GlowUp_Preston",
@@ -2260,7 +2780,8 @@
       "face_jump_max": 0.6926462960185561,
       "face_jump_rms": 0.12673324782839998
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "Glow_IanHarland",
@@ -2291,7 +2812,8 @@
       "face_jump_max": 0.5016374364642847,
       "face_jump_rms": 0.08462332164357886
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "GoldenBrownSiinapse",
@@ -2322,7 +2844,8 @@
       "face_jump_max": 0.7001682978031863,
       "face_jump_rms": 0.07450493552647247
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "GoldenDusk_EmilieH",
@@ -2353,7 +2876,8 @@
       "face_jump_max": 0.6043609039719877,
       "face_jump_rms": 0.11024260844802607
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "GoldenHourGlow_DAnn",
@@ -2384,7 +2908,8 @@
       "face_jump_max": 0.8474936278685945,
       "face_jump_rms": 0.13618693365234202
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "Golden_Grid_LKJ",
@@ -2415,7 +2940,8 @@
       "face_jump_max": 0.9598314204956538,
       "face_jump_rms": 0.12869444197894048
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "Green_Soul_Wong",
@@ -2446,7 +2972,8 @@
       "face_jump_max": 1.0408658816095058,
       "face_jump_rms": 0.1284003333054232
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "H-1+rossandhisjpegs",
@@ -2477,7 +3004,8 @@
       "face_jump_max": 1.0212021683011816,
       "face_jump_rms": 0.14024926802957288
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "HKReminisce_Hiuman",
@@ -2508,7 +3036,8 @@
       "face_jump_max": 0.7812773607340349,
       "face_jump_rms": 0.12843090313200944
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "HT_Harmony_HanaaT",
@@ -2539,7 +3068,40 @@
       "face_jump_max": 0.92436099520853,
       "face_jump_rms": 0.10974257464493715
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
+  },
+  {
+    "recipe": "Hawthorn",
+    "display": "Hawthorn (DY)",
+    "author": "SerbanJPG",
+    "group": "ThirdParty/SerbanJPG",
+    "picture_control": "Hawthorn (DY)",
+    "file": "NikonRecipes_Hawthorn.xmp",
+    "uuid": "2282C0D8FBC2541F82DF45A6EFBA8C53",
+    "sha256": "b0e474550423c39f1d467374c3220c205e6ff08df9bf2641d00a3a6b222df29e",
+    "source_table_id": "5BCF0799ABA4F99D0B3214ABED50C1B9",
+    "base": "Camera Flexible Color",
+    "camera": "Nikon Z 5 2",
+    "kit": "z5ii",
+    "fit": {
+      "mean": 0.43060532636673615,
+      "median": 0.34665918223391906,
+      "p95": 1.0624019701654668,
+      "sample_count": 21661,
+      "heldout": {
+        "count": 2141,
+        "mean": 0.44556342622997663,
+        "p95": 1.1085528700486336
+      }
+    },
+    "banding": {
+      "face_jump_p99": 0.2646811347792219,
+      "face_jump_max": 0.5116226552980485,
+      "face_jump_rms": 0.07733493726135193
+    },
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes/tree/e3b71fb",
+    "added": "1.3.0"
   },
   {
     "recipe": "HazyMemories_Julia",
@@ -2570,7 +3132,8 @@
       "face_jump_max": 0.514933164498128,
       "face_jump_rms": 0.07570110887397355
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "Heartwarming_YoheiS",
@@ -2601,7 +3164,40 @@
       "face_jump_max": 0.5503630689393638,
       "face_jump_rms": 0.07202097359028328
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
+  },
+  {
+    "recipe": "Helix_BW",
+    "display": "Helix BW",
+    "author": "Blair Maynes",
+    "group": "ThirdParty/Blair Maynes",
+    "picture_control": "Helix BW",
+    "file": "NikonRecipes_Helix_BW.xmp",
+    "uuid": "43F13530365D56A883B896E2DBE8A578",
+    "sha256": "9de1afff46b17180320f89b0a2346fc82e5cb9fad054433b6dccd544d1f22237",
+    "source_table_id": "9E334944870F4254393396B5A0E189BE",
+    "base": "Camera Flexible Color",
+    "camera": "Nikon Z 5 2",
+    "kit": "z5ii",
+    "fit": {
+      "mean": 0.06610952101264396,
+      "median": 0.038417150830995665,
+      "p95": 0.19976558898782693,
+      "sample_count": 24080,
+      "heldout": {
+        "count": 2367,
+        "mean": 0.0632896698685697,
+        "p95": 0.19048529551169902
+      }
+    },
+    "banding": {
+      "face_jump_p99": 0.12809456794137894,
+      "face_jump_max": 0.22880020644473603,
+      "face_jump_rms": 0.04162783468698307
+    },
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes/tree/e3b71fb",
+    "added": "1.3.0"
   },
   {
     "recipe": "Hidamari_Haruka",
@@ -2632,7 +3228,8 @@
       "face_jump_max": 0.9342954068258867,
       "face_jump_rms": 0.08934425065188786
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "HoneyTale_MASAYA",
@@ -2663,7 +3260,8 @@
       "face_jump_max": 0.6306081756628448,
       "face_jump_rms": 0.09618943293372956
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "Honey_IanHarland",
@@ -2694,7 +3292,8 @@
       "face_jump_max": 0.4253762619202478,
       "face_jump_rms": 0.0761069347212863
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "IndoorHarmony_Julia",
@@ -2725,7 +3324,72 @@
       "face_jump_max": 0.620556167630759,
       "face_jump_rms": 0.06466064704334927
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
+  },
+  {
+    "recipe": "JPortra",
+    "display": "JPortra",
+    "author": "J. Alejandre",
+    "group": "ThirdParty/J. Alejandre",
+    "picture_control": "JPortra",
+    "file": "NikonRecipes_JPortra.xmp",
+    "uuid": "BE569EAD86EC5F5C81B795B356A463A1",
+    "sha256": "446ae4f736e8de115f9560088731a9f6d33d02e1dd15312524553b199c26ee0e",
+    "source_table_id": "BCBACC9AC441F01A27F92E07A6BE13FD",
+    "base": "Camera Flexible Color",
+    "camera": "Nikon Z 5 2",
+    "kit": "z5ii",
+    "fit": {
+      "mean": 0.6009520879594344,
+      "median": 0.49058636803914385,
+      "p95": 1.3079932438097523,
+      "sample_count": 19575,
+      "heldout": {
+        "count": 1947,
+        "mean": 0.5883008421082504,
+        "p95": 1.2529454641365505
+      }
+    },
+    "banding": {
+      "face_jump_p99": 0.3187025832567575,
+      "face_jump_max": 0.6292839887098147,
+      "face_jump_rms": 0.09551048393237105
+    },
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes/tree/e3b71fb",
+    "added": "1.3.0"
+  },
+  {
+    "recipe": "JPortraHi",
+    "display": "JPortraHi",
+    "author": "J. Alejandre",
+    "group": "ThirdParty/J. Alejandre",
+    "picture_control": "JPortra.1Hi",
+    "file": "NikonRecipes_JPortraHi.xmp",
+    "uuid": "02D3C43ED41E567098D5FDFB32200A90",
+    "sha256": "274085f83309b1287a0a51beb66c6e7e5f7af3f8b3a67f7b38974cb11ea06928",
+    "source_table_id": "DB01419319424852801F9DB21AB585BC",
+    "base": "Camera Flexible Color",
+    "camera": "Nikon Z 5 2",
+    "kit": "z5ii",
+    "fit": {
+      "mean": 0.6214634336568898,
+      "median": 0.49844495021917895,
+      "p95": 1.39075060419435,
+      "sample_count": 20225,
+      "heldout": {
+        "count": 2016,
+        "mean": 0.6157084166992777,
+        "p95": 1.394029342298957
+      }
+    },
+    "banding": {
+      "face_jump_p99": 0.3375745396037351,
+      "face_jump_max": 0.6686488264934934,
+      "face_jump_rms": 0.10257939490700373
+    },
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes/tree/e3b71fb",
+    "added": "1.3.0"
   },
   {
     "recipe": "Japanesque_Arashida",
@@ -2756,7 +3420,40 @@
       "face_jump_max": 0.885438023798712,
       "face_jump_rms": 0.12230159539290245
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
+  },
+  {
+    "recipe": "Juniper",
+    "display": "Juniper (DY)",
+    "author": "SerbanJPG",
+    "group": "ThirdParty/SerbanJPG",
+    "picture_control": "Juniper (DY)",
+    "file": "NikonRecipes_Juniper.xmp",
+    "uuid": "7547789B5FAA5B6DB9D83EAC46954251",
+    "sha256": "9ff197b7af82b1881b26ef2dbf9496baddbace0730aa624b346607016300dcfb",
+    "source_table_id": "1DE44FE376AC25F186D68077B03820D9",
+    "base": "Camera Flexible Color",
+    "camera": "Nikon Z 5 2",
+    "kit": "z5ii",
+    "fit": {
+      "mean": 0.38204365531008155,
+      "median": 0.3015253458103734,
+      "p95": 0.9732955435156517,
+      "sample_count": 22115,
+      "heldout": {
+        "count": 2173,
+        "mean": 0.40062381707245664,
+        "p95": 0.9820096093393449
+      }
+    },
+    "banding": {
+      "face_jump_p99": 0.2703115258662291,
+      "face_jump_max": 0.4702783417157932,
+      "face_jump_rms": 0.07706856732869222
+    },
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes/tree/e3b71fb",
+    "added": "1.3.0"
   },
   {
     "recipe": "KCHROME",
@@ -2787,7 +3484,8 @@
       "face_jump_max": 0.5384393171810397,
       "face_jump_rms": 0.11166586570006021
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "KEktr100",
@@ -2818,7 +3516,8 @@
       "face_jump_max": 0.5185460425500764,
       "face_jump_rms": 0.1159166566396094
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "KG200",
@@ -2849,7 +3548,8 @@
       "face_jump_max": 0.4762995475043973,
       "face_jump_rms": 0.06843266780236708
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "KG200P1",
@@ -2880,7 +3580,72 @@
       "face_jump_max": 0.7344117485993685,
       "face_jump_rms": 0.1283946059251609
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
+  },
+  {
+    "recipe": "KNATURAL",
+    "display": "KNATURAL",
+    "author": "Andy Smith",
+    "group": "ThirdParty/Andy Smith",
+    "picture_control": "Kodak Natural v6",
+    "file": "NikonRecipes_KNATURAL.xmp",
+    "uuid": "391D886BC10953FB9A4D45A1235E9F19",
+    "sha256": "bab88e81e8430010bc3047b4b0bc517e690eaa5eb5345b13c27c1ce5d17be6a7",
+    "source_table_id": "9BF2C09F4057A9468DD94DEE1655965A",
+    "base": "Camera Flexible Color",
+    "camera": "Nikon Z 5 2",
+    "kit": "z5ii",
+    "fit": {
+      "mean": 0.6413999943194513,
+      "median": 0.5005536687289613,
+      "p95": 1.6137069235636137,
+      "sample_count": 21977,
+      "heldout": {
+        "count": 2179,
+        "mean": 0.6812235731938389,
+        "p95": 1.721821105847891
+      }
+    },
+    "banding": {
+      "face_jump_p99": 0.4122105580626238,
+      "face_jump_max": 0.6644693207335977,
+      "face_jump_rms": 0.12820037880913726
+    },
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes/tree/e3b71fb",
+    "added": "1.3.0"
+  },
+  {
+    "recipe": "KNATURAL_COOL",
+    "display": "KNATURAL COOL",
+    "author": "Andy Smith",
+    "group": "ThirdParty/Andy Smith",
+    "picture_control": "KNATURAL COOL",
+    "file": "NikonRecipes_KNATURAL_COOL.xmp",
+    "uuid": "7B408C9719B057F7B332879595CC6E65",
+    "sha256": "b655142459cade7cd7f146d9a6a8d16f153bb2d18409c45b92b35923b32c64a5",
+    "source_table_id": "C06AE0833C23F5184F02207FE82B1954",
+    "base": "Camera Flexible Color",
+    "camera": "Nikon Z 5 2",
+    "kit": "z5ii",
+    "fit": {
+      "mean": 0.6174574833321604,
+      "median": 0.4972512429929312,
+      "p95": 1.5316248420835674,
+      "sample_count": 22078,
+      "heldout": {
+        "count": 2192,
+        "mean": 0.6548182735818799,
+        "p95": 1.628660065038491
+      }
+    },
+    "banding": {
+      "face_jump_p99": 0.3904082752428876,
+      "face_jump_max": 0.6293790975896376,
+      "face_jump_rms": 0.12341377770143808
+    },
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes/tree/e3b71fb",
+    "added": "1.3.0"
   },
   {
     "recipe": "KOLORA",
@@ -2911,7 +3676,8 @@
       "face_jump_max": 0.6299853233445593,
       "face_jump_rms": 0.11820549545599149
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "KOLORA_PUSHED",
@@ -2942,7 +3708,8 @@
       "face_jump_max": 0.846396169345042,
       "face_jump_rms": 0.1300673493608197
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "KP160",
@@ -2973,7 +3740,8 @@
       "face_jump_max": 0.41168314021188107,
       "face_jump_rms": 0.06057507937086049
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "KP400",
@@ -3004,7 +3772,8 @@
       "face_jump_max": 0.5221343506251919,
       "face_jump_rms": 0.08979989139454077
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "KP800",
@@ -3035,7 +3804,8 @@
       "face_jump_max": 1.0657629502427317,
       "face_jump_rms": 0.15612218413117993
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "Kodachrome",
@@ -3066,7 +3836,40 @@
       "face_jump_max": 0.7679732620642037,
       "face_jump_rms": 0.0940052326479974
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
+  },
+  {
+    "recipe": "Kodacolor-S",
+    "display": "Kodacolor S",
+    "author": "SerbanJPG",
+    "group": "ThirdParty/SerbanJPG",
+    "picture_control": "Kodacolor S",
+    "file": "NikonRecipes_Kodacolor-S.xmp",
+    "uuid": "4DC295D36479532CA7C2EC12F17CED44",
+    "sha256": "c3db7bbffba58786a2dd0cf4130f2da72a17e4316022893b5737a0a3ce5f999f",
+    "source_table_id": "A4E3C36F8298D30C7671984E76B47117",
+    "base": "Camera Flexible Color",
+    "camera": "Nikon Z 5 2",
+    "kit": "z5ii",
+    "fit": {
+      "mean": 0.4025858080074459,
+      "median": 0.31986632508651724,
+      "p95": 1.0147127899892658,
+      "sample_count": 19791,
+      "heldout": {
+        "count": 1967,
+        "mean": 0.4128378138985482,
+        "p95": 1.026103840529249
+      }
+    },
+    "banding": {
+      "face_jump_p99": 0.3585118741978147,
+      "face_jump_max": 0.8029611569967434,
+      "face_jump_rms": 0.10730251376869573
+    },
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes/tree/e3b71fb",
+    "added": "1.3.0"
   },
   {
     "recipe": "Kota-Green_TAKASU",
@@ -3097,7 +3900,8 @@
       "face_jump_max": 0.7068521284107664,
       "face_jump_rms": 0.061198367597654436
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "L100",
@@ -3128,7 +3932,136 @@
       "face_jump_max": 0.7425994985338092,
       "face_jump_rms": 0.12383661093491187
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
+  },
+  {
+    "recipe": "LUX-B-W-HC",
+    "display": "LUX B&W HC",
+    "author": "SerbanJPG",
+    "group": "ThirdParty/SerbanJPG",
+    "picture_control": "LUX B&W HC",
+    "file": "NikonRecipes_LUX-B-W-HC.xmp",
+    "uuid": "DF38487D01D45BBCAD27DB93D4FCF5A1",
+    "sha256": "747a6325897279de4769fc14128d97b2a6a9a3f6a224e1b237173e25f4f7634e",
+    "source_table_id": "257B837FD1426F79C6FDF4DB00DBBD43",
+    "base": "Camera Flexible Color",
+    "camera": "Nikon Z 5 2",
+    "kit": "z5ii",
+    "fit": {
+      "mean": 0.10077155591911813,
+      "median": 0.05613291519249283,
+      "p95": 0.3145978155029197,
+      "sample_count": 22133,
+      "heldout": {
+        "count": 2193,
+        "mean": 0.09993833850427955,
+        "p95": 0.2898486274335089
+      }
+    },
+    "banding": {
+      "face_jump_p99": 0.43806328244249115,
+      "face_jump_max": 1.11696881778183,
+      "face_jump_rms": 0.12429948035338968
+    },
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes/tree/e3b71fb",
+    "added": "1.3.0"
+  },
+  {
+    "recipe": "LUX-Brass",
+    "display": "LUX Brass",
+    "author": "SerbanJPG",
+    "group": "ThirdParty/SerbanJPG",
+    "picture_control": "LUX Brass",
+    "file": "NikonRecipes_LUX-Brass.xmp",
+    "uuid": "FDA17597534C526184BB71C778FB6174",
+    "sha256": "749891076ea1a57fde61cf8f2a02487343bdc0a447c2eb2396e7e8a6f95e86b3",
+    "source_table_id": "6818FF6712A8E6FB92DFC9650951ACFE",
+    "base": "Camera Flexible Color",
+    "camera": "Nikon Z 5 2",
+    "kit": "z5ii",
+    "fit": {
+      "mean": 0.43598104739991933,
+      "median": 0.34511957513256064,
+      "p95": 1.0435998684348002,
+      "sample_count": 22027,
+      "heldout": {
+        "count": 2185,
+        "mean": 0.43655409589489824,
+        "p95": 1.0257100781188426
+      }
+    },
+    "banding": {
+      "face_jump_p99": 0.2948753910655891,
+      "face_jump_max": 0.5658775577681583,
+      "face_jump_rms": 0.09431897845441216
+    },
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes/tree/e3b71fb",
+    "added": "1.3.0"
+  },
+  {
+    "recipe": "LUX-Chrome",
+    "display": "LUX Chrome",
+    "author": "SerbanJPG",
+    "group": "ThirdParty/SerbanJPG",
+    "picture_control": "LUX Chrome",
+    "file": "NikonRecipes_LUX-Chrome.xmp",
+    "uuid": "0711B81CA0DD58659F9B79679D95DEFA",
+    "sha256": "7d32f0847e1861ca2574470a530c088e0f88846e0aa99d93b1f3c6d2750500f4",
+    "source_table_id": "0A336B9578D07F46DD10E4F1B02B4F8C",
+    "base": "Camera Flexible Color",
+    "camera": "Nikon Z 5 2",
+    "kit": "z5ii",
+    "fit": {
+      "mean": 0.4125084976775933,
+      "median": 0.3154823021086717,
+      "p95": 1.0148077347528361,
+      "sample_count": 23782,
+      "heldout": {
+        "count": 2338,
+        "mean": 0.4095913372523825,
+        "p95": 1.0211953317486497
+      }
+    },
+    "banding": {
+      "face_jump_p99": 0.2842129062056886,
+      "face_jump_max": 0.49443188171866503,
+      "face_jump_rms": 0.09223606042845284
+    },
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes/tree/e3b71fb",
+    "added": "1.3.0"
+  },
+  {
+    "recipe": "LUX-Eternal",
+    "display": "LUX Eternal",
+    "author": "SerbanJPG",
+    "group": "ThirdParty/SerbanJPG",
+    "picture_control": "LUX Eternal",
+    "file": "NikonRecipes_LUX-Eternal.xmp",
+    "uuid": "3CE375FD69685117B9E648C76F5AB11A",
+    "sha256": "5585ff9c6092b0806fedf192a52a67b177fdd9be5287017cfbbf42e8c394893d",
+    "source_table_id": "455CCB141A134A29963D9E7033ED3E78",
+    "base": "Camera Flexible Color",
+    "camera": "Nikon Z 5 2",
+    "kit": "z5ii",
+    "fit": {
+      "mean": 0.5564888584395483,
+      "median": 0.4420122715042253,
+      "p95": 1.2844662107740994,
+      "sample_count": 16661,
+      "heldout": {
+        "count": 1675,
+        "mean": 0.5446204642666662,
+        "p95": 1.2591013880861648
+      }
+    },
+    "banding": {
+      "face_jump_p99": 0.41559937750471354,
+      "face_jump_max": 0.7533298748982183,
+      "face_jump_rms": 0.12559092949174022
+    },
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes/tree/e3b71fb",
+    "added": "1.3.0"
   },
   {
     "recipe": "LeicaSTD",
@@ -3159,7 +4092,8 @@
       "face_jump_max": 0.593485815112453,
       "face_jump_rms": 0.06831380366135797
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "LeicaVIV",
@@ -3190,7 +4124,8 @@
       "face_jump_max": 0.6579174571454601,
       "face_jump_rms": 0.08019062327803643
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "LoFi",
@@ -3221,7 +4156,8 @@
       "face_jump_max": 0.9068977012323796,
       "face_jump_rms": 0.14298738854868925
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "MGA_AcrosLike_FC",
@@ -3252,7 +4188,8 @@
       "face_jump_max": 1.8612285493343803,
       "face_jump_rms": 0.16643253682717823
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "MGA_BW_Portrait_FC",
@@ -3283,7 +4220,8 @@
       "face_jump_max": 2.106096531189482,
       "face_jump_rms": 0.18360203899513267
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "MGA_EverydayChromeW",
@@ -3314,7 +4252,8 @@
       "face_jump_max": 0.9553276757037921,
       "face_jump_rms": 0.15231949412937473
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "MGA_Everyday_Chrome",
@@ -3345,7 +4284,8 @@
       "face_jump_max": 0.8840594404986889,
       "face_jump_rms": 0.14807452449478029
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "MGA_Futurist_FC",
@@ -3376,7 +4316,8 @@
       "face_jump_max": 1.402721957470572,
       "face_jump_rms": 0.18440154121974076
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "MGA_HCM-Street",
@@ -3407,7 +4348,8 @@
       "face_jump_max": 2.856149675182585,
       "face_jump_rms": 0.3038959328283135
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "MGA_In-An-Instant",
@@ -3438,7 +4380,8 @@
       "face_jump_max": 0.8032411663817828,
       "face_jump_rms": 0.10524925545406116
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "MGA_In-An-InstantBW",
@@ -3469,7 +4412,8 @@
       "face_jump_max": 0.39245074855591905,
       "face_jump_rms": 0.0660227276953223
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "MGA_Klassic_Khrome",
@@ -3500,7 +4444,8 @@
       "face_jump_max": 0.7622221234038024,
       "face_jump_rms": 0.10791151124963712
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "MGA_Kodachrome_2025",
@@ -3531,7 +4476,8 @@
       "face_jump_max": 2.553094334626756,
       "face_jump_rms": 0.2529730139700073
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "MGA_LeicaMono_FC",
@@ -3562,7 +4508,8 @@
       "face_jump_max": 1.1098943639518344,
       "face_jump_rms": 0.10185711864695432
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "MGA_MonoFilmic_FC",
@@ -3593,7 +4540,8 @@
       "face_jump_max": 0.8103046722348469,
       "face_jump_rms": 0.1026425059973496
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "MGA_Natural_FC",
@@ -3624,7 +4572,8 @@
       "face_jump_max": 1.0482971642291765,
       "face_jump_rms": 0.1640084645699606
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "MGA_Nostalgic_FC",
@@ -3655,7 +4604,8 @@
       "face_jump_max": 1.5504599645736061,
       "face_jump_rms": 0.22288911932838598
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "MGA_Nostalgic_Past",
@@ -3686,7 +4636,8 @@
       "face_jump_max": 1.4735166813356964,
       "face_jump_rms": 0.1339318253414754
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "MGA_OldFilmish_FC",
@@ -3717,7 +4668,8 @@
       "face_jump_max": 1.492301657597565,
       "face_jump_rms": 0.2030824912526899
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "MGA_OldSchool_RTP",
@@ -3748,7 +4700,8 @@
       "face_jump_max": 0.7558340806321778,
       "face_jump_rms": 0.1406035537195731
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "MGA_Paintry_FC",
@@ -3779,7 +4732,8 @@
       "face_jump_max": 1.3103051886366668,
       "face_jump_rms": 0.1935070001584168
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "MGA_Pop!_(Blue)",
@@ -3810,7 +4764,8 @@
       "face_jump_max": 1.1326765541344364,
       "face_jump_rms": 0.1459189250552212
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "MGA_Pop!_(Green)",
@@ -3841,7 +4796,8 @@
       "face_jump_max": 0.9152321199117458,
       "face_jump_rms": 0.13879981921764997
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "MGA_Pop!_(Red)",
@@ -3872,7 +4828,8 @@
       "face_jump_max": 2.44061284383262,
       "face_jump_rms": 0.1834637487769536
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "MGA_Portra-Fade_FC",
@@ -3903,7 +4860,8 @@
       "face_jump_max": 0.8244110738518136,
       "face_jump_rms": 0.13515855440560076
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "MGA_Portra-Ish_FC",
@@ -3934,7 +4892,8 @@
       "face_jump_max": 0.5683297553824319,
       "face_jump_rms": 0.11080460739991752
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "MGA_Retrofy",
@@ -3965,7 +4924,8 @@
       "face_jump_max": 1.7954838931064903,
       "face_jump_rms": 0.2536757534191566
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "MGA_Retrofy_2",
@@ -3996,7 +4956,8 @@
       "face_jump_max": 1.3345145624911203,
       "face_jump_rms": 0.18189969347805365
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "MGA_Sandstorm",
@@ -4027,7 +4988,8 @@
       "face_jump_max": 1.4504867175690968,
       "face_jump_rms": 0.15458936684329666
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "MGA_Slide",
@@ -4058,7 +5020,8 @@
       "face_jump_max": 0.8412019923832629,
       "face_jump_rms": 0.15307139778240977
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "MGA_Slide_2",
@@ -4089,7 +5052,8 @@
       "face_jump_max": 2.8434041810761976,
       "face_jump_rms": 0.22997915730458418
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "MGA_Standard_MovieT",
@@ -4120,7 +5084,8 @@
       "face_jump_max": 1.1146988291341933,
       "face_jump_rms": 0.14079374275949158
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "MGA_Summer_Memories",
@@ -4151,7 +5116,8 @@
       "face_jump_max": 1.497600159696072,
       "face_jump_rms": 0.23207698633369495
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "MGA_TriX",
@@ -4182,7 +5148,8 @@
       "face_jump_max": 1.6924475723088355,
       "face_jump_rms": 0.199159889711563
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "MGA_WEZZY",
@@ -4213,7 +5180,8 @@
       "face_jump_max": 1.9080389594710023,
       "face_jump_rms": 0.23907076250990444
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "MNightBlush_Preston",
@@ -4244,7 +5212,8 @@
       "face_jump_max": 0.873819622414513,
       "face_jump_rms": 0.1030007341699408
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "MOSS_Nagisa",
@@ -4275,7 +5244,8 @@
       "face_jump_max": 0.6017227572682969,
       "face_jump_rms": 0.1133553197843469
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "MV_Green_Orange_Woo",
@@ -4306,7 +5276,8 @@
       "face_jump_max": 1.0279983020496488,
       "face_jump_rms": 0.15314072305913706
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "MatteBlueGray_tanco",
@@ -4337,7 +5308,136 @@
       "face_jump_max": 0.46009644540476213,
       "face_jump_rms": 0.061136466381516937
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
+  },
+  {
+    "recipe": "Modern-Chrome-Hi",
+    "display": "Modern Chrome Hi",
+    "author": "SerbanJPG",
+    "group": "ThirdParty/SerbanJPG",
+    "picture_control": "Modern Chrome Hi",
+    "file": "NikonRecipes_Modern-Chrome-Hi.xmp",
+    "uuid": "DFAF636C427B5328AE4AF58ECA1DA0EA",
+    "sha256": "ec356a9e10bc53b138d2ea882cc1e0df9439b0821aba3bf96823b213cbeb5515",
+    "source_table_id": "CA73C8BA3A3CF7D0289D78651C1CCEA5",
+    "base": "Camera Flexible Color",
+    "camera": "Nikon Z 5 2",
+    "kit": "z5ii",
+    "fit": {
+      "mean": 0.5411316902221691,
+      "median": 0.43464085868278546,
+      "p95": 1.309762170866867,
+      "sample_count": 16229,
+      "heldout": {
+        "count": 1617,
+        "mean": 0.5500249739496431,
+        "p95": 1.3111587850575195
+      }
+    },
+    "banding": {
+      "face_jump_p99": 0.39452114405590155,
+      "face_jump_max": 0.672246407201015,
+      "face_jump_rms": 0.11932885405573143
+    },
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes/tree/e3b71fb",
+    "added": "1.3.0"
+  },
+  {
+    "recipe": "Modern-Chrome-Lo",
+    "display": "Modern Chrome Lo",
+    "author": "SerbanJPG",
+    "group": "ThirdParty/SerbanJPG",
+    "picture_control": "Modern Chrome Lo",
+    "file": "NikonRecipes_Modern-Chrome-Lo.xmp",
+    "uuid": "6B8B52DB64D7540CA671C58614D057A4",
+    "sha256": "623becb49c0a6dc5bef15767a21d96929552e7dc34e5fe67f80ba324b38b9fca",
+    "source_table_id": "5C539687B20114554260A5B3D57A101C",
+    "base": "Camera Flexible Color",
+    "camera": "Nikon Z 5 2",
+    "kit": "z5ii",
+    "fit": {
+      "mean": 0.41748227833082063,
+      "median": 0.3402514793582391,
+      "p95": 0.96960224089674,
+      "sample_count": 18629,
+      "heldout": {
+        "count": 1849,
+        "mean": 0.4340897195858918,
+        "p95": 0.9940040669054623
+      }
+    },
+    "banding": {
+      "face_jump_p99": 0.2824351637383372,
+      "face_jump_max": 0.5983909571911648,
+      "face_jump_rms": 0.08285389568929667
+    },
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes/tree/e3b71fb",
+    "added": "1.3.0"
+  },
+  {
+    "recipe": "Modern-Chrome-Std",
+    "display": "Modern Chrome Std",
+    "author": "SerbanJPG",
+    "group": "ThirdParty/SerbanJPG",
+    "picture_control": "Modern Chrome Std",
+    "file": "NikonRecipes_Modern-Chrome-Std.xmp",
+    "uuid": "9EBA795DB6BA5F36986112FE7BAFD3DB",
+    "sha256": "df9d72843db82baefa824cc39e7030851e967df02528cc9de0647bb8ccf7018a",
+    "source_table_id": "2D1170BDAD15BF1E9A5A70E022B501AF",
+    "base": "Camera Flexible Color",
+    "camera": "Nikon Z 5 2",
+    "kit": "z5ii",
+    "fit": {
+      "mean": 0.4907877119259162,
+      "median": 0.3950848676021148,
+      "p95": 1.152697694850536,
+      "sample_count": 19045,
+      "heldout": {
+        "count": 1891,
+        "mean": 0.5100674723895536,
+        "p95": 1.196151479468922
+      }
+    },
+    "banding": {
+      "face_jump_p99": 0.31982473743645856,
+      "face_jump_max": 0.6258082537590011,
+      "face_jump_rms": 0.09383860964540676
+    },
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes/tree/e3b71fb",
+    "added": "1.3.0"
+  },
+  {
+    "recipe": "Modern-Kodachrome",
+    "display": "Modern Kodachrome",
+    "author": "SerbanJPG",
+    "group": "ThirdParty/SerbanJPG",
+    "picture_control": "Modern Kodachrome",
+    "file": "NikonRecipes_Modern-Kodachrome.xmp",
+    "uuid": "B58B83BB481653A694AB1D12F0299042",
+    "sha256": "d61646c6dcd88ee03042289c29858b2462efd0dc57e049f9887668ced301e483",
+    "source_table_id": "03E9FF989ED24D0060DE05B7E1B7E9DB",
+    "base": "Camera Flexible Color",
+    "camera": "Nikon Z 5 2",
+    "kit": "z5ii",
+    "fit": {
+      "mean": 0.507551768667719,
+      "median": 0.394359714375533,
+      "p95": 1.3262364132737134,
+      "sample_count": 17341,
+      "heldout": {
+        "count": 1736,
+        "mean": 0.5192276098232915,
+        "p95": 1.4061867115203825
+      }
+    },
+    "banding": {
+      "face_jump_p99": 0.41606617361650056,
+      "face_jump_max": 0.6431083344083615,
+      "face_jump_rms": 0.13045914185390248
+    },
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes/tree/e3b71fb",
+    "added": "1.3.0"
   },
   {
     "recipe": "MoistureGn_HirokiN",
@@ -4368,7 +5468,8 @@
       "face_jump_max": 0.7919782655563834,
       "face_jump_rms": 0.11212036558132536
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "MoodyGr_BrittanyK",
@@ -4399,7 +5500,8 @@
       "face_jump_max": 0.8433348441605697,
       "face_jump_rms": 0.11261917180529457
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "MoodyShadows_Gilmar",
@@ -4430,7 +5532,8 @@
       "face_jump_max": 0.5997376509196082,
       "face_jump_rms": 0.08922094799999697
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "MovieG&O_InstantF",
@@ -4461,7 +5564,8 @@
       "face_jump_max": 0.7453796590078591,
       "face_jump_rms": 0.06718967862954062
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "N-3+rossandhisjpegs",
@@ -4492,7 +5596,8 @@
       "face_jump_max": 0.6852165944847896,
       "face_jump_rms": 0.11868185165612097
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "Nature_Links",
@@ -4523,7 +5628,8 @@
       "face_jump_max": 0.5765139327859546,
       "face_jump_rms": 0.08612507356690353
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "Negative_Bu_01a",
@@ -4554,7 +5660,8 @@
       "face_jump_max": 0.5503417239854417,
       "face_jump_rms": 0.08532648859830985
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "Negative_Bu_01b",
@@ -4585,7 +5692,8 @@
       "face_jump_max": 0.7496733974507799,
       "face_jump_rms": 0.1122168814712828
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "Negative_CyBu_01a",
@@ -4616,7 +5724,8 @@
       "face_jump_max": 0.6831187318586692,
       "face_jump_rms": 0.10782875986962405
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "Negative_CyBu_01b",
@@ -4647,7 +5756,8 @@
       "face_jump_max": 0.6976597652828936,
       "face_jump_rms": 0.11810674134039961
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "Negative_Cy_01a",
@@ -4678,7 +5788,8 @@
       "face_jump_max": 0.6622285418726958,
       "face_jump_rms": 0.08485860075604207
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "Negative_GnCy_01a",
@@ -4709,7 +5820,8 @@
       "face_jump_max": 0.6220608260613882,
       "face_jump_rms": 0.10686375765697528
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "Negative_GnCy_01b",
@@ -4740,7 +5852,8 @@
       "face_jump_max": 0.8995558277695549,
       "face_jump_rms": 0.13208590959157912
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "Negative_RdCy_01a",
@@ -4771,7 +5884,8 @@
       "face_jump_max": 0.6924212574581551,
       "face_jump_rms": 0.09199925169011161
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "Negative_RdCy_01b",
@@ -4802,7 +5916,8 @@
       "face_jump_max": 0.7018043737717665,
       "face_jump_rms": 0.1221651956421441
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "Negative_T_01a",
@@ -4833,7 +5948,8 @@
       "face_jump_max": 0.8811500564052733,
       "face_jump_rms": 0.118437756601244
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "Negative_T_01b",
@@ -4864,7 +5980,8 @@
       "face_jump_max": 1.0125056353724424,
       "face_jump_rms": 0.138035214352832
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "Negative_YeCy_01a",
@@ -4895,7 +6012,8 @@
       "face_jump_max": 0.8409324944081554,
       "face_jump_rms": 0.06169586545548175
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "Negative_YeCy_02a",
@@ -4926,7 +6044,8 @@
       "face_jump_max": 0.7770512828022285,
       "face_jump_rms": 0.06291633920144626
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "Negative_YeGn_01a",
@@ -4957,7 +6076,8 @@
       "face_jump_max": 0.6743850601348174,
       "face_jump_rms": 0.1132495496036016
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "Negative_YeGn_01b",
@@ -4988,7 +6108,8 @@
       "face_jump_max": 0.8441216937565308,
       "face_jump_rms": 0.1309682864984402
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "Negative_Ye_01a",
@@ -5019,7 +6140,8 @@
       "face_jump_max": 0.6660881051479562,
       "face_jump_rms": 0.08787634485336222
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "Negative_Ye_01b",
@@ -5050,7 +6172,8 @@
       "face_jump_max": 0.648603903051831,
       "face_jump_rms": 0.11505911914855813
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "Negative_Ye_02a",
@@ -5081,7 +6204,8 @@
       "face_jump_max": 0.7064430218721102,
       "face_jump_rms": 0.09153418768142155
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "Negative_Ye_02b",
@@ -5112,7 +6236,8 @@
       "face_jump_max": 0.7212602917704701,
       "face_jump_rms": 0.12121402467336233
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "Negative_Ye_03a",
@@ -5143,7 +6268,8 @@
       "face_jump_max": 0.7348786673179034,
       "face_jump_rms": 0.09066688502781954
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "Negative_Ye_03b",
@@ -5174,7 +6300,8 @@
       "face_jump_max": 0.723596578038339,
       "face_jump_rms": 0.1198142107205846
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "NeonGlow_BrandonW",
@@ -5205,7 +6332,8 @@
       "face_jump_max": 1.1540258745400378,
       "face_jump_rms": 0.1628709341983859
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "NightsLike_Dondre",
@@ -5236,7 +6364,136 @@
       "face_jump_max": 0.5917684467847277,
       "face_jump_rms": 0.0842978506635311
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
+  },
+  {
+    "recipe": "OVEREXPOSEME_Pastels",
+    "display": "OVEREXPOSEME Pastels",
+    "author": "Andy Smith",
+    "group": "ThirdParty/Andy Smith",
+    "picture_control": "OVEREXPOSURE v2",
+    "file": "NikonRecipes_OVEREXPOSEME_Pastels.xmp",
+    "uuid": "1B4D272DB9265FDBBD46EB304529082C",
+    "sha256": "2dcf0e4277d08a39156d05cc9037e9802e6c6ce24291a64c57a5866d155e40b2",
+    "source_table_id": "9C9B4E745333E86980B50672A89AC4F5",
+    "base": "Camera Flexible Color",
+    "camera": "Nikon Z 5 2",
+    "kit": "z5ii",
+    "fit": {
+      "mean": 0.6697972001993614,
+      "median": 0.505868155730545,
+      "p95": 1.7712935382329336,
+      "sample_count": 21803,
+      "heldout": {
+        "count": 2158,
+        "mean": 0.695011251363654,
+        "p95": 1.8129195288108908
+      }
+    },
+    "banding": {
+      "face_jump_p99": 0.45888449104191664,
+      "face_jump_max": 1.650185848487566,
+      "face_jump_rms": 0.14146959981140023
+    },
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes/tree/e3b71fb",
+    "added": "1.3.0"
+  },
+  {
+    "recipe": "Onipan-HC",
+    "display": "Onipan HC",
+    "author": "SerbanJPG",
+    "group": "ThirdParty/SerbanJPG",
+    "picture_control": "Onipan HC",
+    "file": "NikonRecipes_Onipan-HC.xmp",
+    "uuid": "BBC15CF6A65E5EF69C3F19ECCFA4CA74",
+    "sha256": "298f51484acbf7f9ff7ffd4c1b727c667e8a786419321f8e37a0c00eaac9ae40",
+    "source_table_id": "F8604AF978A73DFBCF031E3F1FF4DF8E",
+    "base": "Camera Flexible Color",
+    "camera": "Nikon Z 5 2",
+    "kit": "z5ii",
+    "fit": {
+      "mean": 0.06574371019220349,
+      "median": 0.0323459386032319,
+      "p95": 0.21779665190507635,
+      "sample_count": 22837,
+      "heldout": {
+        "count": 2235,
+        "mean": 0.06291490412992358,
+        "p95": 0.22381988456479301
+      }
+    },
+    "banding": {
+      "face_jump_p99": 0.3477218607289221,
+      "face_jump_max": 0.4489826675666443,
+      "face_jump_rms": 0.10551347191800155
+    },
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes/tree/e3b71fb",
+    "added": "1.3.0"
+  },
+  {
+    "recipe": "Onipan-HC--R",
+    "display": "Onipan HC +R",
+    "author": "SerbanJPG",
+    "group": "ThirdParty/SerbanJPG",
+    "picture_control": "Onipan HC +R",
+    "file": "NikonRecipes_Onipan-HC--R.xmp",
+    "uuid": "4EC834E4463E5B868103517BD9A7377C",
+    "sha256": "129ab6a6404d92c8215fe3e419134707cb7ffeb0d2ec03596648ce039aff8831",
+    "source_table_id": "C74B6E353EB0258ABDF8F3B0EB2AC794",
+    "base": "Camera Flexible Color",
+    "camera": "Nikon Z 5 2",
+    "kit": "z5ii",
+    "fit": {
+      "mean": 0.33534416483377827,
+      "median": 0.09552669019730242,
+      "p95": 1.053171080875702,
+      "sample_count": 22536,
+      "heldout": {
+        "count": 2209,
+        "mean": 0.34091240224983477,
+        "p95": 1.0047386738355413
+      }
+    },
+    "banding": {
+      "face_jump_p99": 1.0450717986664952,
+      "face_jump_max": 4.624683512241538,
+      "face_jump_rms": 0.2559019479937181
+    },
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes/tree/e3b71fb",
+    "added": "1.3.0"
+  },
+  {
+    "recipe": "Onipan-Std",
+    "display": "Onipan Std",
+    "author": "SerbanJPG",
+    "group": "ThirdParty/SerbanJPG",
+    "picture_control": "Onipan Std",
+    "file": "NikonRecipes_Onipan-Std.xmp",
+    "uuid": "A26188507D2559DC8D263DCD25A03DA4",
+    "sha256": "21011ce70c4f2f6a0dbc7ce4baf1eee4bd691fb27146b9be2261c527d2312005",
+    "source_table_id": "6C6B6359DE37B1114D2050D0308DE1B3",
+    "base": "Camera Flexible Color",
+    "camera": "Nikon Z 5 2",
+    "kit": "z5ii",
+    "fit": {
+      "mean": 0.059250647544890823,
+      "median": 0.03510438049230359,
+      "p95": 0.17528877003815688,
+      "sample_count": 24080,
+      "heldout": {
+        "count": 2367,
+        "mean": 0.057856962763029644,
+        "p95": 0.1685575231610007
+      }
+    },
+    "banding": {
+      "face_jump_p99": 0.17728171683514904,
+      "face_jump_max": 0.23214338125092387,
+      "face_jump_rms": 0.05301851650152049
+    },
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes/tree/e3b71fb",
+    "added": "1.3.0"
   },
   {
     "recipe": "OptiColour200",
@@ -5267,7 +6524,72 @@
       "face_jump_max": 1.2709021404300436,
       "face_jump_rms": 0.12633817645517764
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
+  },
+  {
+    "recipe": "PRO400H-Plus",
+    "display": "PRO400H Plus",
+    "author": "SerbanJPG",
+    "group": "ThirdParty/SerbanJPG",
+    "picture_control": "PRO400H Plus",
+    "file": "NikonRecipes_PRO400H-Plus.xmp",
+    "uuid": "4026E559783E55A3A0CB083C93CEC8AE",
+    "sha256": "1c724e22bc4299a8cec8fcfc5d77d3cd6661eb50559ec030a123b7e07eb0c389",
+    "source_table_id": "8A2E49492C7E6109B889AEAE5B14243D",
+    "base": "Camera Flexible Color",
+    "camera": "Nikon Z 5 2",
+    "kit": "z5ii",
+    "fit": {
+      "mean": 0.399778081480829,
+      "median": 0.3042620004844302,
+      "p95": 1.0504456327040328,
+      "sample_count": 19038,
+      "heldout": {
+        "count": 1935,
+        "mean": 0.41813823492723734,
+        "p95": 1.0904526842917361
+      }
+    },
+    "banding": {
+      "face_jump_p99": 0.34343290344595284,
+      "face_jump_max": 0.5322693813703225,
+      "face_jump_rms": 0.09994208822816135
+    },
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes/tree/e3b71fb",
+    "added": "1.3.0"
+  },
+  {
+    "recipe": "PRO400H-Std",
+    "display": "PRO400H Std",
+    "author": "SerbanJPG",
+    "group": "ThirdParty/SerbanJPG",
+    "picture_control": "PRO400H Std",
+    "file": "NikonRecipes_PRO400H-Std.xmp",
+    "uuid": "0CE27D2A568C5B6CBFA8AC8FF875D3BC",
+    "sha256": "35620e77a7ed9c17b5cd0e6cc144686819e4af67196a5385457cc373b3fe2255",
+    "source_table_id": "0C73D9D1B30C848B999805F24B213E25",
+    "base": "Camera Flexible Color",
+    "camera": "Nikon Z 5 2",
+    "kit": "z5ii",
+    "fit": {
+      "mean": 0.3646093280840728,
+      "median": 0.27927141377964854,
+      "p95": 0.9586378370444196,
+      "sample_count": 21563,
+      "heldout": {
+        "count": 2135,
+        "mean": 0.3840244558823221,
+        "p95": 0.98889786460235
+      }
+    },
+    "banding": {
+      "face_jump_p99": 0.3024492152699889,
+      "face_jump_max": 0.4945486268423013,
+      "face_jump_rms": 0.08260808616457692
+    },
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes/tree/e3b71fb",
+    "added": "1.3.0"
   },
   {
     "recipe": "PainterlyLight_DAnn",
@@ -5298,7 +6620,8 @@
       "face_jump_max": 1.0936769433249673,
       "face_jump_rms": 0.15249187894099464
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "Pale_Tale_Yuri",
@@ -5329,7 +6652,8 @@
       "face_jump_max": 0.6477925138769173,
       "face_jump_rms": 0.10410072784099031
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "PastelNos_TSakai",
@@ -5360,7 +6684,8 @@
       "face_jump_max": 0.8615554853742656,
       "face_jump_rms": 0.12414773828474544
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "Pastelpink_Yuki",
@@ -5391,7 +6716,8 @@
       "face_jump_max": 0.40174981782986563,
       "face_jump_rms": 0.059866481297970134
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "PinkWater_HYEYA",
@@ -5422,7 +6748,8 @@
       "face_jump_max": 0.5968399368884578,
       "face_jump_rms": 0.060817369402607666
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "PremiumCinema_Green",
@@ -5453,7 +6780,8 @@
       "face_jump_max": 0.7845753016608183,
       "face_jump_rms": 0.08771587036887567
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "Premium_Dreamy_Mono",
@@ -5484,7 +6812,8 @@
       "face_jump_max": 0.8673780521051718,
       "face_jump_rms": 0.08654645905929323
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "Premium_Dreamy_Peep",
@@ -5515,7 +6844,8 @@
       "face_jump_max": 3.645597783325807,
       "face_jump_rms": 0.18163069303376825
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "Premium_Koda2025",
@@ -5546,7 +6876,8 @@
       "face_jump_max": 2.351467977619169,
       "face_jump_rms": 0.23217492438158635
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "Premium_Monochrome",
@@ -5577,7 +6908,8 @@
       "face_jump_max": 0.867852843995664,
       "face_jump_rms": 0.09184500432164781
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "Premium_Negative",
@@ -5608,7 +6940,8 @@
       "face_jump_max": 0.5278869219795383,
       "face_jump_rms": 0.09390290465269543
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "Premium_Nostalgic",
@@ -5639,7 +6972,8 @@
       "face_jump_max": 1.2518244049597036,
       "face_jump_rms": 0.18661167891594982
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "Premium_Standard",
@@ -5670,7 +7004,8 @@
       "face_jump_max": 0.7478687484238862,
       "face_jump_rms": 0.1431999107787781
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "Premium_Standard_V2",
@@ -5701,7 +7036,8 @@
       "face_jump_max": 0.567908526494628,
       "face_jump_rms": 0.09131732250488496
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "Premium_Vivid_Norm",
@@ -5732,7 +7068,8 @@
       "face_jump_max": 1.4005642750919984,
       "face_jump_rms": 0.18744952666705894
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "Premium_Vivid_Punch",
@@ -5763,7 +7100,8 @@
       "face_jump_max": 1.247865382503309,
       "face_jump_rms": 0.18616358816705028
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "PrimaryPop_Gilmar",
@@ -5794,7 +7132,8 @@
       "face_jump_max": 0.9940601370321448,
       "face_jump_rms": 0.08295078658201886
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "PurpleM_LUIZCLAS",
@@ -5825,7 +7164,8 @@
       "face_jump_max": 0.5691264595983927,
       "face_jump_rms": 0.07725236858005714
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "QUIET_Nagisa",
@@ -5856,7 +7196,8 @@
       "face_jump_max": 0.6498296754865305,
       "face_jump_rms": 0.10158174983026624
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "RedM_LUIZCLAS",
@@ -5887,7 +7228,40 @@
       "face_jump_max": 0.7572500455315861,
       "face_jump_rms": 0.0937404414587573
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
+  },
+  {
+    "recipe": "RetroDigitalFilm1.2",
+    "display": "RetroDigitalFilm1.2",
+    "author": "J. Alejandre",
+    "group": "ThirdParty/J. Alejandre",
+    "picture_control": "RetroDigitalFilm1.2",
+    "file": "NikonRecipes_RetroDigitalFilm1.2.xmp",
+    "uuid": "8547F29079B35462BF134CA6FAC3CCE9",
+    "sha256": "e2a2d81acceb172d7b53c27915af0c451ac3f8512b9b1301009ad76245316a2c",
+    "source_table_id": "38366EEA76B79B97B79574F35BDE351B",
+    "base": "Camera Flexible Color",
+    "camera": "Nikon Z 5 2",
+    "kit": "z5ii",
+    "fit": {
+      "mean": 0.54435412406663,
+      "median": 0.4238462432661112,
+      "p95": 1.3622871363459554,
+      "sample_count": 22712,
+      "heldout": {
+        "count": 2237,
+        "mean": 0.5532852627690575,
+        "p95": 1.3832008768713129
+      }
+    },
+    "banding": {
+      "face_jump_p99": 0.2829567697430437,
+      "face_jump_max": 0.5366371080687948,
+      "face_jump_rms": 0.09891198064100201
+    },
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes/tree/e3b71fb",
+    "added": "1.3.0"
   },
   {
     "recipe": "RoseOldFilm_hinano",
@@ -5918,7 +7292,8 @@
       "face_jump_max": 0.9940601370321448,
       "face_jump_rms": 0.08295078658201886
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "Scott's_Gold_200",
@@ -5949,7 +7324,8 @@
       "face_jump_max": 1.0534756457894472,
       "face_jump_rms": 0.13935105402499123
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "Scott's_Ilford_400",
@@ -5980,7 +7356,8 @@
       "face_jump_max": 0.36377489319959766,
       "face_jump_rms": 0.07158777322059454
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "Scott's_Ilford_400_LO",
@@ -6011,7 +7388,8 @@
       "face_jump_max": 0.3785236573676493,
       "face_jump_rms": 0.035273102788372736
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "Scott's_Ilford_400_MID",
@@ -6042,7 +7420,8 @@
       "face_jump_max": 0.5014190457930965,
       "face_jump_rms": 0.055728030621422724
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "Scott's_Leiter",
@@ -6073,7 +7452,8 @@
       "face_jump_max": 1.7310473107481446,
       "face_jump_rms": 0.2054683247375362
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "Scott's_Leiter_CLR",
@@ -6104,7 +7484,8 @@
       "face_jump_max": 1.6963245283696733,
       "face_jump_rms": 0.2049475526591868
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "Scott's_Vintage_Film",
@@ -6135,7 +7516,8 @@
       "face_jump_max": 0.5467318690665759,
       "face_jump_rms": 0.08241415658052327
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "Scott's_Vintage_Film_HI",
@@ -6166,7 +7548,40 @@
       "face_jump_max": 0.5537803926126312,
       "face_jump_rms": 0.0969382338616596
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
+  },
+  {
+    "recipe": "Serna_Cinema",
+    "display": "Serna Cinema",
+    "author": "J. Alejandre",
+    "group": "ThirdParty/J. Alejandre",
+    "picture_control": "Serna Cinema",
+    "file": "NikonRecipes_Serna_Cinema.xmp",
+    "uuid": "6B1E4B85AFFD5B29BD1EC54165F9FE54",
+    "sha256": "fbda1f7fe37da9558f91a8419b11abec1b584cb292da839b1b925e5c346842b5",
+    "source_table_id": "98CB0E88183BA39A6AC21D6AA5C842B5",
+    "base": "Camera Flexible Color",
+    "camera": "Nikon Z 5 2",
+    "kit": "z5ii",
+    "fit": {
+      "mean": 0.7532270109436722,
+      "median": 0.5787468246525954,
+      "p95": 1.9620390250336572,
+      "sample_count": 22491,
+      "heldout": {
+        "count": 2218,
+        "mean": 0.7929457811129629,
+        "p95": 2.0481617267835923
+      }
+    },
+    "banding": {
+      "face_jump_p99": 0.45198821214872464,
+      "face_jump_max": 1.0785543472087322,
+      "face_jump_rms": 0.14269001336631368
+    },
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes/tree/e3b71fb",
+    "added": "1.3.0"
   },
   {
     "recipe": "SetouchiBlue_Noci",
@@ -6197,7 +7612,8 @@
       "face_jump_max": 0.6340103092930183,
       "face_jump_rms": 0.05459412246607348
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "ShadeFall_BrittanyK",
@@ -6228,7 +7644,8 @@
       "face_jump_max": 0.6087485815984047,
       "face_jump_rms": 0.08219911510676162
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "SkyMistFilm_hinano",
@@ -6259,7 +7676,8 @@
       "face_jump_max": 0.7826332859101308,
       "face_jump_rms": 0.1070826256594967
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "SoftFilm_Leno",
@@ -6290,7 +7708,8 @@
       "face_jump_max": 0.5749807573811633,
       "face_jump_rms": 0.060084838304269896
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "SoftGlow_Harpreet",
@@ -6321,7 +7740,8 @@
       "face_jump_max": 0.47011939862071905,
       "face_jump_rms": 0.07434369007006329
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "Soft_Vivid_Vijay",
@@ -6352,7 +7772,8 @@
       "face_jump_max": 1.1653471841518876,
       "face_jump_rms": 0.11250757569438068
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "SummerShine_Dondre",
@@ -6383,7 +7804,8 @@
       "face_jump_max": 0.43183257374628087,
       "face_jump_rms": 0.06163054695347068
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "Summertime_Zerletti",
@@ -6414,7 +7836,8 @@
       "face_jump_max": 1.1531161596844512,
       "face_jump_rms": 0.16105044355927545
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "SunkissedCool_Julia",
@@ -6445,7 +7868,8 @@
       "face_jump_max": 0.6532074010970667,
       "face_jump_rms": 0.07294369762291698
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "SunkissedWarm_Julia",
@@ -6476,7 +7900,8 @@
       "face_jump_max": 0.6532074010970667,
       "face_jump_rms": 0.07294369762291698
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "SunlightHappy_DAnn",
@@ -6507,7 +7932,8 @@
       "face_jump_max": 0.8886081275581889,
       "face_jump_rms": 0.12702039418912736
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "SunsetFilm_JKBoy",
@@ -6538,7 +7964,8 @@
       "face_jump_max": 0.9439434949258529,
       "face_jump_rms": 0.1044210159436224
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "SunsetGlow_Mikan",
@@ -6569,7 +7996,8 @@
       "face_jump_max": 1.0456083248324233,
       "face_jump_rms": 0.1366570765697412
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "SunsetReset_Baek",
@@ -6600,7 +8028,40 @@
       "face_jump_max": 0.6661228727003288,
       "face_jump_rms": 0.0767207462840075
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
+  },
+  {
+    "recipe": "Superia-Premium-400",
+    "display": "Superia Premium 400",
+    "author": "SerbanJPG",
+    "group": "ThirdParty/SerbanJPG",
+    "picture_control": "Superia Premium 400",
+    "file": "NikonRecipes_Superia-Premium-400.xmp",
+    "uuid": "7EB3253A86A85CD7B02CAEA121DC0832",
+    "sha256": "a0ca47e12e6f5d2233c98f934f42b3ef02ada8af5c6b537100cbb8b0e6f8a303",
+    "source_table_id": "DBF9C860316F3F1DEF83F8C33A9075DA",
+    "base": "Camera Flexible Color",
+    "camera": "Nikon Z 5 2",
+    "kit": "z5ii",
+    "fit": {
+      "mean": 0.5004633210358366,
+      "median": 0.3994076062689695,
+      "p95": 1.2367996371623338,
+      "sample_count": 20732,
+      "heldout": {
+        "count": 2038,
+        "mean": 0.5235454286321967,
+        "p95": 1.2884381448071822
+      }
+    },
+    "banding": {
+      "face_jump_p99": 0.34532332847982794,
+      "face_jump_max": 0.6296799736486328,
+      "face_jump_rms": 0.11981388836210412
+    },
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes/tree/e3b71fb",
+    "added": "1.3.0"
   },
   {
     "recipe": "T&O_BrandonW",
@@ -6631,7 +8092,8 @@
       "face_jump_max": 0.8124247207617832,
       "face_jump_rms": 0.1188521602958745
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "TenderClear_FukaK",
@@ -6662,7 +8124,8 @@
       "face_jump_max": 0.5185848768699368,
       "face_jump_rms": 0.08762583320512203
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "TexturedDocmntry_MS",
@@ -6693,7 +8156,8 @@
       "face_jump_max": 2.030655973006807,
       "face_jump_rms": 0.14424136281390842
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "Turquoise_Blue_Yuki",
@@ -6724,7 +8188,8 @@
       "face_jump_max": 0.6234416317620937,
       "face_jump_rms": 0.07089794530493247
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "USAFilmBW_Vincent",
@@ -6755,7 +8220,8 @@
       "face_jump_max": 0.7343762530759236,
       "face_jump_rms": 0.07963111402455632
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "VINTAGEFla_Fuji",
@@ -6786,7 +8252,8 @@
       "face_jump_max": 0.633194531399301,
       "face_jump_rms": 0.11391524905452702
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "VINTAGEPort_Fuji",
@@ -6817,7 +8284,8 @@
       "face_jump_max": 0.5175219243520985,
       "face_jump_rms": 0.0857263424873089
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "VINTAGE_FILM_Ludwig",
@@ -6848,7 +8316,104 @@
       "face_jump_max": 0.48479911542912657,
       "face_jump_rms": 0.049668348066679885
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
+  },
+  {
+    "recipe": "Versa-Negative-Std-1",
+    "display": "Versa Negative Std",
+    "author": "SerbanJPG",
+    "group": "ThirdParty/SerbanJPG",
+    "picture_control": "Versa Negative Std",
+    "file": "NikonRecipes_Versa-Negative-Std-1.xmp",
+    "uuid": "22599160F05658F79A983356941AFFB6",
+    "sha256": "8e06c3a3b8bf4ccf595f33262c1c1b63eac90ed14b24586e345ef80a9b310fd0",
+    "source_table_id": "25DCE17F92FD81842E4BCFC3CA015791",
+    "base": "Camera Flexible Color",
+    "camera": "Nikon Z 5 2",
+    "kit": "z5ii",
+    "fit": {
+      "mean": 0.43647297697472476,
+      "median": 0.3396182140727224,
+      "p95": 1.1242505001384844,
+      "sample_count": 21597,
+      "heldout": {
+        "count": 2137,
+        "mean": 0.45192647690458476,
+        "p95": 1.1466672860904992
+      }
+    },
+    "banding": {
+      "face_jump_p99": 0.32654982980031044,
+      "face_jump_max": 0.525045470907194,
+      "face_jump_rms": 0.10100792155434578
+    },
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes/tree/e3b71fb",
+    "added": "1.3.0"
+  },
+  {
+    "recipe": "Versa-Positive-Std-1",
+    "display": "Versa Positive Std",
+    "author": "SerbanJPG",
+    "group": "ThirdParty/SerbanJPG",
+    "picture_control": "Versa Positive Std",
+    "file": "NikonRecipes_Versa-Positive-Std-1.xmp",
+    "uuid": "F666B3CED14E51308E789FA9E780B9E9",
+    "sha256": "3bc6a687a822517450b7d232b9a9e991926bc6009b1642fc12ad17ff533b78a5",
+    "source_table_id": "60D234822C46A6622E5E5B74A4CA1BA8",
+    "base": "Camera Flexible Color",
+    "camera": "Nikon Z 5 2",
+    "kit": "z5ii",
+    "fit": {
+      "mean": 0.3158104201510889,
+      "median": 0.25015115029581303,
+      "p95": 0.7941555830920581,
+      "sample_count": 21382,
+      "heldout": {
+        "count": 2127,
+        "mean": 0.3281956196514835,
+        "p95": 0.8143142017587908
+      }
+    },
+    "banding": {
+      "face_jump_p99": 0.3266039562713621,
+      "face_jump_max": 0.5275886429687995,
+      "face_jump_rms": 0.09404551356796395
+    },
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes/tree/e3b71fb",
+    "added": "1.3.0"
+  },
+  {
+    "recipe": "Versa-Retro-Std",
+    "display": "Versa Retro Std",
+    "author": "SerbanJPG",
+    "group": "ThirdParty/SerbanJPG",
+    "picture_control": "Versa Retro Std",
+    "file": "NikonRecipes_Versa-Retro-Std.xmp",
+    "uuid": "3EE72DD9328E5EFAA92F0EFB178573F6",
+    "sha256": "20b6a6942668254f131bac253fa93fa6f65042069991751ed5c8aff3a47a96ab",
+    "source_table_id": "B9A203A4D64CF376B96868F6CF5ADF62",
+    "base": "Camera Flexible Color",
+    "camera": "Nikon Z 5 2",
+    "kit": "z5ii",
+    "fit": {
+      "mean": 0.3525575162685082,
+      "median": 0.2596579918322166,
+      "p95": 0.958392399649464,
+      "sample_count": 22313,
+      "heldout": {
+        "count": 2188,
+        "mean": 0.37361661847444155,
+        "p95": 0.9954035729994306
+      }
+    },
+    "banding": {
+      "face_jump_p99": 0.28696180841034236,
+      "face_jump_max": 0.5261276722429079,
+      "face_jump_rms": 0.08715669127388583
+    },
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes/tree/e3b71fb",
+    "added": "1.3.0"
   },
   {
     "recipe": "Vibrant_Lamoureux",
@@ -6879,7 +8444,8 @@
       "face_jump_max": 0.8306363446527681,
       "face_jump_rms": 0.12246309196222079
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "VintageA_BrittanyK",
@@ -6910,7 +8476,8 @@
       "face_jump_max": 0.6107104438812259,
       "face_jump_rms": 0.08189203942396656
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "VintageM_TSakai",
@@ -6941,7 +8508,8 @@
       "face_jump_max": 0.3747007197254425,
       "face_jump_rms": 0.06375164423036778
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "VintageTouch_Amy",
@@ -6972,7 +8540,8 @@
       "face_jump_max": 0.5359392860518727,
       "face_jump_rms": 0.0837125204801652
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "VintageVibe_Preston",
@@ -7003,7 +8572,8 @@
       "face_jump_max": 0.6735587180072848,
       "face_jump_rms": 0.11767664992925454
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "VitalityFilm_Pmango",
@@ -7034,7 +8604,8 @@
       "face_jump_max": 0.6673007061723861,
       "face_jump_rms": 0.10984121825610339
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "WL3",
@@ -7065,7 +8636,8 @@
       "face_jump_max": 0.9681266286462066,
       "face_jump_rms": 0.1317980179333825
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "WarmDimLight_Luna",
@@ -7096,7 +8668,8 @@
       "face_jump_max": 0.6829783612979188,
       "face_jump_rms": 0.08922245721408802
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "WarmPortrait_Y2",
@@ -7127,7 +8700,8 @@
       "face_jump_max": 0.4623421699273997,
       "face_jump_rms": 0.06951655519617429
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "Warm_Street_Ben",
@@ -7158,7 +8732,8 @@
       "face_jump_max": 0.7471230869886009,
       "face_jump_rms": 0.1257214974458161
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "WarmtonedPtt_Wazika",
@@ -7189,7 +8764,8 @@
       "face_jump_max": 0.6956036128697501,
       "face_jump_rms": 0.1056842477528763
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "Wedding_V1_Colour",
@@ -7220,7 +8796,8 @@
       "face_jump_max": 0.8635358576402483,
       "face_jump_rms": 0.15407298721186327
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "Wedding_V1_Mono",
@@ -7251,7 +8828,8 @@
       "face_jump_max": 0.26736891129018653,
       "face_jump_rms": 0.059703256040790256
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "Winter_Hues_Eeva",
@@ -7282,7 +8860,8 @@
       "face_jump_max": 1.005360012939426,
       "face_jump_rms": 0.13036881901476102
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   },
   {
     "recipe": "Yuragi_Hinami",
@@ -7313,6 +8892,7 @@
       "face_jump_max": 0.7763257252646096,
       "face_jump_rms": 0.11036461632259524
     },
-    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes"
+    "input_recipe_source": "https://github.com/shouryan01/Nikon-Recipes",
+    "added": "0.1.0"
   }
 ]

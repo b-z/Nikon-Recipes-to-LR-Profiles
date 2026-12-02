@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>NRLR - Nikon Recipes to LR Profiles</title>
-<meta name="description" content="Nikon Imaging Cloud recipes as adjustable Lightroom and Camera Raw profiles. Browse and compare all 236 conversions with NX Studio on four photographs.">
+<meta name="description" content="Nikon Imaging Cloud recipes as adjustable Lightroom and Camera Raw profiles. Browse and compare all __COUNT__ conversions with NX Studio on four photographs.">
 <style>
 :root {
   color-scheme: dark;
@@ -102,6 +102,7 @@ input[type=search], select { width: 100%; background: var(--canvas); border: 1px
 .recipe-button > span { min-width: 0; flex: 1; }
 .recipe-name, .recipe-meta { display: block; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .recipe-name { font-weight: 600; line-height: 1.3; }
+.new-badge { color: var(--warn); font-weight: 700; font-size: 11px; margin-right: 4px; }
 .recipe-meta { font-size: 12px; color: var(--muted); margin-top: 2px; }
 .favorite-button { flex: none; width: 36px; height: 40px; display: grid; place-items: center; background: none; border: 0; border-radius: 6px; color: var(--muted); }
 .favorite-button:hover { background: var(--panel-2); }
@@ -403,14 +404,14 @@ const STR = {
     whyTitle: 'Advantages over the official recipes',
     why1: '<b>Adjustable strength</b>: the Amount slider goes from 0 to 200%; the official recipes in NX Studio only come at a fixed strength.',
     why2: '<b>Cameras the official recipes do not support</b>: recipes only work on recent Nikon bodies with Flexible Color, and older bodies cannot use them even in NX Studio. Our profiles work with any RAW that Lightroom opens, including older Nikons and other brands.',
-    about3: 'In our tests most conversions reproduce the colors of the original recipe closely. On this site you can browse all 236 recipes and compare each conversion with NX Studio on four test photographs.',
+    about3: 'In our tests most conversions reproduce the colors of the original recipe closely. On this site you can browse all __COUNT__ recipes and compare each conversion with NX Studio on four test photographs.',
     about4: 'If something looks wrong, please <a href="' + LINKS.issues + '" target="_blank" rel="noopener">open an issue</a> on GitHub. Pull requests are welcome too; see <a href="' + LINKS.contributing + '" target="_blank" rel="noopener">how to contribute</a>.',
     welcomeStart: 'Start browsing',
     ctaDownload: 'Download LR profiles', ctaSponsor: '♥ Sponsor',
     installTitle: 'How to install', install1: '<b>Download</b>: <b>Download LR profiles</b> gets every recipe in one ZIP file. If you only want some of them, select a recipe in the list on this site and use <b>Download this recipe</b>.', install2: '<b>Import</b>: in the Lightroom or Camera Raw Profile Browser, choose Import Profiles and select the .xmp files. Restart Lightroom if they do not appear.', install3: '<b>Use</b>: choose a recipe in a group starting with NRLR Y9 (camera packs) or NRLR Y8 (Adobe pack) and adjust its strength (Amount); 100% gives the colors of the original recipe; 30–50% gives a subtle result.',
-    limitsTitle: 'Good to know', limits3: 'There are many Imaging Cloud recipes (236). You can pick the ones you like on this website and download only those.', limits2: 'Banding can still appear in smooth skies or bokeh. Please report cases on GitHub.',
+    limitsTitle: 'Good to know', limits3: 'There are many Imaging Cloud recipes (__COUNT__). You can pick the ones you like on this website and download only those.', limits2: 'Banding can still appear in smooth skies or bokeh. Please report cases on GitHub.',
     dlTitle: 'Download the Lightroom profiles',
-    dlText1: 'Each ZIP file (about 45 MB) holds the profiles of all 236 recipes, for Lightroom Classic, Lightroom and Photoshop Camera Raw. Unzip it and import the .xmp files in the Profile Browser; the README inside explains each step. The files are hosted on GitHub.',
+    dlText1: 'Each ZIP file (about 53 MB) holds the profiles of all __COUNT__ recipes, for Lightroom Classic, Lightroom and Photoshop Camera Raw. Unzip it and import the .xmp files in the Profile Browser; the README inside explains each step. The files are hosted on GitHub.',
     dlText2: 'Choose the camera you shoot with. The versions for Nikon bodies with Camera Flexible Color (Z 8, Z 9, Z f, Z6III, Z5II, Z50II, ZR) are built on it (Y9), with color tables measured on each camera, and come closest to NX Studio. For any other camera, choose the Adobe Standard version (Y8).', cameraLabel: 'Your camera', cameraAdobe: 'Other cameras · Adobe Standard (Y8)', dlZip: 'Download ZIP', rdTitle: 'Download {name}', rdText: 'The profile file depends on the camera. Choose the camera you shoot with; for a camera that is not listed, choose the Adobe Standard version.', rdDownload: 'Download XMP',
     dlText3: 'Only want some of them? Select a recipe in the list on this site and use <b>Download this recipe</b>.',
     close: 'Close', searchPlaceholder: 'Search recipe, author or folder', viewLabel: 'Order of the recipe list', menu: 'Menu',
@@ -450,14 +451,14 @@ const STR = {
     whyTitle: '相比官方云创的优势',
     why1: '<b>强度可调</b>：「数量」滑块从 0 到 200%；NX Studio 中的官方预设只能使用固定强度。',
     why2: '<b>支持官方配方不支持的相机</b>：云创配方只能用在具备 Flexible Color 的较新尼康机身上，旧机型即使在 NX Studio 里也无法套用。我们的版本适用于 Lightroom 能打开的任何 RAW，包括旧款尼康，甚至其他品牌的相机。',
-    about3: '经实测，大部分转换后的配方都能很好地还原原版配方的色彩。你可以在本网站浏览全部 236 款配方，并在四张测试照片上将转换效果与 NX Studio 原版逐一对比。',
+    about3: '经实测，大部分转换后的配方都能很好地还原原版配方的色彩。你可以在本网站浏览全部 __COUNT__ 款配方，并在四张测试照片上将转换效果与 NX Studio 原版逐一对比。',
     about4: '如果有任何问题，欢迎在 GitHub 上<a href="' + LINKS.issues + '" target="_blank" rel="noopener">提交 Issue</a> 反馈；也欢迎通过 Pull Request <a href="' + LINKS.contributing + '" target="_blank" rel="noopener">贡献代码</a>。',
     welcomeStart: '开始浏览',
     ctaDownload: '下载 LR 配置文件', ctaSponsor: '♥ 赞助',
     installTitle: '安装方法', install1: '<b>下载</b>：点击「下载 LR 配置文件」，获取包含全部配方的压缩包；只想要其中一部分的话，在网站的列表中选中配方后点击「下载本配方」。', install2: '<b>导入</b>：在 Lightroom 或 Camera Raw 的配置文件浏览器中选择「导入配置文件」，选中 .xmp 文件；如果没有出现，请重启 Lightroom。', install3: '<b>使用</b>：在以 NRLR Y9（机型版）或 NRLR Y8（Adobe 通用版）开头的分组中选择配方并调整强度；100% 为原版配方色彩；30–50% 效果较温和。',
-    limitsTitle: '注意事项', limits3: '全部云创配方数量较多（236 款），你可以在网站上挑选你喜欢的配方下载。', limits2: '平滑的天空或焦外仍可能出现断层，欢迎在 GitHub 上反馈。',
+    limitsTitle: '注意事项', limits3: '全部云创配方数量较多（__COUNT__ 款），你可以在网站上挑选你喜欢的配方下载。', limits2: '平滑的天空或焦外仍可能出现断层，欢迎在 GitHub 上反馈。',
     dlTitle: '下载 Lightroom 配置文件',
-    dlText1: '每个压缩包（约 45 MB）包含全部 236 款配方的配置文件，适用于 Lightroom Classic、Lightroom 和 Photoshop Camera Raw。解压后在配置文件浏览器中导入 .xmp 文件即可，压缩包里的 README 写有详细步骤。文件托管在 GitHub 上。',
+    dlText1: '每个压缩包（约 53 MB）包含全部 __COUNT__ 款配方的配置文件，适用于 Lightroom Classic、Lightroom 和 Photoshop Camera Raw。解压后在配置文件浏览器中导入 .xmp 文件即可，压缩包里的 README 写有详细步骤。文件托管在 GitHub 上。',
     dlText2: '请选择你使用的相机。有「相机 Flexible Color」的尼康机身（Z 8、Z 9、Z f、Z6III、Z5II、Z50II、ZR）的版本以它为基础（Y9），色彩表在各机型上分别测量，最接近 NX Studio；其他相机请选择 Adobe Standard 通用版（Y8）。', cameraLabel: '你的相机', cameraAdobe: '其他相机 · Adobe Standard 通用版（Y8）', dlZip: '下载压缩包', rdTitle: '下载「{name}」', rdText: '不同相机的配置文件不同，请选择你使用的相机；列表中没有的相机请选择 Adobe Standard 通用版。', rdDownload: '下载 XMP',
     dlText3: '只想要其中一部分的话，在网站的列表中选中配方后点击<b>「下载本配方」</b>。',
     close: '关闭', searchPlaceholder: '搜索配方、作者或文件夹', viewLabel: '配方列表排序方式', menu: '菜单',
@@ -497,14 +498,14 @@ const STR = {
     whyTitle: '公式レシピと比べた利点',
     why1: '<b>強さを調整できる</b>：適用量スライダーは 0〜200%。NX Studio の公式レシピは固定の強さでしか使えません。',
     why2: '<b>公式レシピが使えないカメラにも</b>：イメージングレシピは Flexible Color を備えた比較的新しいニコン機でしか使えず、古い機種では NX Studio でも適用できません。このプロジェクトのプロファイルは Lightroom で開けるあらゆる RAW に使えます。古いニコン機や他社のカメラでも使えます。',
-    about3: '検証では、ほとんどの変換が元のレシピの色をよく再現しています。このサイトでは 236 種類すべてのレシピを閲覧し、4 枚のテスト写真で NX Studio と 1 つずつ比較できます。',
+    about3: '検証では、ほとんどの変換が元のレシピの色をよく再現しています。このサイトでは __COUNT__ 種類すべてのレシピを閲覧し、4 枚のテスト写真で NX Studio と 1 つずつ比較できます。',
     about4: '問題があれば GitHub で<a href="' + LINKS.issues + '" target="_blank" rel="noopener">Issue を作成</a>してください。<a href="' + LINKS.contributing + '" target="_blank" rel="noopener">プルリクエスト</a>も歓迎します。',
     welcomeStart: '見てみる',
     ctaDownload: 'LR プロファイル', ctaSponsor: '♥ スポンサー',
     installTitle: 'インストール方法', install1: '<b>ダウンロード</b>：「LR プロファイル」ボタンから、すべてのレシピを 1 つの ZIP ファイルで入手できます。一部だけ欲しい場合は、サイトの一覧でレシピを選んで「このレシピをダウンロード」を押してください。', install2: '<b>読み込み</b>：Lightroom または Camera Raw のプロファイルブラウザーで「プロファイルを読み込み」を選び、.xmp ファイルを指定します。表示されない場合は Lightroom を再起動してください。', install3: '<b>使い方</b>：NRLR Y9（機種別パック）または NRLR Y8（Adobe パック）で始まるグループからレシピを選び、強さ（適用量）を調整します。100% で元のレシピの色になり、30〜50% で控えめな効果になります。',
-    limitsTitle: '注意点', limits3: 'イメージングクラウドのレシピは数が多い（236 種類）ので、このサイトで気に入ったものだけを選んでダウンロードできます。', limits2: '滑らかな空やボケで段差が出ることがあります。GitHub で報告をお願いします。',
+    limitsTitle: '注意点', limits3: 'イメージングクラウドのレシピは数が多い（__COUNT__ 種類）ので、このサイトで気に入ったものだけを選んでダウンロードできます。', limits2: '滑らかな空やボケで段差が出ることがあります。GitHub で報告をお願いします。',
     dlTitle: 'Lightroom プロファイルのダウンロード',
-    dlText1: '各 ZIP ファイル（約 45 MB）に 236 種類すべてのレシピのプロファイルが入っています。Lightroom Classic、Lightroom、Photoshop Camera Raw で使えます。展開してプロファイルブラウザーで .xmp ファイルを読み込んでください。手順は ZIP 内の README にあります。ファイルは GitHub で配布しています。',
+    dlText1: '各 ZIP ファイル（約 53 MB）に __COUNT__ 種類すべてのレシピのプロファイルが入っています。Lightroom Classic、Lightroom、Photoshop Camera Raw で使えます。展開してプロファイルブラウザーで .xmp ファイルを読み込んでください。手順は ZIP 内の README にあります。ファイルは GitHub で配布しています。',
     dlText2: 'お使いのカメラを選んでください。Camera Flexible Color のあるニコン機（Z 8、Z 9、Z f、Z6III、Z5II、Z50II、ZR）用はそれをベースにし（Y9）、カラーテーブルを機種ごとに測定しているため、NX Studio に最も近くなります。その他のカメラでは Adobe Standard 汎用版（Y8）を選んでください。', cameraLabel: 'お使いのカメラ', cameraAdobe: 'その他のカメラ · Adobe Standard 汎用版（Y8）', dlZip: 'ZIP をダウンロード', rdTitle: '「{name}」をダウンロード', rdText: 'プロファイルのファイルはカメラによって異なります。お使いのカメラを選んでください。一覧にないカメラでは Adobe Standard 汎用版を選んでください。', rdDownload: 'XMP をダウンロード',
     dlText3: '一部だけ欲しい場合は、サイトの一覧でレシピを選んで<b>「このレシピをダウンロード」</b>を押してください。',
     close: '閉じる', searchPlaceholder: 'レシピ名・作者・フォルダで検索', viewLabel: 'レシピ一覧の並べ方', menu: 'メニュー',
@@ -655,7 +656,7 @@ function favoriteButton(r) {
 function recipeRow(r) {
   const button = el('button', { type: 'button', class: 'recipe-button', 'aria-current': String(r.recipe === selected), 'data-recipe': r.recipe, title: r.display + ' — ' + recipeLabel(r) },
     img('images/thumbs/' + encodeURIComponent(r.recipe) + '.jpg', '', 'thumb'),
-    el('span', {}, el('span', { class: 'recipe-name', text: r.display }), el('span', { class: 'recipe-meta', text: recipeLabel(r) })));
+    el('span', {}, el('span', { class: 'recipe-name' }, ...(r.added === VERSION ? [el('span', { class: 'new-badge', text: '[New]' })] : []), r.display), el('span', { class: 'recipe-meta', text: recipeLabel(r) })));
   button.onclick = () => select(r.recipe, true);
   return el('div', { class: 'recipe-row' }, button, favoriteButton(r));
 }

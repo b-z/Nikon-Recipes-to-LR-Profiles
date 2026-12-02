@@ -1,6 +1,6 @@
 ## 安装与使用
 
-236 款尼康云创配方的 Lightroom / Camera Raw 配置文件。在线对比并单独下载：https://nikon-recipes-to-lr-profiles.pages.dev/
+278 款尼康云创配方的 Lightroom / Camera Raw 配置文件。在线对比并单独下载：https://nikon-recipes-to-lr-profiles.pages.dev/
 
 ### 安装
 

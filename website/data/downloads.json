@@ -4,12 +4,36 @@
   "np3": "https://raw.githubusercontent.com/shouryan01/Nikon-Recipes/2458e53bd07538749d3a30b5a6360f8ae18996e2/Nikon%20Creators/24Look_24Frames.NP3"
  },
  {
+  "recipe": "400VC",
+  "np3": "https://raw.githubusercontent.com/shouryan01/Nikon-Recipes/e3b71fb9f34437fdf7a4ac7a080303003217f9f2/Third%20Party%20Creators/Andy%20Smith/400VC.NP3"
+ },
+ {
   "recipe": "A-X+rossandhisjpegs",
   "np3": "https://raw.githubusercontent.com/shouryan01/Nikon-Recipes/2458e53bd07538749d3a30b5a6360f8ae18996e2/Third%20Party%20Creators/Ross%20And%20His%20JPEGs/A-X%2Brossandhisjpegs.NP3"
  },
  {
   "recipe": "AgU100",
   "np3": "https://raw.githubusercontent.com/shouryan01/Nikon-Recipes/2458e53bd07538749d3a30b5a6360f8ae18996e2/Third%20Party%20Creators/Stephen%20Morais/AgU100.NP3"
+ },
+ {
+  "recipe": "Agfa-Optima-4",
+  "np3": "https://raw.githubusercontent.com/shouryan01/Nikon-Recipes/e3b71fb9f34437fdf7a4ac7a080303003217f9f2/Third%20Party%20Creators/Serban/Agfa-Optima-4.NP3"
+ },
+ {
+  "recipe": "Agfa-RSX-II-1",
+  "np3": "https://raw.githubusercontent.com/shouryan01/Nikon-Recipes/e3b71fb9f34437fdf7a4ac7a080303003217f9f2/Third%20Party%20Creators/Serban/Agfa-RSX-II-1.NP3"
+ },
+ {
+  "recipe": "Agfa-Ultra",
+  "np3": "https://raw.githubusercontent.com/shouryan01/Nikon-Recipes/e3b71fb9f34437fdf7a4ac7a080303003217f9f2/Third%20Party%20Creators/Serban/Agfa-Ultra.NP3"
+ },
+ {
+  "recipe": "Agfa-XPS-160-4",
+  "np3": "https://raw.githubusercontent.com/shouryan01/Nikon-Recipes/e3b71fb9f34437fdf7a4ac7a080303003217f9f2/Third%20Party%20Creators/Serban/Agfa-XPS-160-4.NP3"
+ },
+ {
+  "recipe": "Agfachrome-Expired",
+  "np3": "https://raw.githubusercontent.com/shouryan01/Nikon-Recipes/e3b71fb9f34437fdf7a4ac7a080303003217f9f2/Third%20Party%20Creators/Serban/Agfachrome-Expired.NP3"
  },
  {
   "recipe": "AirGreen_Gunji",
@@ -100,6 +124,10 @@
   "np3": "https://raw.githubusercontent.com/shouryan01/Nikon-Recipes/2458e53bd07538749d3a30b5a6360f8ae18996e2/Nikon%20Creators/Catgrain_yw.NP3"
  },
  {
+  "recipe": "Chromia",
+  "np3": "https://raw.githubusercontent.com/shouryan01/Nikon-Recipes/e3b71fb9f34437fdf7a4ac7a080303003217f9f2/Third%20Party%20Creators/Blair%20Maynes/Chromia.NP3"
+ },
+ {
   "recipe": "CineAchromic",
   "np3": "https://raw.githubusercontent.com/shouryan01/Nikon-Recipes/2458e53bd07538749d3a30b5a6360f8ae18996e2/Nikon%20Creators/CineAchromic.NP3"
  },
@@ -142,6 +170,14 @@
  {
   "recipe": "CineM_LUIZCLAS",
   "np3": "https://raw.githubusercontent.com/shouryan01/Nikon-Recipes/2458e53bd07538749d3a30b5a6360f8ae18996e2/Nikon%20Creators/CineM_LUIZCLAS.NP3"
+ },
+ {
+  "recipe": "Cinematic-Film-250D-1",
+  "np3": "https://raw.githubusercontent.com/shouryan01/Nikon-Recipes/e3b71fb9f34437fdf7a4ac7a080303003217f9f2/Third%20Party%20Creators/Serban/Cinematic-Film-250D-1.NP3"
+ },
+ {
+  "recipe": "Civic",
+  "np3": "https://raw.githubusercontent.com/shouryan01/Nikon-Recipes/e3b71fb9f34437fdf7a4ac7a080303003217f9f2/Third%20Party%20Creators/Blair%20Maynes/Civic.NP3"
  },
  {
   "recipe": "Classic_Chrome",
@@ -188,6 +224,10 @@
   "np3": "https://raw.githubusercontent.com/shouryan01/Nikon-Recipes/2458e53bd07538749d3a30b5a6360f8ae18996e2/Nikon%20Creators/ClrPortrait_TSakai.NP3"
  },
  {
+  "recipe": "Clubhouse_BW",
+  "np3": "https://raw.githubusercontent.com/shouryan01/Nikon-Recipes/e3b71fb9f34437fdf7a4ac7a080303003217f9f2/Third%20Party%20Creators/Blair%20Maynes/Clubhouse%20BW.NP3"
+ },
+ {
   "recipe": "Coastal_Glow_NM",
   "np3": "https://raw.githubusercontent.com/shouryan01/Nikon-Recipes/2458e53bd07538749d3a30b5a6360f8ae18996e2/Nikon%20Creators/Coastal%20Glow_NM.NP3"
  },
@@ -212,8 +252,16 @@
   "np3": "https://raw.githubusercontent.com/shouryan01/Nikon-Recipes/2458e53bd07538749d3a30b5a6360f8ae18996e2/Nikon%20Creators/DawnHues_Leno.NP3"
  },
  {
+  "recipe": "Downshift",
+  "np3": "https://raw.githubusercontent.com/shouryan01/Nikon-Recipes/e3b71fb9f34437fdf7a4ac7a080303003217f9f2/Third%20Party%20Creators/Serban/Downshift.NP3"
+ },
+ {
   "recipe": "E100",
   "np3": "https://raw.githubusercontent.com/shouryan01/Nikon-Recipes/2458e53bd07538749d3a30b5a6360f8ae18996e2/Third%20Party%20Creators/Stephen%20Morais/E100.NP3"
+ },
+ {
+  "recipe": "EGGLE",
+  "np3": "https://raw.githubusercontent.com/shouryan01/Nikon-Recipes/e3b71fb9f34437fdf7a4ac7a080303003217f9f2/Third%20Party%20Creators/Andy%20Smith/EGGLE.NP3"
  },
  {
   "recipe": "EmotionalB&W_Wazika",
@@ -288,6 +336,14 @@
   "np3": "https://raw.githubusercontent.com/shouryan01/Nikon-Recipes/2458e53bd07538749d3a30b5a6360f8ae18996e2/Third%20Party%20Creators/Filmstill/Filmstill%27s%20Velvia.NP3"
  },
  {
+  "recipe": "Flagstone",
+  "np3": "https://raw.githubusercontent.com/shouryan01/Nikon-Recipes/e3b71fb9f34437fdf7a4ac7a080303003217f9f2/Third%20Party%20Creators/Blair%20Maynes/Flagstone.NP3"
+ },
+ {
+  "recipe": "Fujicolor-S",
+  "np3": "https://raw.githubusercontent.com/shouryan01/Nikon-Recipes/e3b71fb9f34437fdf7a4ac7a080303003217f9f2/Third%20Party%20Creators/Serban/Fujicolor-S.NP3"
+ },
+ {
   "recipe": "GlowUp_Preston",
   "np3": "https://raw.githubusercontent.com/shouryan01/Nikon-Recipes/2458e53bd07538749d3a30b5a6360f8ae18996e2/Nikon%20Creators/GlowUp_Preston.NP3"
  },
@@ -328,12 +384,20 @@
   "np3": "https://raw.githubusercontent.com/shouryan01/Nikon-Recipes/2458e53bd07538749d3a30b5a6360f8ae18996e2/Nikon%20Creators/HT%20Harmony_HanaaT.NP3"
  },
  {
+  "recipe": "Hawthorn",
+  "np3": "https://raw.githubusercontent.com/shouryan01/Nikon-Recipes/e3b71fb9f34437fdf7a4ac7a080303003217f9f2/Third%20Party%20Creators/Serban/Hawthorn.NP3"
+ },
+ {
   "recipe": "HazyMemories_Julia",
   "np3": "https://raw.githubusercontent.com/shouryan01/Nikon-Recipes/2458e53bd07538749d3a30b5a6360f8ae18996e2/Nikon%20Creators/HazyMemories_Julia.NP3"
  },
  {
   "recipe": "Heartwarming_YoheiS",
   "np3": "https://raw.githubusercontent.com/shouryan01/Nikon-Recipes/2458e53bd07538749d3a30b5a6360f8ae18996e2/Nikon%20Creators/Heartwarming_YoheiS.NP3"
+ },
+ {
+  "recipe": "Helix_BW",
+  "np3": "https://raw.githubusercontent.com/shouryan01/Nikon-Recipes/e3b71fb9f34437fdf7a4ac7a080303003217f9f2/Third%20Party%20Creators/Blair%20Maynes/Helix%20BW.NP3"
  },
  {
   "recipe": "Hidamari_Haruka",
@@ -352,8 +416,20 @@
   "np3": "https://raw.githubusercontent.com/shouryan01/Nikon-Recipes/2458e53bd07538749d3a30b5a6360f8ae18996e2/Nikon%20Creators/IndoorHarmony_Julia.NP3"
  },
  {
+  "recipe": "JPortra",
+  "np3": "https://raw.githubusercontent.com/shouryan01/Nikon-Recipes/e3b71fb9f34437fdf7a4ac7a080303003217f9f2/Third%20Party%20Creators/J.%20Alejandre/JPortra.NP3"
+ },
+ {
+  "recipe": "JPortraHi",
+  "np3": "https://raw.githubusercontent.com/shouryan01/Nikon-Recipes/e3b71fb9f34437fdf7a4ac7a080303003217f9f2/Third%20Party%20Creators/J.%20Alejandre/JPortraHi.NP3"
+ },
+ {
   "recipe": "Japanesque_Arashida",
   "np3": "https://raw.githubusercontent.com/shouryan01/Nikon-Recipes/2458e53bd07538749d3a30b5a6360f8ae18996e2/Nikon%20Creators/Japanesque_Arashida.NP3"
+ },
+ {
+  "recipe": "Juniper",
+  "np3": "https://raw.githubusercontent.com/shouryan01/Nikon-Recipes/e3b71fb9f34437fdf7a4ac7a080303003217f9f2/Third%20Party%20Creators/Serban/Juniper.NP3"
  },
  {
   "recipe": "KCHROME",
@@ -370,6 +446,14 @@
  {
   "recipe": "KG200P1",
   "np3": "https://raw.githubusercontent.com/shouryan01/Nikon-Recipes/2458e53bd07538749d3a30b5a6360f8ae18996e2/Third%20Party%20Creators/Stephen%20Morais/KG200P1.NP3"
+ },
+ {
+  "recipe": "KNATURAL",
+  "np3": "https://raw.githubusercontent.com/shouryan01/Nikon-Recipes/e3b71fb9f34437fdf7a4ac7a080303003217f9f2/Third%20Party%20Creators/Andy%20Smith/KNATURAL.NP3"
+ },
+ {
+  "recipe": "KNATURAL_COOL",
+  "np3": "https://raw.githubusercontent.com/shouryan01/Nikon-Recipes/e3b71fb9f34437fdf7a4ac7a080303003217f9f2/Third%20Party%20Creators/Andy%20Smith/KNATURAL%20COOL.NP3"
  },
  {
   "recipe": "KOLORA",
@@ -396,12 +480,32 @@
   "np3": "https://raw.githubusercontent.com/shouryan01/Nikon-Recipes/2458e53bd07538749d3a30b5a6360f8ae18996e2/NikonPC/Kodachrome.NP3"
  },
  {
+  "recipe": "Kodacolor-S",
+  "np3": "https://raw.githubusercontent.com/shouryan01/Nikon-Recipes/e3b71fb9f34437fdf7a4ac7a080303003217f9f2/Third%20Party%20Creators/Serban/Kodacolor-S.NP3"
+ },
+ {
   "recipe": "Kota-Green_TAKASU",
   "np3": "https://raw.githubusercontent.com/shouryan01/Nikon-Recipes/2458e53bd07538749d3a30b5a6360f8ae18996e2/Nikon%20Creators/Kota-Green_TAKASU.NP3"
  },
  {
   "recipe": "L100",
   "np3": "https://raw.githubusercontent.com/shouryan01/Nikon-Recipes/2458e53bd07538749d3a30b5a6360f8ae18996e2/Third%20Party%20Creators/Stephen%20Morais/L100.NP3"
+ },
+ {
+  "recipe": "LUX-B-W-HC",
+  "np3": "https://raw.githubusercontent.com/shouryan01/Nikon-Recipes/e3b71fb9f34437fdf7a4ac7a080303003217f9f2/Third%20Party%20Creators/Serban/LUX-B-W-HC.NP3"
+ },
+ {
+  "recipe": "LUX-Brass",
+  "np3": "https://raw.githubusercontent.com/shouryan01/Nikon-Recipes/e3b71fb9f34437fdf7a4ac7a080303003217f9f2/Third%20Party%20Creators/Serban/LUX-Brass.NP3"
+ },
+ {
+  "recipe": "LUX-Chrome",
+  "np3": "https://raw.githubusercontent.com/shouryan01/Nikon-Recipes/e3b71fb9f34437fdf7a4ac7a080303003217f9f2/Third%20Party%20Creators/Serban/LUX-Chrome.NP3"
+ },
+ {
+  "recipe": "LUX-Eternal",
+  "np3": "https://raw.githubusercontent.com/shouryan01/Nikon-Recipes/e3b71fb9f34437fdf7a4ac7a080303003217f9f2/Third%20Party%20Creators/Serban/LUX-Eternal.NP3"
  },
  {
   "recipe": "LeicaSTD",
@@ -560,6 +664,22 @@
   "np3": "https://raw.githubusercontent.com/shouryan01/Nikon-Recipes/2458e53bd07538749d3a30b5a6360f8ae18996e2/Nikon%20Creators/MatteBlueGray_tanco.NP3"
  },
  {
+  "recipe": "Modern-Chrome-Hi",
+  "np3": "https://raw.githubusercontent.com/shouryan01/Nikon-Recipes/e3b71fb9f34437fdf7a4ac7a080303003217f9f2/Third%20Party%20Creators/Serban/Modern-Chrome-Hi.NP3"
+ },
+ {
+  "recipe": "Modern-Chrome-Lo",
+  "np3": "https://raw.githubusercontent.com/shouryan01/Nikon-Recipes/e3b71fb9f34437fdf7a4ac7a080303003217f9f2/Third%20Party%20Creators/Serban/Modern-Chrome-Lo.NP3"
+ },
+ {
+  "recipe": "Modern-Chrome-Std",
+  "np3": "https://raw.githubusercontent.com/shouryan01/Nikon-Recipes/e3b71fb9f34437fdf7a4ac7a080303003217f9f2/Third%20Party%20Creators/Serban/Modern-Chrome-Std.NP3"
+ },
+ {
+  "recipe": "Modern-Kodachrome",
+  "np3": "https://raw.githubusercontent.com/shouryan01/Nikon-Recipes/e3b71fb9f34437fdf7a4ac7a080303003217f9f2/Third%20Party%20Creators/Serban/Modern-Kodachrome.NP3"
+ },
+ {
   "recipe": "MoistureGn_HirokiN",
   "np3": "https://raw.githubusercontent.com/shouryan01/Nikon-Recipes/2458e53bd07538749d3a30b5a6360f8ae18996e2/Nikon%20Creators/MoistureGn_HirokiN.NP3"
  },
@@ -676,8 +796,32 @@
   "np3": "https://raw.githubusercontent.com/shouryan01/Nikon-Recipes/2458e53bd07538749d3a30b5a6360f8ae18996e2/Nikon%20Creators/NightsLike_Dondre.NP3"
  },
  {
+  "recipe": "OVEREXPOSEME_Pastels",
+  "np3": "https://raw.githubusercontent.com/shouryan01/Nikon-Recipes/e3b71fb9f34437fdf7a4ac7a080303003217f9f2/Third%20Party%20Creators/Andy%20Smith/OVEREXPOSEME%20Pastels.NP3"
+ },
+ {
+  "recipe": "Onipan-HC",
+  "np3": "https://raw.githubusercontent.com/shouryan01/Nikon-Recipes/e3b71fb9f34437fdf7a4ac7a080303003217f9f2/Third%20Party%20Creators/Serban/Onipan-HC.NP3"
+ },
+ {
+  "recipe": "Onipan-HC--R",
+  "np3": "https://raw.githubusercontent.com/shouryan01/Nikon-Recipes/e3b71fb9f34437fdf7a4ac7a080303003217f9f2/Third%20Party%20Creators/Serban/Onipan-HC--R.NP3"
+ },
+ {
+  "recipe": "Onipan-Std",
+  "np3": "https://raw.githubusercontent.com/shouryan01/Nikon-Recipes/e3b71fb9f34437fdf7a4ac7a080303003217f9f2/Third%20Party%20Creators/Serban/Onipan-Std.NP3"
+ },
+ {
   "recipe": "OptiColour200",
   "np3": "https://raw.githubusercontent.com/shouryan01/Nikon-Recipes/2458e53bd07538749d3a30b5a6360f8ae18996e2/Third%20Party%20Creators/Stephen%20Morais/OptiColour200.NP3"
+ },
+ {
+  "recipe": "PRO400H-Plus",
+  "np3": "https://raw.githubusercontent.com/shouryan01/Nikon-Recipes/e3b71fb9f34437fdf7a4ac7a080303003217f9f2/Third%20Party%20Creators/Serban/PRO400H-Plus.NP3"
+ },
+ {
+  "recipe": "PRO400H-Std",
+  "np3": "https://raw.githubusercontent.com/shouryan01/Nikon-Recipes/e3b71fb9f34437fdf7a4ac7a080303003217f9f2/Third%20Party%20Creators/Serban/PRO400H-Std.NP3"
  },
  {
   "recipe": "PainterlyLight_DAnn",
@@ -760,6 +904,10 @@
   "np3": "https://raw.githubusercontent.com/shouryan01/Nikon-Recipes/2458e53bd07538749d3a30b5a6360f8ae18996e2/Nikon%20Creators/RedM_LUIZCLAS.NP3"
  },
  {
+  "recipe": "RetroDigitalFilm1.2",
+  "np3": "https://raw.githubusercontent.com/shouryan01/Nikon-Recipes/e3b71fb9f34437fdf7a4ac7a080303003217f9f2/Third%20Party%20Creators/J.%20Alejandre/RetroDigitalFilm1.2.NP3"
+ },
+ {
   "recipe": "RoseOldFilm_hinano",
   "np3": "https://raw.githubusercontent.com/shouryan01/Nikon-Recipes/2458e53bd07538749d3a30b5a6360f8ae18996e2/Nikon%20Creators/RoseOldFilm_hinano.NP3"
  },
@@ -794,6 +942,10 @@
  {
   "recipe": "Scott's_Vintage_Film_HI",
   "np3": "https://raw.githubusercontent.com/shouryan01/Nikon-Recipes/2458e53bd07538749d3a30b5a6360f8ae18996e2/Third%20Party%20Creators/Scott%20Tucker/Scott%27s%20Vintage%20Film%20HI.NP3"
+ },
+ {
+  "recipe": "Serna_Cinema",
+  "np3": "https://raw.githubusercontent.com/shouryan01/Nikon-Recipes/e3b71fb9f34437fdf7a4ac7a080303003217f9f2/Third%20Party%20Creators/J.%20Alejandre/Serna%20Cinema.NP3"
  },
  {
   "recipe": "SetouchiBlue_Noci",
@@ -852,6 +1004,10 @@
   "np3": "https://raw.githubusercontent.com/shouryan01/Nikon-Recipes/2458e53bd07538749d3a30b5a6360f8ae18996e2/Nikon%20Creators/SunsetReset_Baek.NP3"
  },
  {
+  "recipe": "Superia-Premium-400",
+  "np3": "https://raw.githubusercontent.com/shouryan01/Nikon-Recipes/e3b71fb9f34437fdf7a4ac7a080303003217f9f2/Third%20Party%20Creators/Serban/Superia-Premium-400.NP3"
+ },
+ {
   "recipe": "T&O_BrandonW",
   "np3": "https://raw.githubusercontent.com/shouryan01/Nikon-Recipes/2458e53bd07538749d3a30b5a6360f8ae18996e2/Nikon%20Creators/T%26O_BrandonW.NP3"
  },
@@ -882,6 +1038,18 @@
  {
   "recipe": "VINTAGE_FILM_Ludwig",
   "np3": "https://raw.githubusercontent.com/shouryan01/Nikon-Recipes/2458e53bd07538749d3a30b5a6360f8ae18996e2/Nikon%20Creators/VINTAGE_FILM_Ludwig.NP3"
+ },
+ {
+  "recipe": "Versa-Negative-Std-1",
+  "np3": "https://raw.githubusercontent.com/shouryan01/Nikon-Recipes/e3b71fb9f34437fdf7a4ac7a080303003217f9f2/Third%20Party%20Creators/Serban/Versa-Negative-Std-1.NP3"
+ },
+ {
+  "recipe": "Versa-Positive-Std-1",
+  "np3": "https://raw.githubusercontent.com/shouryan01/Nikon-Recipes/e3b71fb9f34437fdf7a4ac7a080303003217f9f2/Third%20Party%20Creators/Serban/Versa-Positive-Std-1.NP3"
+ },
+ {
+  "recipe": "Versa-Retro-Std",
+  "np3": "https://raw.githubusercontent.com/shouryan01/Nikon-Recipes/e3b71fb9f34437fdf7a4ac7a080303003217f9f2/Third%20Party%20Creators/Serban/Versa-Retro-Std.NP3"
  },
  {
   "recipe": "Vibrant_Lamoureux",

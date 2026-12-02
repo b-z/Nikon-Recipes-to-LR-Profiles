@@ -1,6 +1,6 @@
 ## インストールと使い方
 
-Nikon Imaging Cloud の 236 種類のレシピを Lightroom / Camera Raw のプロファイルにしたものです。オンラインでの比較と 1 つずつのダウンロード：https://nikon-recipes-to-lr-profiles.pages.dev/
+Nikon Imaging Cloud の 278 種類のレシピを Lightroom / Camera Raw のプロファイルにしたものです。オンラインでの比較と 1 つずつのダウンロード：https://nikon-recipes-to-lr-profiles.pages.dev/
 
 ### インストール
 

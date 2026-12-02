@@ -11,6 +11,16 @@
  },
  {
   "photo": "9046",
+  "recipe": "400VC",
+  "path": "images/nx/9046_400VC.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "9046",
   "recipe": "A-X+rossandhisjpegs",
   "path": "images/nx/9046_A-X+rossandhisjpegs.jpg",
   "source_dimensions": [
@@ -23,6 +33,56 @@
   "photo": "9046",
   "recipe": "AgU100",
   "path": "images/nx/9046_AgU100.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "9046",
+  "recipe": "Agfa-Optima-4",
+  "path": "images/nx/9046_Agfa-Optima-4.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "9046",
+  "recipe": "Agfa-RSX-II-1",
+  "path": "images/nx/9046_Agfa-RSX-II-1.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "9046",
+  "recipe": "Agfa-Ultra",
+  "path": "images/nx/9046_Agfa-Ultra.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "9046",
+  "recipe": "Agfa-XPS-160-4",
+  "path": "images/nx/9046_Agfa-XPS-160-4.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "9046",
+  "recipe": "Agfachrome-Expired",
+  "path": "images/nx/9046_Agfachrome-Expired.jpg",
   "source_dimensions": [
    8256,
    5504
@@ -251,6 +311,16 @@
  },
  {
   "photo": "9046",
+  "recipe": "Chromia",
+  "path": "images/nx/9046_Chromia.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "9046",
   "recipe": "CineAchromic",
   "path": "images/nx/9046_CineAchromic.jpg",
   "source_dimensions": [
@@ -353,6 +423,26 @@
   "photo": "9046",
   "recipe": "CineM_LUIZCLAS",
   "path": "images/nx/9046_CineM_LUIZCLAS.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "9046",
+  "recipe": "Cinematic-Film-250D-1",
+  "path": "images/nx/9046_Cinematic-Film-250D-1.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "9046",
+  "recipe": "Civic",
+  "path": "images/nx/9046_Civic.jpg",
   "source_dimensions": [
    8256,
    5504
@@ -471,6 +561,16 @@
  },
  {
   "photo": "9046",
+  "recipe": "Clubhouse_BW",
+  "path": "images/nx/9046_Clubhouse_BW.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "9046",
   "recipe": "Coastal_Glow_NM",
   "path": "images/nx/9046_Coastal_Glow_NM.jpg",
   "source_dimensions": [
@@ -531,8 +631,28 @@
  },
  {
   "photo": "9046",
+  "recipe": "Downshift",
+  "path": "images/nx/9046_Downshift.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "9046",
   "recipe": "E100",
   "path": "images/nx/9046_E100.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "9046",
+  "recipe": "EGGLE",
+  "path": "images/nx/9046_EGGLE.jpg",
   "source_dimensions": [
    8256,
    5504
@@ -721,6 +841,26 @@
  },
  {
   "photo": "9046",
+  "recipe": "Flagstone",
+  "path": "images/nx/9046_Flagstone.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "9046",
+  "recipe": "Fujicolor-S",
+  "path": "images/nx/9046_Fujicolor-S.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "9046",
   "recipe": "GlowUp_Preston",
   "path": "images/nx/9046_GlowUp_Preston.jpg",
   "source_dimensions": [
@@ -821,6 +961,16 @@
  },
  {
   "photo": "9046",
+  "recipe": "Hawthorn",
+  "path": "images/nx/9046_Hawthorn.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "9046",
   "recipe": "HazyMemories_Julia",
   "path": "images/nx/9046_HazyMemories_Julia.jpg",
   "source_dimensions": [
@@ -833,6 +983,16 @@
   "photo": "9046",
   "recipe": "Heartwarming_YoheiS",
   "path": "images/nx/9046_Heartwarming_YoheiS.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "9046",
+  "recipe": "Helix_BW",
+  "path": "images/nx/9046_Helix_BW.jpg",
   "source_dimensions": [
    8256,
    5504
@@ -881,8 +1041,38 @@
  },
  {
   "photo": "9046",
+  "recipe": "JPortra",
+  "path": "images/nx/9046_JPortra.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "9046",
+  "recipe": "JPortraHi",
+  "path": "images/nx/9046_JPortraHi.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "9046",
   "recipe": "Japanesque_Arashida",
   "path": "images/nx/9046_Japanesque_Arashida.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "9046",
+  "recipe": "Juniper",
+  "path": "images/nx/9046_Juniper.jpg",
   "source_dimensions": [
    8256,
    5504
@@ -923,6 +1113,26 @@
   "photo": "9046",
   "recipe": "KG200P1",
   "path": "images/nx/9046_KG200P1.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "9046",
+  "recipe": "KNATURAL",
+  "path": "images/nx/9046_KNATURAL.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "9046",
+  "recipe": "KNATURAL_COOL",
+  "path": "images/nx/9046_KNATURAL_COOL.jpg",
   "source_dimensions": [
    8256,
    5504
@@ -991,6 +1201,16 @@
  },
  {
   "photo": "9046",
+  "recipe": "Kodacolor-S",
+  "path": "images/nx/9046_Kodacolor-S.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "9046",
   "recipe": "Kota-Green_TAKASU",
   "path": "images/nx/9046_Kota-Green_TAKASU.jpg",
   "source_dimensions": [
@@ -1003,6 +1223,46 @@
   "photo": "9046",
   "recipe": "L100",
   "path": "images/nx/9046_L100.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "9046",
+  "recipe": "LUX-B-W-HC",
+  "path": "images/nx/9046_LUX-B-W-HC.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "9046",
+  "recipe": "LUX-Brass",
+  "path": "images/nx/9046_LUX-Brass.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "9046",
+  "recipe": "LUX-Chrome",
+  "path": "images/nx/9046_LUX-Chrome.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "9046",
+  "recipe": "LUX-Eternal",
+  "path": "images/nx/9046_LUX-Eternal.jpg",
   "source_dimensions": [
    8256,
    5504
@@ -1401,6 +1661,46 @@
  },
  {
   "photo": "9046",
+  "recipe": "Modern-Chrome-Hi",
+  "path": "images/nx/9046_Modern-Chrome-Hi.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "9046",
+  "recipe": "Modern-Chrome-Lo",
+  "path": "images/nx/9046_Modern-Chrome-Lo.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "9046",
+  "recipe": "Modern-Chrome-Std",
+  "path": "images/nx/9046_Modern-Chrome-Std.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "9046",
+  "recipe": "Modern-Kodachrome",
+  "path": "images/nx/9046_Modern-Kodachrome.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "9046",
   "recipe": "MoistureGn_HirokiN",
   "path": "images/nx/9046_MoistureGn_HirokiN.jpg",
   "source_dimensions": [
@@ -1691,8 +1991,68 @@
  },
  {
   "photo": "9046",
+  "recipe": "OVEREXPOSEME_Pastels",
+  "path": "images/nx/9046_OVEREXPOSEME_Pastels.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "9046",
+  "recipe": "Onipan-HC",
+  "path": "images/nx/9046_Onipan-HC.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "9046",
+  "recipe": "Onipan-HC--R",
+  "path": "images/nx/9046_Onipan-HC--R.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "9046",
+  "recipe": "Onipan-Std",
+  "path": "images/nx/9046_Onipan-Std.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "9046",
   "recipe": "OptiColour200",
   "path": "images/nx/9046_OptiColour200.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "9046",
+  "recipe": "PRO400H-Plus",
+  "path": "images/nx/9046_PRO400H-Plus.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "9046",
+  "recipe": "PRO400H-Std",
+  "path": "images/nx/9046_PRO400H-Std.jpg",
   "source_dimensions": [
    8256,
    5504
@@ -1901,6 +2261,16 @@
  },
  {
   "photo": "9046",
+  "recipe": "RetroDigitalFilm1.2",
+  "path": "images/nx/9046_RetroDigitalFilm1.2.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "9046",
   "recipe": "RoseOldFilm_hinano",
   "path": "images/nx/9046_RoseOldFilm_hinano.jpg",
   "source_dimensions": [
@@ -1983,6 +2353,16 @@
   "photo": "9046",
   "recipe": "Scott's_Vintage_Film_HI",
   "path": "images/nx/9046_Scott's_Vintage_Film_HI.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "9046",
+  "recipe": "Serna_Cinema",
+  "path": "images/nx/9046_Serna_Cinema.jpg",
   "source_dimensions": [
    8256,
    5504
@@ -2131,6 +2511,16 @@
  },
  {
   "photo": "9046",
+  "recipe": "Superia-Premium-400",
+  "path": "images/nx/9046_Superia-Premium-400.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "9046",
   "recipe": "T&O_BrandonW",
   "path": "images/nx/9046_T&O_BrandonW.jpg",
   "source_dimensions": [
@@ -2203,6 +2593,36 @@
   "photo": "9046",
   "recipe": "VINTAGE_FILM_Ludwig",
   "path": "images/nx/9046_VINTAGE_FILM_Ludwig.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "9046",
+  "recipe": "Versa-Negative-Std-1",
+  "path": "images/nx/9046_Versa-Negative-Std-1.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "9046",
+  "recipe": "Versa-Positive-Std-1",
+  "path": "images/nx/9046_Versa-Positive-Std-1.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "9046",
+  "recipe": "Versa-Retro-Std",
+  "path": "images/nx/9046_Versa-Retro-Std.jpg",
   "source_dimensions": [
    8256,
    5504
@@ -2371,6 +2791,16 @@
  },
  {
   "photo": "2849",
+  "recipe": "400VC",
+  "path": "images/nx/2849_400VC.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "2849",
   "recipe": "A-X+rossandhisjpegs",
   "path": "images/nx/2849_A-X+rossandhisjpegs.jpg",
   "source_dimensions": [
@@ -2383,6 +2813,56 @@
   "photo": "2849",
   "recipe": "AgU100",
   "path": "images/nx/2849_AgU100.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "2849",
+  "recipe": "Agfa-Optima-4",
+  "path": "images/nx/2849_Agfa-Optima-4.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "2849",
+  "recipe": "Agfa-RSX-II-1",
+  "path": "images/nx/2849_Agfa-RSX-II-1.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "2849",
+  "recipe": "Agfa-Ultra",
+  "path": "images/nx/2849_Agfa-Ultra.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "2849",
+  "recipe": "Agfa-XPS-160-4",
+  "path": "images/nx/2849_Agfa-XPS-160-4.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "2849",
+  "recipe": "Agfachrome-Expired",
+  "path": "images/nx/2849_Agfachrome-Expired.jpg",
   "source_dimensions": [
    8256,
    5504
@@ -2611,6 +3091,16 @@
  },
  {
   "photo": "2849",
+  "recipe": "Chromia",
+  "path": "images/nx/2849_Chromia.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "2849",
   "recipe": "CineAchromic",
   "path": "images/nx/2849_CineAchromic.jpg",
   "source_dimensions": [
@@ -2713,6 +3203,26 @@
   "photo": "2849",
   "recipe": "CineM_LUIZCLAS",
   "path": "images/nx/2849_CineM_LUIZCLAS.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "2849",
+  "recipe": "Cinematic-Film-250D-1",
+  "path": "images/nx/2849_Cinematic-Film-250D-1.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "2849",
+  "recipe": "Civic",
+  "path": "images/nx/2849_Civic.jpg",
   "source_dimensions": [
    8256,
    5504
@@ -2831,6 +3341,16 @@
  },
  {
   "photo": "2849",
+  "recipe": "Clubhouse_BW",
+  "path": "images/nx/2849_Clubhouse_BW.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "2849",
   "recipe": "Coastal_Glow_NM",
   "path": "images/nx/2849_Coastal_Glow_NM.jpg",
   "source_dimensions": [
@@ -2891,8 +3411,28 @@
  },
  {
   "photo": "2849",
+  "recipe": "Downshift",
+  "path": "images/nx/2849_Downshift.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "2849",
   "recipe": "E100",
   "path": "images/nx/2849_E100.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "2849",
+  "recipe": "EGGLE",
+  "path": "images/nx/2849_EGGLE.jpg",
   "source_dimensions": [
    8256,
    5504
@@ -3081,6 +3621,26 @@
  },
  {
   "photo": "2849",
+  "recipe": "Flagstone",
+  "path": "images/nx/2849_Flagstone.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "2849",
+  "recipe": "Fujicolor-S",
+  "path": "images/nx/2849_Fujicolor-S.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "2849",
   "recipe": "GlowUp_Preston",
   "path": "images/nx/2849_GlowUp_Preston.jpg",
   "source_dimensions": [
@@ -3181,6 +3741,16 @@
  },
  {
   "photo": "2849",
+  "recipe": "Hawthorn",
+  "path": "images/nx/2849_Hawthorn.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "2849",
   "recipe": "HazyMemories_Julia",
   "path": "images/nx/2849_HazyMemories_Julia.jpg",
   "source_dimensions": [
@@ -3193,6 +3763,16 @@
   "photo": "2849",
   "recipe": "Heartwarming_YoheiS",
   "path": "images/nx/2849_Heartwarming_YoheiS.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "2849",
+  "recipe": "Helix_BW",
+  "path": "images/nx/2849_Helix_BW.jpg",
   "source_dimensions": [
    8256,
    5504
@@ -3241,8 +3821,38 @@
  },
  {
   "photo": "2849",
+  "recipe": "JPortra",
+  "path": "images/nx/2849_JPortra.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "2849",
+  "recipe": "JPortraHi",
+  "path": "images/nx/2849_JPortraHi.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "2849",
   "recipe": "Japanesque_Arashida",
   "path": "images/nx/2849_Japanesque_Arashida.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "2849",
+  "recipe": "Juniper",
+  "path": "images/nx/2849_Juniper.jpg",
   "source_dimensions": [
    8256,
    5504
@@ -3283,6 +3893,26 @@
   "photo": "2849",
   "recipe": "KG200P1",
   "path": "images/nx/2849_KG200P1.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "2849",
+  "recipe": "KNATURAL",
+  "path": "images/nx/2849_KNATURAL.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "2849",
+  "recipe": "KNATURAL_COOL",
+  "path": "images/nx/2849_KNATURAL_COOL.jpg",
   "source_dimensions": [
    8256,
    5504
@@ -3351,6 +3981,16 @@
  },
  {
   "photo": "2849",
+  "recipe": "Kodacolor-S",
+  "path": "images/nx/2849_Kodacolor-S.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "2849",
   "recipe": "Kota-Green_TAKASU",
   "path": "images/nx/2849_Kota-Green_TAKASU.jpg",
   "source_dimensions": [
@@ -3363,6 +4003,46 @@
   "photo": "2849",
   "recipe": "L100",
   "path": "images/nx/2849_L100.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "2849",
+  "recipe": "LUX-B-W-HC",
+  "path": "images/nx/2849_LUX-B-W-HC.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "2849",
+  "recipe": "LUX-Brass",
+  "path": "images/nx/2849_LUX-Brass.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "2849",
+  "recipe": "LUX-Chrome",
+  "path": "images/nx/2849_LUX-Chrome.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "2849",
+  "recipe": "LUX-Eternal",
+  "path": "images/nx/2849_LUX-Eternal.jpg",
   "source_dimensions": [
    8256,
    5504
@@ -3761,6 +4441,46 @@
  },
  {
   "photo": "2849",
+  "recipe": "Modern-Chrome-Hi",
+  "path": "images/nx/2849_Modern-Chrome-Hi.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "2849",
+  "recipe": "Modern-Chrome-Lo",
+  "path": "images/nx/2849_Modern-Chrome-Lo.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "2849",
+  "recipe": "Modern-Chrome-Std",
+  "path": "images/nx/2849_Modern-Chrome-Std.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "2849",
+  "recipe": "Modern-Kodachrome",
+  "path": "images/nx/2849_Modern-Kodachrome.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "2849",
   "recipe": "MoistureGn_HirokiN",
   "path": "images/nx/2849_MoistureGn_HirokiN.jpg",
   "source_dimensions": [
@@ -4051,8 +4771,68 @@
  },
  {
   "photo": "2849",
+  "recipe": "OVEREXPOSEME_Pastels",
+  "path": "images/nx/2849_OVEREXPOSEME_Pastels.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "2849",
+  "recipe": "Onipan-HC",
+  "path": "images/nx/2849_Onipan-HC.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "2849",
+  "recipe": "Onipan-HC--R",
+  "path": "images/nx/2849_Onipan-HC--R.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "2849",
+  "recipe": "Onipan-Std",
+  "path": "images/nx/2849_Onipan-Std.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "2849",
   "recipe": "OptiColour200",
   "path": "images/nx/2849_OptiColour200.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "2849",
+  "recipe": "PRO400H-Plus",
+  "path": "images/nx/2849_PRO400H-Plus.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "2849",
+  "recipe": "PRO400H-Std",
+  "path": "images/nx/2849_PRO400H-Std.jpg",
   "source_dimensions": [
    8256,
    5504
@@ -4261,6 +5041,16 @@
  },
  {
   "photo": "2849",
+  "recipe": "RetroDigitalFilm1.2",
+  "path": "images/nx/2849_RetroDigitalFilm1.2.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "2849",
   "recipe": "RoseOldFilm_hinano",
   "path": "images/nx/2849_RoseOldFilm_hinano.jpg",
   "source_dimensions": [
@@ -4343,6 +5133,16 @@
   "photo": "2849",
   "recipe": "Scott's_Vintage_Film_HI",
   "path": "images/nx/2849_Scott's_Vintage_Film_HI.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "2849",
+  "recipe": "Serna_Cinema",
+  "path": "images/nx/2849_Serna_Cinema.jpg",
   "source_dimensions": [
    8256,
    5504
@@ -4491,6 +5291,16 @@
  },
  {
   "photo": "2849",
+  "recipe": "Superia-Premium-400",
+  "path": "images/nx/2849_Superia-Premium-400.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "2849",
   "recipe": "T&O_BrandonW",
   "path": "images/nx/2849_T&O_BrandonW.jpg",
   "source_dimensions": [
@@ -4563,6 +5373,36 @@
   "photo": "2849",
   "recipe": "VINTAGE_FILM_Ludwig",
   "path": "images/nx/2849_VINTAGE_FILM_Ludwig.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "2849",
+  "recipe": "Versa-Negative-Std-1",
+  "path": "images/nx/2849_Versa-Negative-Std-1.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "2849",
+  "recipe": "Versa-Positive-Std-1",
+  "path": "images/nx/2849_Versa-Positive-Std-1.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "2849",
+  "recipe": "Versa-Retro-Std",
+  "path": "images/nx/2849_Versa-Retro-Std.jpg",
   "source_dimensions": [
    8256,
    5504
@@ -4731,6 +5571,16 @@
  },
  {
   "photo": "2694",
+  "recipe": "400VC",
+  "path": "images/nx/2694_400VC.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "2694",
   "recipe": "A-X+rossandhisjpegs",
   "path": "images/nx/2694_A-X+rossandhisjpegs.jpg",
   "source_dimensions": [
@@ -4743,6 +5593,56 @@
   "photo": "2694",
   "recipe": "AgU100",
   "path": "images/nx/2694_AgU100.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "2694",
+  "recipe": "Agfa-Optima-4",
+  "path": "images/nx/2694_Agfa-Optima-4.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "2694",
+  "recipe": "Agfa-RSX-II-1",
+  "path": "images/nx/2694_Agfa-RSX-II-1.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "2694",
+  "recipe": "Agfa-Ultra",
+  "path": "images/nx/2694_Agfa-Ultra.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "2694",
+  "recipe": "Agfa-XPS-160-4",
+  "path": "images/nx/2694_Agfa-XPS-160-4.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "2694",
+  "recipe": "Agfachrome-Expired",
+  "path": "images/nx/2694_Agfachrome-Expired.jpg",
   "source_dimensions": [
    8256,
    5504
@@ -4971,6 +5871,16 @@
  },
  {
   "photo": "2694",
+  "recipe": "Chromia",
+  "path": "images/nx/2694_Chromia.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "2694",
   "recipe": "CineAchromic",
   "path": "images/nx/2694_CineAchromic.jpg",
   "source_dimensions": [
@@ -5073,6 +5983,26 @@
   "photo": "2694",
   "recipe": "CineM_LUIZCLAS",
   "path": "images/nx/2694_CineM_LUIZCLAS.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "2694",
+  "recipe": "Cinematic-Film-250D-1",
+  "path": "images/nx/2694_Cinematic-Film-250D-1.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "2694",
+  "recipe": "Civic",
+  "path": "images/nx/2694_Civic.jpg",
   "source_dimensions": [
    8256,
    5504
@@ -5191,6 +6121,16 @@
  },
  {
   "photo": "2694",
+  "recipe": "Clubhouse_BW",
+  "path": "images/nx/2694_Clubhouse_BW.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "2694",
   "recipe": "Coastal_Glow_NM",
   "path": "images/nx/2694_Coastal_Glow_NM.jpg",
   "source_dimensions": [
@@ -5251,8 +6191,28 @@
  },
  {
   "photo": "2694",
+  "recipe": "Downshift",
+  "path": "images/nx/2694_Downshift.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "2694",
   "recipe": "E100",
   "path": "images/nx/2694_E100.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "2694",
+  "recipe": "EGGLE",
+  "path": "images/nx/2694_EGGLE.jpg",
   "source_dimensions": [
    8256,
    5504
@@ -5441,6 +6401,26 @@
  },
  {
   "photo": "2694",
+  "recipe": "Flagstone",
+  "path": "images/nx/2694_Flagstone.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "2694",
+  "recipe": "Fujicolor-S",
+  "path": "images/nx/2694_Fujicolor-S.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "2694",
   "recipe": "GlowUp_Preston",
   "path": "images/nx/2694_GlowUp_Preston.jpg",
   "source_dimensions": [
@@ -5541,6 +6521,16 @@
  },
  {
   "photo": "2694",
+  "recipe": "Hawthorn",
+  "path": "images/nx/2694_Hawthorn.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "2694",
   "recipe": "HazyMemories_Julia",
   "path": "images/nx/2694_HazyMemories_Julia.jpg",
   "source_dimensions": [
@@ -5553,6 +6543,16 @@
   "photo": "2694",
   "recipe": "Heartwarming_YoheiS",
   "path": "images/nx/2694_Heartwarming_YoheiS.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "2694",
+  "recipe": "Helix_BW",
+  "path": "images/nx/2694_Helix_BW.jpg",
   "source_dimensions": [
    8256,
    5504
@@ -5601,8 +6601,38 @@
  },
  {
   "photo": "2694",
+  "recipe": "JPortra",
+  "path": "images/nx/2694_JPortra.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "2694",
+  "recipe": "JPortraHi",
+  "path": "images/nx/2694_JPortraHi.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "2694",
   "recipe": "Japanesque_Arashida",
   "path": "images/nx/2694_Japanesque_Arashida.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "2694",
+  "recipe": "Juniper",
+  "path": "images/nx/2694_Juniper.jpg",
   "source_dimensions": [
    8256,
    5504
@@ -5643,6 +6673,26 @@
   "photo": "2694",
   "recipe": "KG200P1",
   "path": "images/nx/2694_KG200P1.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "2694",
+  "recipe": "KNATURAL",
+  "path": "images/nx/2694_KNATURAL.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "2694",
+  "recipe": "KNATURAL_COOL",
+  "path": "images/nx/2694_KNATURAL_COOL.jpg",
   "source_dimensions": [
    8256,
    5504
@@ -5711,6 +6761,16 @@
  },
  {
   "photo": "2694",
+  "recipe": "Kodacolor-S",
+  "path": "images/nx/2694_Kodacolor-S.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "2694",
   "recipe": "Kota-Green_TAKASU",
   "path": "images/nx/2694_Kota-Green_TAKASU.jpg",
   "source_dimensions": [
@@ -5723,6 +6783,46 @@
   "photo": "2694",
   "recipe": "L100",
   "path": "images/nx/2694_L100.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "2694",
+  "recipe": "LUX-B-W-HC",
+  "path": "images/nx/2694_LUX-B-W-HC.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "2694",
+  "recipe": "LUX-Brass",
+  "path": "images/nx/2694_LUX-Brass.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "2694",
+  "recipe": "LUX-Chrome",
+  "path": "images/nx/2694_LUX-Chrome.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "2694",
+  "recipe": "LUX-Eternal",
+  "path": "images/nx/2694_LUX-Eternal.jpg",
   "source_dimensions": [
    8256,
    5504
@@ -6121,6 +7221,46 @@
  },
  {
   "photo": "2694",
+  "recipe": "Modern-Chrome-Hi",
+  "path": "images/nx/2694_Modern-Chrome-Hi.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "2694",
+  "recipe": "Modern-Chrome-Lo",
+  "path": "images/nx/2694_Modern-Chrome-Lo.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "2694",
+  "recipe": "Modern-Chrome-Std",
+  "path": "images/nx/2694_Modern-Chrome-Std.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "2694",
+  "recipe": "Modern-Kodachrome",
+  "path": "images/nx/2694_Modern-Kodachrome.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "2694",
   "recipe": "MoistureGn_HirokiN",
   "path": "images/nx/2694_MoistureGn_HirokiN.jpg",
   "source_dimensions": [
@@ -6411,8 +7551,68 @@
  },
  {
   "photo": "2694",
+  "recipe": "OVEREXPOSEME_Pastels",
+  "path": "images/nx/2694_OVEREXPOSEME_Pastels.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "2694",
+  "recipe": "Onipan-HC",
+  "path": "images/nx/2694_Onipan-HC.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "2694",
+  "recipe": "Onipan-HC--R",
+  "path": "images/nx/2694_Onipan-HC--R.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "2694",
+  "recipe": "Onipan-Std",
+  "path": "images/nx/2694_Onipan-Std.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "2694",
   "recipe": "OptiColour200",
   "path": "images/nx/2694_OptiColour200.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "2694",
+  "recipe": "PRO400H-Plus",
+  "path": "images/nx/2694_PRO400H-Plus.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "2694",
+  "recipe": "PRO400H-Std",
+  "path": "images/nx/2694_PRO400H-Std.jpg",
   "source_dimensions": [
    8256,
    5504
@@ -6621,6 +7821,16 @@
  },
  {
   "photo": "2694",
+  "recipe": "RetroDigitalFilm1.2",
+  "path": "images/nx/2694_RetroDigitalFilm1.2.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "2694",
   "recipe": "RoseOldFilm_hinano",
   "path": "images/nx/2694_RoseOldFilm_hinano.jpg",
   "source_dimensions": [
@@ -6703,6 +7913,16 @@
   "photo": "2694",
   "recipe": "Scott's_Vintage_Film_HI",
   "path": "images/nx/2694_Scott's_Vintage_Film_HI.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "2694",
+  "recipe": "Serna_Cinema",
+  "path": "images/nx/2694_Serna_Cinema.jpg",
   "source_dimensions": [
    8256,
    5504
@@ -6851,6 +8071,16 @@
  },
  {
   "photo": "2694",
+  "recipe": "Superia-Premium-400",
+  "path": "images/nx/2694_Superia-Premium-400.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "2694",
   "recipe": "T&O_BrandonW",
   "path": "images/nx/2694_T&O_BrandonW.jpg",
   "source_dimensions": [
@@ -6923,6 +8153,36 @@
   "photo": "2694",
   "recipe": "VINTAGE_FILM_Ludwig",
   "path": "images/nx/2694_VINTAGE_FILM_Ludwig.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "2694",
+  "recipe": "Versa-Negative-Std-1",
+  "path": "images/nx/2694_Versa-Negative-Std-1.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "2694",
+  "recipe": "Versa-Positive-Std-1",
+  "path": "images/nx/2694_Versa-Positive-Std-1.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "2694",
+  "recipe": "Versa-Retro-Std",
+  "path": "images/nx/2694_Versa-Retro-Std.jpg",
   "source_dimensions": [
    8256,
    5504
@@ -7091,6 +8351,16 @@
  },
  {
   "photo": "5054",
+  "recipe": "400VC",
+  "path": "images/nx/5054_400VC.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "5054",
   "recipe": "A-X+rossandhisjpegs",
   "path": "images/nx/5054_A-X+rossandhisjpegs.jpg",
   "source_dimensions": [
@@ -7103,6 +8373,56 @@
   "photo": "5054",
   "recipe": "AgU100",
   "path": "images/nx/5054_AgU100.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "5054",
+  "recipe": "Agfa-Optima-4",
+  "path": "images/nx/5054_Agfa-Optima-4.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "5054",
+  "recipe": "Agfa-RSX-II-1",
+  "path": "images/nx/5054_Agfa-RSX-II-1.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "5054",
+  "recipe": "Agfa-Ultra",
+  "path": "images/nx/5054_Agfa-Ultra.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "5054",
+  "recipe": "Agfa-XPS-160-4",
+  "path": "images/nx/5054_Agfa-XPS-160-4.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "5054",
+  "recipe": "Agfachrome-Expired",
+  "path": "images/nx/5054_Agfachrome-Expired.jpg",
   "source_dimensions": [
    8256,
    5504
@@ -7331,6 +8651,16 @@
  },
  {
   "photo": "5054",
+  "recipe": "Chromia",
+  "path": "images/nx/5054_Chromia.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "5054",
   "recipe": "CineAchromic",
   "path": "images/nx/5054_CineAchromic.jpg",
   "source_dimensions": [
@@ -7433,6 +8763,26 @@
   "photo": "5054",
   "recipe": "CineM_LUIZCLAS",
   "path": "images/nx/5054_CineM_LUIZCLAS.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "5054",
+  "recipe": "Cinematic-Film-250D-1",
+  "path": "images/nx/5054_Cinematic-Film-250D-1.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "5054",
+  "recipe": "Civic",
+  "path": "images/nx/5054_Civic.jpg",
   "source_dimensions": [
    8256,
    5504
@@ -7551,6 +8901,16 @@
  },
  {
   "photo": "5054",
+  "recipe": "Clubhouse_BW",
+  "path": "images/nx/5054_Clubhouse_BW.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "5054",
   "recipe": "Coastal_Glow_NM",
   "path": "images/nx/5054_Coastal_Glow_NM.jpg",
   "source_dimensions": [
@@ -7611,8 +8971,28 @@
  },
  {
   "photo": "5054",
+  "recipe": "Downshift",
+  "path": "images/nx/5054_Downshift.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "5054",
   "recipe": "E100",
   "path": "images/nx/5054_E100.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "5054",
+  "recipe": "EGGLE",
+  "path": "images/nx/5054_EGGLE.jpg",
   "source_dimensions": [
    8256,
    5504
@@ -7801,6 +9181,26 @@
  },
  {
   "photo": "5054",
+  "recipe": "Flagstone",
+  "path": "images/nx/5054_Flagstone.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "5054",
+  "recipe": "Fujicolor-S",
+  "path": "images/nx/5054_Fujicolor-S.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "5054",
   "recipe": "GlowUp_Preston",
   "path": "images/nx/5054_GlowUp_Preston.jpg",
   "source_dimensions": [
@@ -7901,6 +9301,16 @@
  },
  {
   "photo": "5054",
+  "recipe": "Hawthorn",
+  "path": "images/nx/5054_Hawthorn.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "5054",
   "recipe": "HazyMemories_Julia",
   "path": "images/nx/5054_HazyMemories_Julia.jpg",
   "source_dimensions": [
@@ -7913,6 +9323,16 @@
   "photo": "5054",
   "recipe": "Heartwarming_YoheiS",
   "path": "images/nx/5054_Heartwarming_YoheiS.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "5054",
+  "recipe": "Helix_BW",
+  "path": "images/nx/5054_Helix_BW.jpg",
   "source_dimensions": [
    8256,
    5504
@@ -7961,8 +9381,38 @@
  },
  {
   "photo": "5054",
+  "recipe": "JPortra",
+  "path": "images/nx/5054_JPortra.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "5054",
+  "recipe": "JPortraHi",
+  "path": "images/nx/5054_JPortraHi.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "5054",
   "recipe": "Japanesque_Arashida",
   "path": "images/nx/5054_Japanesque_Arashida.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "5054",
+  "recipe": "Juniper",
+  "path": "images/nx/5054_Juniper.jpg",
   "source_dimensions": [
    8256,
    5504
@@ -8003,6 +9453,26 @@
   "photo": "5054",
   "recipe": "KG200P1",
   "path": "images/nx/5054_KG200P1.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "5054",
+  "recipe": "KNATURAL",
+  "path": "images/nx/5054_KNATURAL.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "5054",
+  "recipe": "KNATURAL_COOL",
+  "path": "images/nx/5054_KNATURAL_COOL.jpg",
   "source_dimensions": [
    8256,
    5504
@@ -8071,6 +9541,16 @@
  },
  {
   "photo": "5054",
+  "recipe": "Kodacolor-S",
+  "path": "images/nx/5054_Kodacolor-S.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "5054",
   "recipe": "Kota-Green_TAKASU",
   "path": "images/nx/5054_Kota-Green_TAKASU.jpg",
   "source_dimensions": [
@@ -8083,6 +9563,46 @@
   "photo": "5054",
   "recipe": "L100",
   "path": "images/nx/5054_L100.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "5054",
+  "recipe": "LUX-B-W-HC",
+  "path": "images/nx/5054_LUX-B-W-HC.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "5054",
+  "recipe": "LUX-Brass",
+  "path": "images/nx/5054_LUX-Brass.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "5054",
+  "recipe": "LUX-Chrome",
+  "path": "images/nx/5054_LUX-Chrome.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "5054",
+  "recipe": "LUX-Eternal",
+  "path": "images/nx/5054_LUX-Eternal.jpg",
   "source_dimensions": [
    8256,
    5504
@@ -8481,6 +10001,46 @@
  },
  {
   "photo": "5054",
+  "recipe": "Modern-Chrome-Hi",
+  "path": "images/nx/5054_Modern-Chrome-Hi.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "5054",
+  "recipe": "Modern-Chrome-Lo",
+  "path": "images/nx/5054_Modern-Chrome-Lo.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "5054",
+  "recipe": "Modern-Chrome-Std",
+  "path": "images/nx/5054_Modern-Chrome-Std.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "5054",
+  "recipe": "Modern-Kodachrome",
+  "path": "images/nx/5054_Modern-Kodachrome.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "5054",
   "recipe": "MoistureGn_HirokiN",
   "path": "images/nx/5054_MoistureGn_HirokiN.jpg",
   "source_dimensions": [
@@ -8771,8 +10331,68 @@
  },
  {
   "photo": "5054",
+  "recipe": "OVEREXPOSEME_Pastels",
+  "path": "images/nx/5054_OVEREXPOSEME_Pastels.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "5054",
+  "recipe": "Onipan-HC",
+  "path": "images/nx/5054_Onipan-HC.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "5054",
+  "recipe": "Onipan-HC--R",
+  "path": "images/nx/5054_Onipan-HC--R.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "5054",
+  "recipe": "Onipan-Std",
+  "path": "images/nx/5054_Onipan-Std.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "5054",
   "recipe": "OptiColour200",
   "path": "images/nx/5054_OptiColour200.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "5054",
+  "recipe": "PRO400H-Plus",
+  "path": "images/nx/5054_PRO400H-Plus.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "5054",
+  "recipe": "PRO400H-Std",
+  "path": "images/nx/5054_PRO400H-Std.jpg",
   "source_dimensions": [
    8256,
    5504
@@ -8981,6 +10601,16 @@
  },
  {
   "photo": "5054",
+  "recipe": "RetroDigitalFilm1.2",
+  "path": "images/nx/5054_RetroDigitalFilm1.2.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "5054",
   "recipe": "RoseOldFilm_hinano",
   "path": "images/nx/5054_RoseOldFilm_hinano.jpg",
   "source_dimensions": [
@@ -9063,6 +10693,16 @@
   "photo": "5054",
   "recipe": "Scott's_Vintage_Film_HI",
   "path": "images/nx/5054_Scott's_Vintage_Film_HI.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "5054",
+  "recipe": "Serna_Cinema",
+  "path": "images/nx/5054_Serna_Cinema.jpg",
   "source_dimensions": [
    8256,
    5504
@@ -9211,6 +10851,16 @@
  },
  {
   "photo": "5054",
+  "recipe": "Superia-Premium-400",
+  "path": "images/nx/5054_Superia-Premium-400.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "5054",
   "recipe": "T&O_BrandonW",
   "path": "images/nx/5054_T&O_BrandonW.jpg",
   "source_dimensions": [
@@ -9283,6 +10933,36 @@
   "photo": "5054",
   "recipe": "VINTAGE_FILM_Ludwig",
   "path": "images/nx/5054_VINTAGE_FILM_Ludwig.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "5054",
+  "recipe": "Versa-Negative-Std-1",
+  "path": "images/nx/5054_Versa-Negative-Std-1.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "5054",
+  "recipe": "Versa-Positive-Std-1",
+  "path": "images/nx/5054_Versa-Positive-Std-1.jpg",
+  "source_dimensions": [
+   8256,
+   5504
+  ],
+  "source": "Maintainer export from NX Studio, original recipe color/tonal settings; detail processing disabled"
+ },
+ {
+  "photo": "5054",
+  "recipe": "Versa-Retro-Std",
+  "path": "images/nx/5054_Versa-Retro-Std.jpg",
   "source_dimensions": [
    8256,
    5504

@@ -21,7 +21,7 @@ When a Nikon camera takes a photo, it stores the name of the active Picture Cont
 2. See what would happen, without writing anything:
 
    ```sh
-   nikon-recipes-lr sidecars --dry-run --profiles ~/Downloads/nikon-recipes-lr-profiles-1.2.0-z8/profiles ~/Pictures/2026-10-18
+   nikon-recipes-lr sidecars --dry-run --profiles ~/Downloads/nikon-recipes-lr-profiles-1.3.0-z8/profiles ~/Pictures/2026-10-18
    ```
 
    `written` lists the photos that would get a sidecar and the profile for each; `no_profile` counts photos taken with a Picture Control that has no profile, such as Standard.
@@ -41,7 +41,7 @@ Everything else is left out, so Camera Raw uses its built-in defaults for it. A 
 
 ## Matching rules
 
-- **Release profiles** are found by file name, and each recipe's Picture Control name comes from its NP3 file. All 236 names are different, so a photo never matches two recipes.
+- **Release profiles** are found by file name, and each recipe's Picture Control name comes from its NP3 file. All 278 names are different, so a photo never matches two recipes.
 - **Your own profiles** ([Convert your own recipe](convert-your-own-recipe.md)) are matched by profile name. Use the Picture Control name shown on the camera as `--name` when you fit the profile.
 - Photos with an existing sidecar are skipped. `--overwrite` replaces the sidecar, and any edits stored in it are lost.
 - Only `.NEF` and `.NRW` files are read; the original files are never changed.

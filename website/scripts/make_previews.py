@@ -7,7 +7,7 @@ Inputs, all supplied explicitly:
                   (_DSC5054: render a copy whose Nikon DistortionCorrection tag is 2 instead of 3, so the geometry
                   matches NX Studio.)
   --nx DIR        NX Studio JPEG exports at original size, named <scene>_<recipe>.jpg
-  --profiles DIR, --previous-profiles DIR   profiles/ folders of the current and the 0.2.0 release ZIP
+  --profiles DIR, --adobe-profiles DIR   reference (Z 8) profiles and the Adobe Standard tables of docs/adobe_manifest.json
 
 Each render is averaged over 6×6 pixel blocks, the profile's table is applied to every pixel, and the result is
 converted to sRGB and resized to WIDTH pixels; NX exports are converted and resized the same way. Output:
@@ -34,7 +34,7 @@ BASES = {"adobe": "adobe-standard", "flex": "camera-flexible-color"}
 # Release folder name -> (base profile of its looks, manifest)
 VERSIONS = {
     "y9": ("flex", ROOT / "docs/release_manifest.json"),
-    "y8": ("adobe", ROOT / "website/data/release_0.2.0_manifest.json"),
+    "y8": ("adobe", ROOT / "docs/adobe_manifest.json"),
 }
 WIDTH = 1280
 
@@ -127,12 +127,12 @@ def main():
     p.add_argument("--renders", type=Path, required=True)
     p.add_argument("--nx", type=Path, required=True)
     p.add_argument("--profiles", type=Path, required=True)
-    p.add_argument("--previous-profiles", type=Path, required=True)
+    p.add_argument("--adobe-profiles", "--previous-profiles", dest="adobe_profiles", type=Path, required=True)
     p.add_argument("--output", type=Path, required=True, help="Image library root; images/ is created inside")
     p.add_argument("--scenes", nargs="+", default=list(SCENES))
     p.add_argument("--workers", type=int, default=2, help="Parallel scenes; each needs several GB of memory")
     args = p.parse_args()
-    profiles = {"y9": args.profiles, "y8": args.previous_profiles}
+    profiles = {"y9": args.profiles, "y8": args.adobe_profiles}
     nx_previews(args.nx, args.output)
     with ProcessPoolExecutor(args.workers) as pool:
         for scene, count in pool.map(scene_job, [(args.renders, args.output, profiles, s) for s in args.scenes]):

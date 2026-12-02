@@ -2,11 +2,13 @@
 
 Does not commit, push or publish. Usage:
   python scripts/package_release.py --profiles /path/to/1.0-reference-profiles \
-    --camera-profiles /path/to/camera-tables --previous-profiles /path/to/0.2.0/profiles \
+    --camera-profiles /path/to/camera-tables --adobe-profiles /path/to/adobe-tables \
     --output /path/to/release-assets
 
 --camera-profiles holds one folder per fitted body (zf/, z9/, ...) with the profiles that
 build_release_profiles.py --camera <body> wrote; docs/camera_manifests/<body>.json is checked against them.
+--adobe-profiles holds the Adobe Standard tables of docs/adobe_manifest.json: the 0.2.0 profiles and the
+Adobe Standard fits of recipes added later (build_release_profiles.py --base "Adobe Standard").
 """
 
 import argparse
@@ -78,16 +80,22 @@ def main():
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     p.add_argument("--profiles", required=True, help="Reference (Nikon Z 8) profiles of the current series")
     p.add_argument("--camera-profiles", required=True, help="Table sources of the fitted bodies, one folder each")
-    p.add_argument("--previous-profiles", required=True, help="profiles/ of release 0.2.0, for the Adobe pack")
+    p.add_argument(
+        "--adobe-profiles",
+        "--previous-profiles",
+        dest="adobe_profiles",
+        required=True,
+        help="Adobe Standard tables of docs/adobe_manifest.json, for the Adobe pack",
+    )
     p.add_argument("--output", required=True)
     p.add_argument("--version", default=__version__)
     args = p.parse_args()
     out = Path(args.output)
     out.mkdir(parents=True, exist_ok=True)
     current = json.loads((ROOT / "docs/release_manifest.json").read_text(encoding="utf-8"))
-    previous = json.loads((ROOT / "website/data/release_0.2.0_manifest.json").read_text(encoding="utf-8"))
-    if len(current) != 236 or [r["recipe"] for r in previous] != [r["recipe"] for r in current]:
-        raise ValueError("Both manifests must list the same 236 recipes")
+    previous = json.loads((ROOT / "docs/adobe_manifest.json").read_text(encoding="utf-8"))
+    if [r["recipe"] for r in previous] != [r["recipe"] for r in current]:
+        raise ValueError("The release and Adobe manifests list different recipes")
     reference, prior = {}, {}
     for row in current:
         path = Path(args.profiles) / row["file"]
@@ -95,9 +103,9 @@ def main():
             raise ValueError(f"Reference profile does not match the manifest: {path}")
         reference[row["recipe"]] = path.read_text(encoding="utf-8")
     for row in previous:
-        path = Path(args.previous_profiles) / row["file"]
+        path = Path(args.adobe_profiles) / row["file"]
         if sha256(path) != row["sha256"]:
-            raise ValueError(f"0.2.0 profile does not match its manifest: {path}")
+            raise ValueError(f"Adobe Standard profile does not match its manifest: {path}")
         prior[row["recipe"]] = path.read_text(encoding="utf-8")
     sources = table_sources(args.camera_profiles, ROOT / "docs/camera_manifests")
     artifacts = []

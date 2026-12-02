@@ -38,7 +38,7 @@ def main():
     for name in ("acr_validation.json", "y8_acr_validation.json"):
         for check in json.loads((DOCS / name).read_text(encoding="utf-8")):
             checks.setdefault((check["recipe"], check["table_id"]), []).append(check)
-    previous = rows[0]["previous"]["version"]
+    previous = next(row["previous"]["version"] for row in rows if row["previous"])
     under_one = sum(row["fit"]["mean"] < 1 for row in rows)
     index = [
         f"# Recipe catalog — {version}",
@@ -65,10 +65,15 @@ def main():
         old = row["previous"]
         author = html.escape(row["author"])
         display = html.escape(row["display"])
+        new = f" **New in {row['added']}**" if row.get("added") == version else ""
+        old_fit = f"{old['fit_mean']:.2f}" if old else "—"
+        old_risk = f"{old['face_jump_p99']:.2f}" if old else "—"
         index.append(
-            f"| [{display} — {author}](recipes/{quote(recipe, safe='')}.md) | {fit['mean']:.2f} | "
-            f"{risk['face_jump_p99']:.2f} | {old['fit_mean']:.2f} | {old['face_jump_p99']:.2f} |"
+            f"| [{display} — {author}](recipes/{quote(recipe, safe='')}.md){new} | {fit['mean']:.2f} | "
+            f"{risk['face_jump_p99']:.2f} | {old_fit} | {old_risk} |"
         )
+        old = old or dict(version=previous, fit_mean=None, fit_p95=None, face_jump_p99=None)
+        dash = lambda v: "—" if v is None else f"{v:.3f}"  # noqa: E731
         page = f"""# {display}
 
 Recipe by **{author}**. [Original NP3 archive]({row["input_recipe_source"]}) · [All recipes](../RECIPES.md) · [See it in the gallery]({GALLERY}#{quote(recipe, safe="")})
@@ -77,11 +82,11 @@ Profile file `{row["file"]}` in release {version}, on the **{row["base"]}** base
 
 | Measurement | {version} | {old["version"]} |
 |---|---:|---:|
-| Difference from NX Studio, chart mean ΔE | {fit["mean"]:.3f} | {old["fit_mean"]:.3f} |
+| Difference from NX Studio, chart mean ΔE | {fit["mean"]:.3f} | {dash(old["fit_mean"])} |
 | Chart median ΔE | {fit["median"]:.3f} | — |
-| Chart p95 ΔE (the 5% largest differences start here) | {fit["p95"]:.3f} | {old["fit_p95"]:.3f} |
+| Chart p95 ΔE (the 5% largest differences start here) | {fit["p95"]:.3f} | {dash(old["fit_p95"])} |
 | Chart mean ΔE on patches left out of the fit | {fit["heldout"]["mean"]:.3f} | — |
-| Banding risk, face-jump p99 | {risk["face_jump_p99"]:.3f} | {old["face_jump_p99"]:.3f} |
+| Banding risk, face-jump p99 | {risk["face_jump_p99"]:.3f} | {dash(old["face_jump_p99"])} |
 | Face-jump maximum / RMS | {risk["face_jump_max"]:.3f} / {risk["face_jump_rms"]:.3f} | — |
 | Chart patches used | {fit["sample_count"]} | |
 

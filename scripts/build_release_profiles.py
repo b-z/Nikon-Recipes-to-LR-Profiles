@@ -26,7 +26,7 @@ from pathlib import Path
 
 import numpy as np
 
-from nikon_recipes_lr.calibration import sample_tiff
+from nikon_recipes_lr.calibration import read_samples, sample_tiff
 from nikon_recipes_lr.cameras import ADOBE, ADOBE_CODE, FLEX_CAMERAS, FLEX_CODE, group_name, profile_uuid
 from nikon_recipes_lr.color import de2000, lab
 from nikon_recipes_lr.np3 import inspect
@@ -48,7 +48,11 @@ def clipped(a):
 
 def main():
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    p.add_argument("--nx", type=Path, required=True, help="Folder of NX Studio TIFF exports named <recipe>.TIF")
+    source = p.add_mutually_exclusive_group(required=True)
+    source.add_argument("--nx", type=Path, help="Folder of NX Studio TIFF exports named <recipe>.TIF")
+    source.add_argument(
+        "--samples", type=Path, help="Folder of chart samples saved from those exports, named <recipe>.npy"
+    )
     p.add_argument("--output", type=Path, required=True, help="New folder for profiles/ and manifest.json")
     p.add_argument("--base", choices=sorted(BASELINES), default="Camera Flexible Color")
     p.add_argument("--recipes", type=Path, help="JSON with names and creators of recipes not yet released")
@@ -75,7 +79,10 @@ def main():
     # " (" or "+" replaced by "_".
     by_file = {re.sub(r"[^\w.-]+", "_", r.replace("_", " ")): r for r in known}
     by_file.update({re.sub(r"[^\w.-]+", "_", r): r for r in known})
-    tifs = sorted(f for f in args.nx.iterdir() if f.suffix.lower() in (".tif", ".tiff"))
+    if args.nx:
+        tifs = sorted(f for f in args.nx.iterdir() if f.suffix.lower() in (".tif", ".tiff"))
+    else:
+        tifs = sorted(f for f in args.samples.iterdir() if f.suffix.lower() == ".npy")
     unknown = [f.name for f in tifs if by_file.get(f.stem, f.stem) not in known]
     if unknown:
         raise SystemExit(f"No name or creator for {', '.join(unknown)}; add them to --recipes")
@@ -83,7 +90,12 @@ def main():
     for tif in tifs:
         recipe = by_file.get(tif.stem, tif.stem)
         meta = known[recipe]
-        y = np.array([s["measured"] for s in sample_tiff(tif, kit / "chart.json")])
+        if args.nx:
+            y = np.array([s["measured"] for s in sample_tiff(tif, kit / "chart.json")])
+        else:
+            y = read_samples(tif)
+            if y.shape != x.shape:
+                raise SystemExit(f"{tif.name}: {len(y)} samples, the kit has {len(x)}")
         ok = ~(clipped(x) | clipped(y))
         lut, _, _ = SplineFitter(x[split["train"] & ok], 16).fit(y[split["train"] & ok], args.lam)
         d = de2000(lab(lookup(lut, x[ok])), lab(y[ok]))

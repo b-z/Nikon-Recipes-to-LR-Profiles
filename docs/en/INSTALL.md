@@ -1,6 +1,6 @@
 ## Install and use
 
-Lightroom and Camera Raw profiles for 236 Nikon Imaging Cloud recipes. Compare them online and download single recipes at https://nikon-recipes-to-lr-profiles.pages.dev/
+Lightroom and Camera Raw profiles for 278 Nikon Imaging Cloud recipes. Compare them online and download single recipes at https://nikon-recipes-to-lr-profiles.pages.dev/
 
 ### Install
 

@@ -4,11 +4,11 @@
 
 [English](../../README.md) · [日本語](../ja/README.md)
 
-### 👉 [打开在线对比图库](https://nikon-recipes-to-lr-profiles.pages.dev/)：236 款配方与 NX Studio 逐一对比，喜欢哪款就单独下载哪款
+### 👉 [打开在线对比图库](https://nikon-recipes-to-lr-profiles.pages.dev/)：278 款配方与 NX Studio 逐一对比，喜欢哪款就单独下载哪款
 
 [尼康云创](https://imagingcloud.nikon.com/)（Nikon Imaging Cloud）汇集了许多专业摄影师创作的色彩配方。不过，这些配方只作用于相机直出的 JPEG，不会改变 RAW 图像。如果你需要处理 RAW 文件，想在后期用上这些配方，就只能使用尼康官方的 NX Studio，而这与很多摄影师的工作流并不兼容。
 
-本项目在 **Lightroom 和 Photoshop Camera Raw** 中复刻了这些配方。在「配置文件」里选择配方，用「数量」滑块调整强度（0–200%）即可；曝光、白平衡、曲线等调整依然照常可用。云创配方除了颜色，还包含锐化、清晰度等设置；我们只复刻其中的色彩和影调（[详见下文](#配置文件包含什么)）。当前版本包含 **236 款配方**，经实测，大部分都能很好地还原原版配方的色彩。
+本项目在 **Lightroom 和 Photoshop Camera Raw** 中复刻了这些配方。在「配置文件」里选择配方，用「数量」滑块调整强度（0–200%）即可；曝光、白平衡、曲线等调整依然照常可用。云创配方除了颜色，还包含锐化、清晰度等设置；我们只复刻其中的色彩和影调（[详见下文](#配置文件包含什么)）。当前版本包含 **278 款配方**，经实测，大部分都能很好地还原原版配方的色彩。
 
 [![KG200P1 在四张测试照片上的效果。上排：NX Studio；下排：Lightroom 中使用转换后的配置文件。](../images/kg200p1-comparison.jpg)](https://nikon-recipes-to-lr-profiles.pages.dev/#KG200P1)
 
@@ -37,7 +37,7 @@
 相机会把拍摄时使用的配方名称记录在每个 NEF 里。本项目的命令行工具可以读出这个名称，并在每个 RAW 旁边写一个附属文件（sidecar），让 Lightroom Classic 和 Camera Raw 打开照片时直接套用对应的配置文件：
 
 ```sh
-nikon-recipes-lr sidecars --profiles /path/to/nikon-recipes-lr-profiles-1.2.0-z8/profiles /path/to/photos
+nikon-recipes-lr sidecars --profiles /path/to/nikon-recipes-lr-profiles-1.3.0-z8/profiles /path/to/photos
 ```
 
 请在导入照片之前运行。安装方法和细节见[自动套用配置文件](auto-apply.md)。
@@ -84,7 +84,7 @@ Adobe 的所有相机匹配配置文件（相机标准、相机中性等）都�
 ## 已知限制
 
 - **色彩断层。** 平滑的天空和焦外仍可能出现台阶，数量越高越明显。发现问题欢迎附上配方名和一小块裁切[反馈](https://github.com/b-z/Nikon-Recipes-to-LR-Profiles/issues/new/choose)。
-- **近似。** 236 款中有 223 款与 NX Studio 的平均色卡色差低于 1 ΔE（CIEDE2000，约为人眼刚能察觉的差异），最大为 1.44 ΔE。个别颜色和照片的差异可能更大。
+- **近似。** 278 款中有 265 款与 NX Studio 的平均色卡色差低于 1 ΔE（CIEDE2000，约为人眼刚能察觉的差异），最大为 1.44 ΔE。个别颜色和照片的差异可能更大。
 
 ## 参与贡献
 

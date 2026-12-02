@@ -66,14 +66,21 @@ def main():
         required=True,
         help="Table sources of the fitted bodies, as for package_release.py",
     )
-    p.add_argument("--previous-profiles", type=Path, required=True, help="profiles/ folder of the 0.2.0 release ZIP")
+    p.add_argument(
+        "--adobe-profiles",
+        "--previous-profiles",
+        dest="adobe_profiles",
+        type=Path,
+        required=True,
+        help="Adobe Standard tables of docs/adobe_manifest.json, as for package_release.py",
+    )
     p.add_argument("--output", type=Path, default=ROOT / "website/dist")
     args = p.parse_args()
     if args.output.exists() and any(args.output.iterdir()):
         p.error("Output must be empty; use a new build directory")
     data = ROOT / "website/data"
     current = json.loads((ROOT / "docs/release_manifest.json").read_text(encoding="utf-8"))
-    previous = json.loads((data / "release_0.2.0_manifest.json").read_text(encoding="utf-8"))
+    previous = json.loads((ROOT / "docs/adobe_manifest.json").read_text(encoding="utf-8"))
     downloads = json.loads((data / "downloads.json").read_text(encoding="utf-8"))
     references = json.loads((data / "nx_references.json").read_text(encoding="utf-8"))
     recipes = [row["recipe"] for row in current]
@@ -95,7 +102,7 @@ def main():
         target.parent.mkdir(parents=True, exist_ok=True)
         shutil.copyfile(args.images / name, target)
     sources = table_sources(args.camera_profiles, ROOT / "docs/camera_manifests")
-    write_packs(out, read_profiles(current, args.profiles), read_profiles(previous, args.previous_profiles), sources)
+    write_packs(out, read_profiles(current, args.profiles), read_profiles(previous, args.adobe_profiles), sources)
     cameras = [dict(slug=c.slug, label=c.label, flex=True) for c in FLEX_CAMERAS]
     cameras.append(dict(slug=ADOBE.slug, label=ADOBE.label, flex=False))
 
@@ -111,10 +118,19 @@ def main():
         .replace("__DOWNLOADS__", js(downloads))
         .replace("__CAMERAS__", js(cameras))
         .replace("__VERSION__", __version__)
+        .replace("__COUNT__", str(len(current)))
     )
     if any(
         token in page
-        for token in ("__DATA__", "__PREVIOUS__", "__REFERENCES__", "__DOWNLOADS__", "__CAMERAS__", "__VERSION__")
+        for token in (
+            "__DATA__",
+            "__PREVIOUS__",
+            "__REFERENCES__",
+            "__DOWNLOADS__",
+            "__CAMERAS__",
+            "__VERSION__",
+            "__COUNT__",
+        )
     ):
         raise ValueError("Unreplaced placeholder in the template")
     (out / "index.html").write_text(page, encoding="utf-8")

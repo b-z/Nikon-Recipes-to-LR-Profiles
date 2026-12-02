@@ -1,3 +1,4 @@
+import json
 import tempfile
 import unittest
 import xml.etree.ElementTree as ET
@@ -6,6 +7,8 @@ from unittest import mock
 
 from nikon_recipes_lr import sidecar
 from nikon_recipes_lr.profile import CRS, build_profile, identity, import_sidecar, read_profile
+
+ROOT = Path(__file__).resolve().parents[1]
 
 
 def fake_picture_controls(names):
@@ -32,8 +35,9 @@ class SidecarTests(unittest.TestCase):
 
     def test_release_names_are_unique_and_cover_known_recipes(self):
         names = sidecar.release_picture_controls()
-        self.assertEqual(len(names), 236)
-        self.assertEqual(len(set(names.values())), 236)
+        release = json.loads((ROOT / "docs/release_manifest.json").read_text(encoding="utf-8"))
+        self.assertEqual(set(names), {row["recipe"] for row in release})
+        self.assertEqual(len(set(names.values())), len(names))
         self.assertEqual(names["KP160"], "KP160")
         self.assertTrue(all(len(n) <= 19 for n in names.values()))
 

@@ -54,6 +54,9 @@ class CameraPackTests(unittest.TestCase):
         self.assertEqual(short_group("Nikon Creators"), "Nikon Creators")
         self.assertEqual(short_group("ThirdParty/Stephen Morais"), "Stephen Morais")
         self.assertEqual(short_group("Nikon Recipes LR 0.2/ThirdParty/MGA/Nikon Colour Recipes"), "MGA Colour Recipes")
+        # Profiles written by build_release_profiles.py already carry the final group; relabelling must not repeat it.
+        self.assertEqual(short_group("NRLR Y9 - Andy Smith"), "Andy Smith")
+        self.assertEqual(short_group("NRLR Y8 - MGA B&W Recipes"), "MGA B&W Recipes")
 
     def test_table_source_replaces_only_the_table(self):
         lut = identity(5)

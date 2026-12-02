@@ -6,7 +6,7 @@ The [online gallery](https://nikon-recipes-to-lr-profiles.pages.dev/) is a singl
 |---|---|---|
 | `website/gallery.template.html` | The page: layout, texts in English, Chinese and Japanese, and all scripts | Yes |
 | `website/payment.js` | WeChat reward QR code, shown only if its SHA-256 matches the value in the same file | Yes |
-| `website/data/` | NX Studio reference list, NP3 links, the 0.2.0 manifest (Y8 tables of the Adobe pack) and the historical Y7 banding list | Yes |
+| `website/data/` | NX Studio reference list, NP3 links, recipe insights and the historical Y7 banding list (the Adobe pack's tables are listed in `docs/adobe_manifest.json`) | Yes |
 | `website/scripts/make_previews.py` | Makes the image library | Yes |
 | `website/scripts/build_site.py` | Assembles the deployable site | Yes |
 | Image library | About 4,000 JPEG previews (1280 px) | No |
@@ -19,7 +19,7 @@ The [online gallery](https://nikon-recipes-to-lr-profiles.pages.dev/) is a singl
 ```sh
 python website/scripts/make_previews.py --renders /path/to/renders --nx /path/to/nx-exports \
   --profiles /path/to/nikon-recipes-lr-profiles-1.0.1-z8/profiles \
-  --previous-profiles /path/to/nikon-recipes-lr-profiles-0.2.0/profiles --output /path/to/library
+  --adobe-profiles /path/to/adobe-tables --output /path/to/library
 ```
 
 Existing images are kept, so the command can be rerun after adding recipes.
@@ -30,11 +30,11 @@ Existing images are kept, so the command can be rerun after adding recipes.
 python website/scripts/build_site.py --images /path/to/library/images \
   --profiles /path/to/nikon-recipes-lr-profiles-1.0.1-z8/profiles \
   --camera-profiles /path/to/camera-profiles \
-  --previous-profiles /path/to/nikon-recipes-lr-profiles-0.2.0/profiles
+  --adobe-profiles /path/to/adobe-tables
 npx wrangler pages deploy website/dist --project-name nikon-recipes-to-lr-profiles --branch main --commit-dirty=true
 ```
 
-`build_site.py` writes `website/dist/` (use `--output` for another empty folder). `--profiles` are the reference profiles of `docs/release_manifest.json` (the Z 8 tables of 1.0) and `--camera-profiles` the per-camera tables of `docs/camera_manifests/`, as for `scripts/package_release.py`. It checks every profile against its manifest, fails if any preview the page links to is missing, and adds redirects for the addresses of the earlier gallery (`/docs/gallery.html` and `/docs/*`). Deploying uploads files with Cloudflare Pages Direct Upload; it does not need a commit. All photographs and previews follow the [sample photo terms](../samples/LICENSE.md), not MIT.
+`build_site.py` writes `website/dist/` (use `--output` for another empty folder). `--profiles` are the reference profiles of `docs/release_manifest.json` (the Z 8 tables), `--camera-profiles` the per-camera tables of `docs/camera_manifests/` and `--adobe-profiles` the Adobe Standard tables of `docs/adobe_manifest.json`, as for `scripts/package_release.py`. Recipes whose `added` version is the current release get a [New] mark in the list. It checks every profile against its manifest, fails if any preview the page links to is missing, and adds redirects for the addresses of the earlier gallery (`/docs/gallery.html` and `/docs/*`). Deploying uploads files with Cloudflare Pages Direct Upload; it does not need a commit. All photographs and previews follow the [sample photo terms](../samples/LICENSE.md), not MIT.
 
 ## How the page behaves
 

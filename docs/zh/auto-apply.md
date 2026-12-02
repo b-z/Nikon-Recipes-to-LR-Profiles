@@ -21,7 +21,7 @@
 2. 先预览结果，不写入任何文件：
 
    ```sh
-   nikon-recipes-lr sidecars --dry-run --profiles ~/Downloads/nikon-recipes-lr-profiles-1.2.0-z8/profiles ~/Pictures/2026-10-18
+   nikon-recipes-lr sidecars --dry-run --profiles ~/Downloads/nikon-recipes-lr-profiles-1.3.0-z8/profiles ~/Pictures/2026-10-18
    ```
 
    `written` 列出将要写入附属文件的照片及各自的配置文件；`no_profile` 统计用没有对应配置文件的优化校准（例如「标准」）拍摄的照片。
@@ -41,7 +41,7 @@
 
 ## 匹配规则
 
-- **Release 中的配置文件**按文件名识别，每款配方的优化校准名称取自它的 NP3 文件。236 个名称互不相同，一张照片不会同时匹配两款配方。
+- **Release 中的配置文件**按文件名识别，每款配方的优化校准名称取自它的 NP3 文件。278 个名称互不相同，一张照片不会同时匹配两款配方。
 - **你自己转换的配置文件**（[转换你自己的配方](convert-your-own-recipe.md)）按配置文件名称匹配。拟合时请把相机上显示的优化校准名称作为 `--name`。
 - 已有附属文件的照片会被跳过。`--overwrite` 会替换附属文件，其中保存的修改将会丢失。
 - 只读取 `.NEF` 和 `.NRW` 文件，原始文件不会被修改。

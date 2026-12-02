@@ -2,20 +2,24 @@
 
 Notable changes to the released profiles and tools. Profile releases are on the [Releases page](https://github.com/b-z/Nikon-Recipes-to-LR-Profiles/releases).
 
-## Unreleased
+## 1.3.0 — 2026-12-02
+
+### Profiles
+- **42 new recipes** from the Nikon-Recipes archive (commit e3b71fb): 28 by SerbanJPG, 5 by Andy Smith, 5 by Blair Maynes and 4 by J. Alejandre, in every camera pack and in the Adobe pack (278 recipes in all). They are fitted exactly like the others: each camera pack on that camera's own chart, the Adobe pack on Adobe Standard. Their chart scores are in the same range as the existing recipes (median held-out difference 0.45 ΔE on the Z 8).
+- The 236 existing profiles are unchanged, with the same names and UUIDs.
 
 ### Website
+- The new recipes are marked **[New]** in the recipe list.
 - A dice button next to the previous/next arrows jumps to a random recipe (among the recipes the list currently shows).
 - The comparison source "Y8 · previous" is now called "Y8 · Adobe universal".
-
-## Unreleased
-
-### Website
 - **Color analysis** below the sample photos: tags such as "warm", "muted" or "orange lighter · blue darker", the recipe's tone curve, and a ring of 24 colors before and after the recipe, all measured from the profile relative to Camera Flexible Color. Black-and-white and selective-color recipes are recognized.
 - **Original recipe settings**, read from the NP3 file and checked against NX Studio: tone sliders or custom curve, saturation, Color Blender, Color Grading and detail settings.
 
 ### Tools
 - `nikon_recipes_lr.np3.settings()` decodes a recipe's settings; `website/scripts/make_insights.py` writes `website/data/insights.json` for the website.
+- `scripts/build_release_profiles.py --samples` refits from saved chart samples instead of the NX Studio TIFFs.
+- The Adobe pack's tables are listed in `docs/adobe_manifest.json` (formerly `website/data/release_0.2.0_manifest.json`), which now also holds recipes added after 0.2.0; `--adobe-profiles` replaces `--previous-profiles` (the old name still works). Every manifest row records the release that added the recipe (`added`).
+- Fixed: relabelling a profile whose group already had the `NRLR Y9 - ` prefix doubled the prefix.
 
 ## 1.2.0 — 2026-10-23
 

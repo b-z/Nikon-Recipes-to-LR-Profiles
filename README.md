@@ -7,11 +7,11 @@
 
 [中文](docs/zh/README.md) · [日本語](docs/ja/README.md)
 
-### 👉 [Open the online gallery](https://nikon-recipes-to-lr-profiles.pages.dev/): compare all 236 recipes with NX Studio and download the ones you like
+### 👉 [Open the online gallery](https://nikon-recipes-to-lr-profiles.pages.dev/): compare all 278 recipes with NX Studio and download the ones you like
 
 [Nikon Imaging Cloud](https://imagingcloud.nikon.com/) offers color recipes created by professional photographers. A recipe only changes the JPEGs your camera records; the RAW file stays as it is. If you edit RAW files, the only official way to use a recipe is Nikon's NX Studio, which does not fit the workflow of many photographers.
 
-This project recreates the recipes in **Lightroom and Photoshop Camera Raw**. Choose a recipe in the Profile Browser and set its strength with the **Amount** slider (0–200%). Exposure, white balance, curves and every other adjustment keep working as usual. Besides color, a recipe also sets sharpening and clarity; the profiles recreate only its color and tone ([details](#what-a-profile-includes)). The current release contains **236 recipes**, and in our tests most of them reproduce the colors of the original closely.
+This project recreates the recipes in **Lightroom and Photoshop Camera Raw**. Choose a recipe in the Profile Browser and set its strength with the **Amount** slider (0–200%). Exposure, white balance, curves and every other adjustment keep working as usual. Besides color, a recipe also sets sharpening and clarity; the profiles recreate only its color and tone ([details](#what-a-profile-includes)). The current release contains **278 recipes**, and in our tests most of them reproduce the colors of the original closely.
 
 [![KG200P1 on four test photographs. Top row: NX Studio. Bottom row: Lightroom with the converted profile.](docs/images/kg200p1-comparison.jpg)](https://nikon-recipes-to-lr-profiles.pages.dev/#KG200P1)
 
@@ -40,7 +40,7 @@ A profile reproduces the **color and tone** of a recipe: its colors, contrast an
 The camera stores the name of the recipe in every NEF. This project's command-line tool reads it and writes a sidecar next to each RAW, so Lightroom Classic and Camera Raw open the photo with the matching profile already applied:
 
 ```sh
-nikon-recipes-lr sidecars --profiles /path/to/nikon-recipes-lr-profiles-1.2.0-z8/profiles /path/to/photos
+nikon-recipes-lr sidecars --profiles /path/to/nikon-recipes-lr-profiles-1.3.0-z8/profiles /path/to/photos
 ```
 
 Run it before importing the photos. Setup and details: [Apply profiles automatically](docs/en/auto-apply.md).
@@ -87,7 +87,7 @@ Picture Controls you made yourself, or recipes that are not in the release, can 
 ## Known limitations
 
 - **Banding.** Smooth skies and bokeh can still show steps, especially at high Amount. Please [report](https://github.com/b-z/Nikon-Recipes-to-LR-Profiles/issues/new/choose) any you find, with the recipe and a small crop.
-- **Approximation.** For 223 of the 236 recipes the average chart difference to NX Studio is below 1 ΔE (CIEDE2000), roughly the smallest difference people notice; the largest is 1.44 ΔE. Single colors and photos can differ more.
+- **Approximation.** For 265 of the 278 recipes the average chart difference to NX Studio is below 1 ΔE (CIEDE2000), roughly the smallest difference people notice; the largest is 1.44 ΔE. Single colors and photos can differ more.
 
 ## Contributing
 

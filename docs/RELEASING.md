@@ -6,7 +6,7 @@ How a maintainer publishes a new profile release. Code-only changes do not need 
 
 - **Version**: `MAJOR.MINOR.PATCH` in `pyproject.toml` and `src/nikon_recipes_lr/__init__.py`; the Git tag is `v<version>`. A release that changes any profile table bumps at least the minor version.
 - **Profile identity**: profiles are named after the project's short name NRLR and the method's code name, not the release: groups `NRLR Y9 - <creator group>` (camera packs) and `NRLR Y8 - <creator group>` (Adobe pack), names `<recipe> by <creator> [NRLR Y9]`. The UUID of a profile is fixed per camera pack and recipe (`uuid5(NAMESPACE_URL, "nikon-recipes-to-lr-profiles:nrlr:<camera>:<recipe>")`, see `src/nikon_recipes_lr/cameras.py`), so importing a newer release replaces the older profiles instead of adding a second set. A new fitting method gets a new code name (Y10, …), and with it new groups.
-- **Manifest**: `docs/release_manifest.json` lists every profile in the release: file name, UUID, SHA-256, RGBTable ID, base profile, camera restriction, Picture Control name, attribution, chart scores (`fit`), banding audit (`banding`) and the scores of the previous release. The catalog, the release ZIP and the website are all checked against it. The manifest of 0.2.0 is kept in `website/data/release_0.2.0_manifest.json` because the website still offers those profiles for cameras other than the Z 8.
+- **Manifest**: `docs/release_manifest.json` lists every profile in the release: file name, UUID, SHA-256, RGBTable ID, base profile, camera restriction, Picture Control name, attribution, chart scores (`fit`), banding audit (`banding`) and the scores of the previous release. The catalog, the release ZIP and the website are all checked against it. `docs/adobe_manifest.json` lists the Adobe Standard tables of the universal Adobe pack: the 0.2.0 profiles, plus `build_release_profiles.py --base "Adobe Standard"` fits of recipes added later. Every row of both manifests records the release that first included the recipe (`added`); the website marks the recipes added in the current release as new.
 
 ## Steps
 
@@ -31,7 +31,7 @@ How a maintainer publishes a new profile release. Code-only changes do not need 
 
    ```sh
    python scripts/package_release.py --profiles /path/to/reference-z8-profiles \
-     --camera-profiles /path/to/camera-profiles --previous-profiles /path/to/0.2.0/profiles \
+     --camera-profiles /path/to/camera-profiles --adobe-profiles /path/to/adobe-tables \
      --output /path/to/release-assets
    ```
 
@@ -51,6 +51,8 @@ Earlier releases stay published so that users can return to them.
 Recipe IDs are the NP3 file names of the [Nikon-Recipes archive](https://github.com/shouryan01/Nikon-Recipes) with spaces replaced by underscores; the archive commit is recorded in `website/data/downloads.json`.
 
 1. **Find new recipes.** Update a local clone of the archive and list NP3 files whose ID is not in `docs/release_manifest.json`. Recipes from Nikon Imaging Cloud that are not in the archive can be copied from a camera to a memory card (*Manage Picture Control › Load/save › Copy to memory card*); credit the recipe's creator, not the person who copied it, and add the file to the archive by pull request if its license allows.
-2. **Calibrate** each new NP3 with the current calibration kit exactly as in [Convert your own recipe](en/convert-your-own-recipe.md): `prepare-nx` for all new files at once, one NX Studio export, then `sample` and `fit`. Keep the NX TIFFs on external storage; they are the expensive part to redo.
-3. **Review** the new profiles with `audit`, a few Camera Raw renders and the gallery previews, as for any release.
-4. **Release** them following the steps above. Adding recipes changes the profile set, so it is at least a minor version with a new group and new UUIDs for every profile.
+2. **Calibrate** the new NP3 files on every kit: for each body, `prepare-nx` for all new files at once and one NX Studio export, then `scripts/build_release_profiles.py --camera <body> --recipes new.json` (`new.json` gives each new recipe's display name, creator and group). Save the chart samples of each export as `<recipe>.npy` and refit from them with `--samples` instead of `--nx`; the TIFFs can then be deleted. Fit the Adobe pack's tables from the Z 8 samples with `--base "Adobe Standard"`.
+3. **Merge** the new rows into `docs/release_manifest.json`, `docs/camera_manifests/<body>.json` and `docs/adobe_manifest.json`, sorted by recipe ID, with `"added": "<version>"` (and `"previous": null` in the release manifest), and add the new NP3 links to `website/data/downloads.json`. Then rerun `website/scripts/make_insights.py` and `scripts/write_picture_controls.py`.
+4. **Make the gallery references**: NX Studio JPEG exports of the four sample photos for every new recipe ([Comparison gallery](GALLERY.md)), then `make_previews.py`, which keeps existing images.
+5. **Review** the new profiles with `audit`, a few Camera Raw renders and the gallery previews, as for any release.
+6. **Release** them following the steps above. Adding recipes changes the profile set, so it is a new minor version. Existing profiles keep their names and UUIDs; the new ones follow the same conventions.
