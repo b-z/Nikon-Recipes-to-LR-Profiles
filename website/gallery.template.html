@@ -78,6 +78,9 @@ dialog.modal::backdrop { background: rgba(0, 0, 0, .6); }
 .modal p { margin: 0 0 12px; color: #d3dcdf; }
 .help-sections { display: grid; gap: 8px; margin-top: 16px; }
 .dialog-actions { display: flex; flex-wrap: wrap; gap: 8px; justify-content: flex-end; margin: 18px 0 0; }
+.modal .thanks { color: var(--good); font-weight: 600; margin-bottom: 6px; }
+.modal .sponsor-hint { font-size: 13px; color: var(--muted); margin: 14px 0 0; text-align: center; }
+.sponsor-hint button { background: none; border: 0; padding: 0; color: #f6bfdc; font: inherit; cursor: pointer; text-decoration: underline; }
 .ways { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 22px 48px; margin-top: 20px; }
 .way { display: flex; flex-direction: column; align-items: center; gap: 8px; font-size: 13px; color: var(--muted); }
 .qr, .qr-wait { width: 176px; height: 176px; border-radius: 8px; }
@@ -293,12 +296,14 @@ footer.site p { margin: 0 0 8px; }
     <div class="dialog-actions">
       <a class="button primary" id="rd-xmp" href="#" download><svg class="icon" viewBox="0 0 24 24"><path d="M12 4v11m0 0-4-4m4 4 4-4M5 20h14"/></svg><span data-i18n="rdDownload">Download XMP</span></a>
     </div>
+    <p class="sponsor-hint"><button type="button" id="rd-sponsor" data-i18n="rdSponsorHint">Free to download. If it is useful, you can sponsor ♥</button></p>
   </div>
 </dialog>
 
 <dialog id="sponsor" class="modal" aria-labelledby="sponsor-title">
   <div class="modal-inner">
     <div class="modal-top"><button type="button" class="modal-close" data-close data-i18n-aria="close">×</button></div>
+    <p class="thanks" id="sponsor-thanks" hidden></p>
     <h2 id="sponsor-title" data-i18n="sponsorTitle">Support the project</h2>
     <p data-i18n="sponsorText"></p>
     <div class="ways">
@@ -328,6 +333,7 @@ footer.site p { margin: 0 0 8px; }
       <input id="search" type="search" autocomplete="off" data-i18n-aria="searchPlaceholder" data-i18n-placeholder="searchPlaceholder" placeholder="Search recipe or author">
       <select id="view" data-i18n-aria="viewLabel">
         <option value="folder" data-i18n="viewFolder">By folder</option>
+        <option value="tags" data-i18n="viewTags">By tag</option>
         <option value="name" data-i18n="viewName">By name</option>
         <option value="fit" data-i18n="viewFit">By difference from NX</option>
         <option value="band" data-i18n="viewBand">By banding risk</option>
@@ -344,7 +350,7 @@ footer.site p { margin: 0 0 8px; }
     <p class="crumbs" id="crumbs"></p>
     <div class="title-row">
       <h2 id="recipe-title"></h2>
-      <div class="step"><button type="button" id="random"><svg class="icon" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="3"/><circle cx="9" cy="9" r="1.1" fill="currentColor"/><circle cx="15" cy="15" r="1.1" fill="currentColor"/><circle cx="15" cy="9" r="1.1" fill="currentColor"/><circle cx="9" cy="15" r="1.1" fill="currentColor"/><circle cx="12" cy="12" r="1.1" fill="currentColor"/></svg></button><button type="button" id="prev">‹</button><button type="button" id="next">›</button></div>
+      <div class="step"><button type="button" id="random"><span aria-hidden="true">🎲</span></button><button type="button" id="prev">‹</button><button type="button" id="next">›</button></div>
     </div>
     <p class="author" id="recipe-author"></p>
     <div class="scores" id="scores"></div>
@@ -415,6 +421,7 @@ const STR = {
     dlText2: 'Choose the camera you shoot with. The versions for Nikon bodies with Camera Flexible Color (Z 8, Z 9, Z f, Z6III, Z5II, Z50II, ZR) are built on it (Y9), with color tables measured on each camera, and come closest to NX Studio. For any other camera, choose the Adobe Standard version (Y8).', cameraLabel: 'Your camera', cameraAdobe: 'Other cameras · Adobe Standard (Y8)', dlZip: 'Download ZIP', rdTitle: 'Download {name}', rdText: 'The profile file depends on the camera. Choose the camera you shoot with; for a camera that is not listed, choose the Adobe Standard version.', rdDownload: 'Download XMP',
     dlText3: 'Only want some of them? Select a recipe in the list on this site and use <b>Download this recipe</b>.',
     close: 'Close', searchPlaceholder: 'Search recipe, author or folder', viewLabel: 'Order of the recipe list', menu: 'Menu',
+    viewTags: 'By tag', tagGroup_split: 'Split toning', tagGroup_filter: 'Lighter and darker colors', tagGroup_toned: 'Toned', tagGroup_selective: 'Selective color', tagNone: 'No tag', tagLoading: 'Loading tags…',
     viewName: 'By name', viewFolder: 'By folder', viewFit: 'By difference from NX', viewBand: 'By banding risk', viewFavorites: 'Favorites first',
     count: '{n} of {total} recipes', noMatch: 'No matches. Try another recipe, author or folder name.',
     imageA: 'Image A', imageB: 'Image B', mode: 'Comparison', modeBlink: 'Blink every second', modeSlider: 'Slider',
@@ -429,7 +436,7 @@ const STR = {
     ver10: 'Y9 · latest', ver02: 'Y8 · Adobe universal',
     scene9046: 'Landscape test 1', scene2849: 'Landscape test 2', scene2694: 'Banding test 1', scene2694note: 'out-of-focus transitions', scene5054: 'Banding test 2', scene5054note: 'smooth sky',
     insTitle: 'Color analysis', insTone: 'Tone', insColor: 'Color: outer ring before, inner ring after', insSettings: 'Original recipe settings',
-    insToneHelp: 'Brightness before (horizontal) and after (vertical) along the gray scale; the dashed line means no change. The strip shows the grays after the recipe.',
+    insToneHelp: 'Brightness before (horizontal) and after (vertical) along the gray scale; the dashed line means no change. The upper strip shows the original grays, the lower strip the same grays after the recipe.',
     insColorHelp: 'Outer ring: 24 colors as Camera Flexible Color renders them. Inner ring: the same colors after the recipe. The shape in the middle shows saturation: outside the dashed circle is more saturated, inside is more muted.',
     insBasis: 'Measured from the profile, relative to Camera Flexible Color without a recipe.',
     tag_warm: 'Warm', tag_cool: 'Cool', tag_magenta: 'Magenta tint', tag_green: 'Green tint', tag_vivid: 'Vivid', tag_muted: 'Muted', tag_split: 'Shadows {s} · highlights {h}', tag_contrasty: 'High contrast', tag_soft: 'Low contrast', tag_faded: 'Faded blacks', tag_bright: 'Bright', tag_dark: 'Dark', tag_mono: 'Black and white', tag_selective: 'Only {c} kept', tag_filter: '{hi} lighter · {lo} darker', tag_toned: '{c} toned',
@@ -438,6 +445,7 @@ const STR = {
     setBlender: 'Color Blender', setBlenderHelp: 'hue / chroma / brightness', setUnchanged: 'unchanged', setGrading: 'Color Grading', setZone_shadows: 'Shadows', setZone_midtones: 'Mid-tones', setZone_highlights: 'Highlights', setBlending: 'Blending', setBalance: 'Balance',
     setDetail: 'Detail', setSharpening: 'Sharpening', setMid: 'Mid-range sharpening', setClarity: 'Clarity', setDetailNote: 'not part of the profiles', setOtherBase: 'Built on another base Picture Control (monochrome); only detail and curve are shown.',
     sliderLabel: '{scene}: comparison divider', missingNx: 'No NX Studio reference for this scene.', favAdd: 'Add to favorites', favRemove: 'Remove from favorites', prev: 'Previous recipe', next: 'Next recipe', random: 'Random recipe',
+    dlStarted: '✓ Your download has started.', rdSponsorHint: 'Free to download. If the profiles are useful to you, you can sponsor the project ♥',
     sponsorTitle: 'Support the project', sponsorText: 'This project is maintained in spare time. If the profiles are useful to you, a contribution helps keep it going. Sponsoring is entirely optional and does not affect how issues or pull requests are handled.', sponsorGithubNote: 'Card or PayPal', sponsorWechatNote: 'Scan with WeChat', loading: 'Loading…',
     footerPhotos: 'Photos © Zhou Bowei. Allowed only for testing and comparing this project; other uses need permission (<a href="' + LINKS.photoTerms + '">terms</a>).',
     footerPreview: 'Previews are 8-bit sRGB images calculated from 16-bit Camera Raw renders; use the RAW files to judge subtle banding. <a href="' + LINKS.metrics.en + '">What the scores mean</a>.',
@@ -462,6 +470,7 @@ const STR = {
     dlText2: '请选择你使用的相机。有「相机 Flexible Color」的尼康机身（Z 8、Z 9、Z f、Z6III、Z5II、Z50II、ZR）的版本以它为基础（Y9），色彩表在各机型上分别测量，最接近 NX Studio；其他相机请选择 Adobe Standard 通用版（Y8）。', cameraLabel: '你的相机', cameraAdobe: '其他相机 · Adobe Standard 通用版（Y8）', dlZip: '下载压缩包', rdTitle: '下载「{name}」', rdText: '不同相机的配置文件不同，请选择你使用的相机；列表中没有的相机请选择 Adobe Standard 通用版。', rdDownload: '下载 XMP',
     dlText3: '只想要其中一部分的话，在网站的列表中选中配方后点击<b>「下载本配方」</b>。',
     close: '关闭', searchPlaceholder: '搜索配方、作者或文件夹', viewLabel: '配方列表排序方式', menu: '菜单',
+    viewTags: '按标签', tagGroup_split: '分离色调', tagGroup_filter: '颜色明暗', tagGroup_toned: '单色调', tagGroup_selective: '局部保色', tagNone: '无标签', tagLoading: '正在加载标签…',
     viewName: '按名称', viewFolder: '按文件夹', viewFit: '按与原版的色差', viewBand: '按断层风险', viewFavorites: '收藏优先',
     count: '{total} 款中的 {n} 款', noMatch: '没有匹配结果，换个配方名、作者或文件夹试试。',
     imageA: '图像 A', imageB: '图像 B', mode: '对比方式', modeBlink: '每秒闪烁切换', modeSlider: '滑块',
@@ -476,7 +485,7 @@ const STR = {
     ver10: 'Y9 · 最新', ver02: 'Y8 · Adobe 通用版',
     scene9046: '风景测试 1', scene2849: '风景测试 2', scene2694: '断层测试 1', scene2694note: '焦外过渡', scene5054: '断层测试 2', scene5054note: '平滑天空',
     insTitle: '色彩分析', insTone: '影调', insColor: '色彩：外圈原样，内圈配方后', insSettings: '原配方设置',
-    insToneHelp: '横轴是原始亮度，纵轴是配方后的亮度；虚线表示不变。下方色带是灰阶经过配方后的颜色。',
+    insToneHelp: '横轴是原始亮度，纵轴是配方后的亮度；虚线表示不变。下方两条色带：上面是原始灰阶，下面是同一组灰阶经过配方后的颜色。',
     insColorHelp: '外圈是 24 种颜色在「相机 Flexible Color」下的样子，内圈是同样的颜色经过配方后的样子。中间的形状表示饱和度：超出虚线圆的方向更饱和，缩进去的方向更淡。',
     insBasis: '由配置文件测量，相对于不套配方的「相机 Flexible Color」。',
     tag_warm: '偏暖', tag_cool: '偏冷', tag_magenta: '偏品红', tag_green: '偏绿', tag_vivid: '高饱和', tag_muted: '低饱和', tag_split: '暗部{s} · 高光{h}', tag_contrasty: '高对比', tag_soft: '低对比', tag_faded: '褪色黑位', tag_bright: '明亮', tag_dark: '偏暗', tag_mono: '黑白', tag_selective: '局部保色·留{c}', tag_filter: '{hi}亮 · {lo}暗', tag_toned: '偏{c}调',
@@ -485,6 +494,7 @@ const STR = {
     setBlender: '颜色混合器', setBlenderHelp: '色相 / 色度 / 亮度', setUnchanged: '未调整', setGrading: '颜色分级', setZone_shadows: '阴影', setZone_midtones: '中间调', setZone_highlights: '亮部', setBlending: '混合', setBalance: '平衡',
     setDetail: '细节', setSharpening: '锐化', setMid: '中等锐化', setClarity: '清晰度', setDetailNote: '配置文件不复刻这些', setOtherBase: '这款配方基于其他优化校准（单色），只显示细节和曲线。',
     sliderLabel: '{scene}：对比分界线', missingNx: '这个场景没有 NX Studio 参照图。', favAdd: '加入收藏', favRemove: '取消收藏', prev: '上一款', next: '下一款', random: '随机一款',
+    dlStarted: '✓ 已开始下载。', rdSponsorHint: '免费下载。觉得有用的话，欢迎赞助支持 ♥',
     sponsorTitle: '支持这个项目', sponsorText: '这个项目是在业余时间维护的。如果这些配置文件对你有帮助，欢迎赞助支持。赞助完全自愿，不会影响 Issue 和 Pull Request 的处理。', sponsorGithubNote: '信用卡或 PayPal', sponsorWechatNote: '微信扫码赞赏', loading: '载入中…',
     footerPhotos: '照片 © Zhou Bowei。仅限本项目的测试与对比使用，其他用途需另行许可（<a href="' + LINKS.photoTerms + '">条款</a>）。',
     footerPreview: '预览图是由 16 位 Camera Raw 渲染计算出的 8 位 sRGB 图像；判断细微断层请使用 RAW 文件。<a href="' + LINKS.metrics.zh + '">分数说明</a>。',
@@ -509,6 +519,7 @@ const STR = {
     dlText2: 'お使いのカメラを選んでください。Camera Flexible Color のあるニコン機（Z 8、Z 9、Z f、Z6III、Z5II、Z50II、ZR）用はそれをベースにし（Y9）、カラーテーブルを機種ごとに測定しているため、NX Studio に最も近くなります。その他のカメラでは Adobe Standard 汎用版（Y8）を選んでください。', cameraLabel: 'お使いのカメラ', cameraAdobe: 'その他のカメラ · Adobe Standard 汎用版（Y8）', dlZip: 'ZIP をダウンロード', rdTitle: '「{name}」をダウンロード', rdText: 'プロファイルのファイルはカメラによって異なります。お使いのカメラを選んでください。一覧にないカメラでは Adobe Standard 汎用版を選んでください。', rdDownload: 'XMP をダウンロード',
     dlText3: '一部だけ欲しい場合は、サイトの一覧でレシピを選んで<b>「このレシピをダウンロード」</b>を押してください。',
     close: '閉じる', searchPlaceholder: 'レシピ名・作者・フォルダで検索', viewLabel: 'レシピ一覧の並べ方', menu: 'メニュー',
+    viewTags: 'タグ別', tagGroup_split: 'スプリットトーン', tagGroup_filter: '色ごとの明暗', tagGroup_toned: '単色調', tagGroup_selective: 'パートカラー', tagNone: 'タグなし', tagLoading: 'タグを読み込み中…',
     viewName: '名前順', viewFolder: 'フォルダ別', viewFit: 'NX との色差順', viewBand: '段差リスク順', viewFavorites: 'お気に入り優先',
     count: '{total} 件中 {n} 件', noMatch: '一致するものがありません。別のレシピ名・作者・フォルダ名で試してください。',
     imageA: '画像 A', imageB: '画像 B', mode: '比較方法', modeBlink: '1 秒ごとに点滅', modeSlider: 'スライダー',
@@ -523,7 +534,7 @@ const STR = {
     ver10: 'Y9 · 最新', ver02: 'Y8 · Adobe 汎用版',
     scene9046: '風景テスト 1', scene2849: '風景テスト 2', scene2694: '段差テスト 1', scene2694note: 'ボケの階調', scene5054: '段差テスト 2', scene5054note: '滑らかな空',
     insTitle: '色の分析', insTone: '階調', insColor: '色：外側が元、内側がレシピ後', insSettings: '元のレシピの設定',
-    insToneHelp: '横軸が元の明るさ、縦軸がレシピ後の明るさです。破線は変化なし。下の帯はグレースケールがレシピ後にどうなるかを示します。',
+    insToneHelp: '横軸が元の明るさ、縦軸がレシピ後の明るさです。破線は変化なし。下の 2 本の帯は、上が元のグレースケール、下が同じグレーのレシピ後の色です。',
     insColorHelp: '外側の輪は Camera Flexible Color での 24 色、内側は同じ色のレシピ後です。中央の形は彩度を表し、破線の円より外は鮮やかに、内側は控えめになります。',
     insBasis: 'プロファイルから測定。レシピなしの Camera Flexible Color との比較です。',
     tag_warm: '暖色寄り', tag_cool: '寒色寄り', tag_magenta: 'マゼンタ寄り', tag_green: 'グリーン寄り', tag_vivid: '高彩度', tag_muted: '低彩度', tag_split: 'シャドー{s}・ハイライト{h}', tag_contrasty: 'ハイコントラスト', tag_soft: 'ローコントラスト', tag_faded: '黒浮き', tag_bright: '明るめ', tag_dark: '暗め', tag_mono: 'モノクロ', tag_selective: 'パートカラー（{c}）', tag_filter: '{hi}明るく・{lo}暗く', tag_toned: '{c}調',
@@ -532,6 +543,7 @@ const STR = {
     setBlender: 'カラーブレンダー', setBlenderHelp: '色相 / 彩度 / 明るさ', setUnchanged: '変更なし', setGrading: 'カラーグレーディング', setZone_shadows: 'シャドー', setZone_midtones: '中間調', setZone_highlights: 'ハイライト', setBlending: 'ブレンド', setBalance: 'バランス',
     setDetail: 'ディテール', setSharpening: '輪郭強調', setMid: 'ミドルレンジシャープ', setClarity: '明瞭度', setDetailNote: 'プロファイルでは再現しません', setOtherBase: 'このレシピは別のベース（モノクロ）なので、ディテールとカーブだけを表示します。',
     sliderLabel: '{scene}：比較の境界線', missingNx: 'このシーンの NX Studio 参照画像はありません。', favAdd: 'お気に入りに追加', favRemove: 'お気に入りから削除', prev: '前のレシピ', next: '次のレシピ', random: 'ランダムなレシピ',
+    dlStarted: '✓ ダウンロードを開始しました。', rdSponsorHint: '無料でダウンロードできます。役に立ったらスポンサーで応援してください ♥',
     sponsorTitle: 'プロジェクトを支援', sponsorText: 'このプロジェクトは空き時間に保守しています。プロファイルが役に立ったら、支援していただけるとうれしいです。支援は任意で、Issue やプルリクエストの扱いには影響しません。', sponsorGithubNote: 'カードまたは PayPal', sponsorWechatNote: 'WeChat でスキャン', loading: '読み込み中…',
     footerPhotos: '写真 © Zhou Bowei。本プロジェクトのテストと比較にのみ使用できます。その他の利用には許可が必要です（<a href="' + LINKS.photoTerms + '">条件</a>）。',
     footerPreview: 'プレビューは 16 ビットの Camera Raw 現像から計算した 8 ビット sRGB 画像です。細かな段差の判断には RAW ファイルを使ってください。<a href="' + LINKS.metrics.ja + '">スコアの説明</a>。',
@@ -662,7 +674,7 @@ function recipeRow(r) {
 }
 function sortedItems() {
   const q = search.value.trim().toLowerCase();
-  const items = data.filter(r => !q || (r.display + ' ' + r.recipe + ' ' + r.author + ' ' + folders.get(r.recipe).join(' ')).toLowerCase().includes(q));
+  const items = data.filter(r => !q || (r.display + ' ' + r.recipe + ' ' + r.author + ' ' + folders.get(r.recipe).join(' ') + ' ' + tagPaths(r).map(p => p[p.length - 1]).join(' ')).toLowerCase().includes(q));
   const name = (a, b) => a.display.localeCompare(b.display) || a.recipe.localeCompare(b.recipe);
   const m = r => metrics(r.recipe);
   const order = {
@@ -677,22 +689,32 @@ function renderList() {
   visibleOrder = items.map(r => r.recipe);
   $('#count').textContent = t('count', { n: items.length, total: data.length });
   if (!items.length) { list.replaceChildren(el('p', { class: 'empty', text: t('noMatch') })); return; }
-  if (view.value !== 'folder') { list.replaceChildren(...items.map(recipeRow)); return; }
-  const root = { children: new Map(), recipes: [] };
+  const byTag = view.value === 'tags';
+  if (byTag && !insights) {
+    list.replaceChildren(el('p', { class: 'empty', text: t('tagLoading') }));
+    loadInsights().then(() => { if (view.value === 'tags') { renderList(); revealSelectedInList(); } });
+    return;
+  }
+  if (view.value !== 'folder' && !byTag) { list.replaceChildren(...items.map(recipeRow)); return; }
+  // Folder view: one path per recipe. Tag view: one path per tag, so a recipe can appear in several groups.
+  const root = { children: new Map(), recipes: [], path: byTag ? 'tag:' : '' };
   for (const r of items) {
-    let node = root;
-    for (const part of folders.get(r.recipe)) {
-      if (!node.children.has(part)) node.children.set(part, { children: new Map(), recipes: [], path: (node.path ? node.path + '/' : '') + part });
-      node = node.children.get(part);
+    for (const parts of byTag ? tagPaths(r) : [folders.get(r.recipe)]) {
+      let node = root;
+      for (const part of parts) {
+        if (!node.children.has(part)) node.children.set(part, { children: new Map(), recipes: [], path: (node.path && node.path !== 'tag:' ? node.path + '/' : node.path) + part });
+        node = node.children.get(part);
+      }
+      node.recipes.push(r);
     }
-    node.recipes.push(r);
   }
   const total = node => node.recipes.length + [...node.children.values()].reduce((s, c) => s + total(c), 0);
   const searching = Boolean(search.value.trim());
-  const selectedPath = folders.get(selected).join('/');
-  const render = node => [...[...node.children.entries()].sort(([a], [b]) => a.localeCompare(b)).map(([name, child]) => {
+  const selectedPath = byTag ? '' : folders.get(selected).join('/');
+  const none = t('tagNone'), byCount = ([a, x], [b, y]) => (a === none) - (b === none) || total(y) - total(x) || a.localeCompare(b);
+  const render = node => [...[...node.children.entries()].sort(byTag ? byCount : ([a], [b]) => a.localeCompare(b)).map(([name, child]) => {
     const details = el('details', { class: 'folder', 'data-path': child.path }, el('summary', {}, el('span', { text: name }), el('span', { class: 'n', text: String(total(child)) })), el('div', { class: 'folder-body' }, ...render(child)));
-    details.open = searching || openFolders.has(child.path) || selectedPath === child.path || selectedPath.startsWith(child.path + '/');
+    details.open = searching || openFolders.has(child.path) || (!byTag && (selectedPath === child.path || selectedPath.startsWith(child.path + '/')));
     details.ontoggle = () => { details.open ? openFolders.add(child.path) : openFolders.delete(child.path); store.set('nrlr-open-folders', [...openFolders]); };
     return details;
   }), ...node.recipes.map(recipeRow)];
@@ -746,6 +768,14 @@ function scoreChip(label, value, levels, help) {
 }
 /* ---------- color analysis ---------- */
 let insights = null, insightsLoading = null;
+// Profile Browser-like groups for the tag view: tags with a parameter (split toning, toned, ...) get a group per kind.
+const TAG_GROUPS = new Set(['split', 'filter', 'toned', 'selective']);
+function tagPaths(r) {
+  if (!insights) return [];
+  const tags = (insights[r.recipe] && insights[r.recipe].flavor.tags) || [];
+  if (!tags.length) return [[t('tagNone')]];
+  return tags.map(tg => TAG_GROUPS.has(tg.k) ? [t('tagGroup_' + tg.k), tagText(tg)] : [tagText(tg)]);
+}
 function loadInsights() {
   if (!insightsLoading) insightsLoading = fetch('insights.json').then(r => r.json()).then(d => { insights = d; renderInsights(); }).catch(() => {});
   return insightsLoading;
@@ -757,14 +787,22 @@ function tagText(tg) {
   for (const k of ['s', 'h', 'c', 'hi', 'lo']) if (tg[k]) vars[k] = t('hue_' + tg[k]);
   return t('tag_' + tg.k, vars);
 }
+// sRGB hex of a neutral gray with CIE L* = l (D65 white).
+function grayHex(l) {
+  const y = l > 8 ? ((l + 16) / 116) ** 3 : l / 903.3;
+  const v = y <= 0.0031308 ? 12.92 * y : 1.055 * y ** (1 / 2.4) - 0.055;
+  return '#' + Math.round(Math.min(1, Math.max(0, v)) * 255).toString(16).padStart(2, '0').repeat(3);
+}
 function toneFigure(tone) {
-  const W = 200, H = 160, s = svgEl('svg', { viewBox: `0 0 ${W} ${H + 18}`, role: 'img', 'aria-label': t('insTone') });
+  const W = 200, H = 160, s = svgEl('svg', { viewBox: `0 0 ${W} ${H + 30}`, role: 'img', 'aria-label': t('insTone') });
   const X = x => 4 + x / 100 * (W - 8), Y = y => H - 4 - y / 100 * (H - 8);
   for (const g of [25, 50, 75]) { svgEl('line', { x1: X(g), y1: Y(0), x2: X(g), y2: Y(100), stroke: 'var(--line)' }, s); svgEl('line', { x1: X(0), y1: Y(g), x2: X(100), y2: Y(g), stroke: 'var(--line)' }, s); }
   svgEl('line', { x1: X(0), y1: Y(0), x2: X(100), y2: Y(100), stroke: '#6b767c', 'stroke-dasharray': '3 3' }, s);
   svgEl('polyline', { points: tone.x.map((x, i) => X(x) + ',' + Y(tone.y[i])).join(' '), fill: 'none', stroke: 'var(--text)', 'stroke-width': 2, 'stroke-linejoin': 'round' }, s);
   const w = (W - 8) / tone.out.length;
-  tone.out.forEach((c, i) => svgEl('rect', { x: 4 + i * w, y: H + 6, width: w + .4, height: 10, fill: '#' + c }, s));
+  // Upper strip: the same grays without the recipe (neutral L* of each sample); lower strip: after the recipe.
+  tone.x.forEach((l, i) => svgEl('rect', { x: 4 + i * w, y: H + 6, width: w + .4, height: 10, fill: grayHex(l) }, s));
+  tone.out.forEach((c, i) => svgEl('rect', { x: 4 + i * w, y: H + 17, width: w + .4, height: 10, fill: '#' + c }, s));
   svgEl('title', {}, s).textContent = t('insToneHelp');
   return s;
 }
@@ -966,7 +1004,11 @@ function loadPaymentQr() {
   });
   return paymentPromise;
 }
-function openSponsor() {
+// afterDownload: shown right after a download starts, with a thank-you line; the download itself is never held back.
+function openSponsor(afterDownload = false) {
+  const thanks = $('#sponsor-thanks');
+  thanks.hidden = !afterDownload;
+  thanks.textContent = afterDownload ? t('dlStarted') : '';
   openDialog(sponsor);
   loadPaymentQr().then(uri => {
     const way = $('#wx-way');
@@ -975,8 +1017,17 @@ function openSponsor() {
     else way.hidden = true;
   });
 }
-$('#nav-sponsor').onclick = openSponsor;
-$('#cta-sponsor').onclick = openSponsor;
+$('#nav-sponsor').onclick = () => openSponsor();
+$('#cta-sponsor').onclick = () => openSponsor();
+$('#rd-sponsor').onclick = () => { $('#recipe-download').close(); openSponsor(); };
+// After the full pack, always ask; after single recipes, only the first download per visit.
+function sponsorAfter(dialog, everyTime) {
+  let seen = false;
+  try { seen = sessionStorage.getItem('nrlr-sponsor-after') === '1'; sessionStorage.setItem('nrlr-sponsor-after', '1'); } catch {}
+  setTimeout(() => { dialog.close(); if (everyTime || !seen) openSponsor(true); }, 400);
+}
+$('#dl-zip').addEventListener('click', () => sponsorAfter(downloadDialog, true));
+$('#rd-xmp').addEventListener('click', () => sponsorAfter($('#recipe-download'), false));
 
 /* ---------- events ---------- */
 for (const sel of document.querySelectorAll('select.lang')) sel.onchange = () => { lang = sel.value; store.set('nrlr-lang', lang); applyStatic(); renderList(); show(); };

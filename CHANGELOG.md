@@ -2,6 +2,14 @@
 
 Notable changes to the released profiles and tools. Profile releases are on the [Releases page](https://github.com/b-z/Nikon-Recipes-to-LR-Profiles/releases).
 
+## Unreleased
+
+### Website
+- **By tag** in the list menu groups recipes by their color-analysis tags (high contrast, warm, shadows green · highlights yellow, …), largest groups first; split toning, toned, selective-color and lighter/darker tags have one subgroup per combination. Search also matches tags.
+- The tone chart shows a reference gray scale above the recipe's grays.
+- After a download starts, the sponsor dialog opens with a short confirmation (every time for the full packs, once per visit for single recipes); the single-recipe dialog has a sponsor link.
+- The random-recipe button is a 🎲.
+
 ## 1.3.0 — 2026-12-02
 
 ### Profiles
