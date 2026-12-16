@@ -27,7 +27,7 @@ from pathlib import Path
 import numpy as np
 
 from nikon_recipes_lr.calibration import read_samples, sample_tiff
-from nikon_recipes_lr.cameras import ADOBE, ADOBE_CODE, FLEX_CAMERAS, FLEX_CODE, group_name, profile_uuid
+from nikon_recipes_lr.cameras import ADOBE, FLEX_CAMERAS, SUFFIX, group_name, profile_uuid
 from nikon_recipes_lr.color import de2000, lab
 from nikon_recipes_lr.np3 import inspect
 from nikon_recipes_lr.profile import build_profile, read_profile
@@ -66,7 +66,6 @@ def main():
     body = CAMERAS[args.camera]
     kit = ROOT / "calibration" / body.slug
     camera = body.restriction if args.base == "Camera Flexible Color" else ""
-    code = FLEX_CODE if args.base == "Camera Flexible Color" else ADOBE_CODE
     known = {r["recipe"]: r for r in json.loads((ROOT / "docs/release_manifest.json").read_text(encoding="utf-8"))}
     if args.recipes:
         known.update({r["recipe"]: r for r in json.loads(args.recipes.read_text(encoding="utf-8"))})
@@ -102,16 +101,16 @@ def main():
         held = split["test"] & ok
         dh = de2000(lab(lookup(lut, x[held])), lab(y[held]))
         risk = audit(lut)["all_face_jump"]
-        name = f"{meta['display']} by {meta['author']} [NRLR {code}]"
+        name = f"{meta['display']} by {meta['author']} {SUFFIX}"
         text = build_profile(
             lut,
             name,
             meta["author"],
-            group=group_name(code, meta["group"]),
+            group=group_name(meta["group"]),
             camera=camera,
             base=args.base,
             profile_uuid=profile_uuid(body if camera else ADOBE, recipe),
-            short_name=f"{meta['display']} [NRLR {code}]",
+            short_name=f"{meta['display']} {SUFFIX}",
             description=f'Original Imaging Recipe "{meta["display"]}" by {meta["author"]}. Converted to a Lightroom / '
             f"Camera Raw profile (RGB table on {args.base}{', ' + body.label if camera else ''}) by Nikon Recipes to LR "
             f"Profiles: {URL}. Use the Amount slider for strength. Color and tone only.",

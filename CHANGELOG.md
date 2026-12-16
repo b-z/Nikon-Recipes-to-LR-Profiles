@@ -4,6 +4,10 @@ Notable changes to the released profiles and tools. Profile releases are on the 
 
 ## Unreleased
 
+### Profiles
+- **One name per recipe in every pack.** A recipe now has the same Profile Browser group and name in the camera packs and in the Adobe pack: groups `NRLR - <creator>` and names `<recipe> by <creator> [NRLR]`, without the `Y9`/`Y8` code. UUIDs are unchanged, so importing the next release renames the installed profiles instead of adding a second set. Y9 and Y8 stay as the names of the two methods on the website and in the documentation.
+- Whether Lightroom then shows a single entry on photos from a camera that has its own pack, when both that pack and the Adobe pack are installed, is not known yet: `examples/same-name-test/` holds two test profiles to check it. Lightroom profiles can be restricted to one camera model but cannot exclude one, so the Adobe pack cannot be hidden for the Nikon bodies.
+
 ### Website
 - **By tag** in the list menu groups recipes by their color-analysis tags (high contrast, warm, shadows green · highlights yellow, …), largest groups first; split toning, toned, selective-color and lighter/darker tags have one subgroup per combination. Search also matches tags.
 - The tone chart shows a reference gray scale above the recipe's grays.

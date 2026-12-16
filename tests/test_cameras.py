@@ -43,8 +43,8 @@ class CameraPackTests(unittest.TestCase):
                 table, meta = read_profile(path)
                 self.assertEqual(meta["camera"], camera.restriction)
                 self.assertEqual(meta["base"], "Camera Flexible Color")
-                self.assertEqual(meta["group"], "NRLR Y9 - MGA B&W Recipes")
-                self.assertEqual(meta["name"], "KP160 by A [NRLR Y9]")
+                self.assertEqual(meta["group"], "NRLR - MGA B&W Recipes")
+                self.assertEqual(meta["name"], "KP160 by A [NRLR]")
                 self.assertLess(abs(table - lut).max(), 1e-4)
                 uuids.add(meta["uuid"])
         self.assertEqual(len(uuids), len(FLEX_CAMERAS))
@@ -57,6 +57,7 @@ class CameraPackTests(unittest.TestCase):
         # Profiles written by build_release_profiles.py already carry the final group; relabelling must not repeat it.
         self.assertEqual(short_group("NRLR Y9 - Andy Smith"), "Andy Smith")
         self.assertEqual(short_group("NRLR Y8 - MGA B&W Recipes"), "MGA B&W Recipes")
+        self.assertEqual(short_group("NRLR - Andy Smith"), "Andy Smith")
 
     def test_table_source_replaces_only_the_table(self):
         lut = identity(5)
@@ -94,15 +95,42 @@ class CameraPackTests(unittest.TestCase):
             with self.assertRaises(ValueError):
                 table_sources(root, manifests)
 
-    def test_adobe_pack_is_unrestricted_with_its_own_group(self):
+    def test_adobe_pack_is_unrestricted(self):
         text = build_profile(identity(5), "KP160 by A [NRLR 0.2]", "A", group="Nikon Recipes LR 0.2/X", camera="")
         with tempfile.TemporaryDirectory() as t:
             path = Path(t) / "p.xmp"
             path.write_text(adobe_profile(text, "KP160"), "utf-8")
             meta = read_profile(path)[1]
-        self.assertEqual(meta["group"], "NRLR Y8 - X")
-        self.assertEqual(meta["name"], "KP160 by A [NRLR Y8]")
+        self.assertEqual(meta["group"], "NRLR - X")
+        self.assertEqual(meta["name"], "KP160 by A [NRLR]")
         self.assertEqual(ADOBE.slug, "adobe")
+
+    def test_every_pack_shows_a_recipe_under_the_same_group_and_name(self):
+        """Camera packs and the Adobe pack differ only in restriction, base, table and UUID, not in their names."""
+        flex = reference(identity(5))
+        adobe = build_profile(
+            identity(5),
+            "KP160 by A [NRLR Y8]",
+            "A",
+            group="NRLR Y8 - MGA B&W Recipes",
+            camera="",
+            short_name="KP160 [NRLR Y8]",
+        )
+        texts = [camera_profile(flex, "KP160", camera) for camera in FLEX_CAMERAS] + [adobe_profile(adobe, "KP160")]
+        metas = []
+        with tempfile.TemporaryDirectory() as t:
+            path = Path(t) / "p.xmp"
+            for text in texts:
+                path.write_text(text, "utf-8")
+                metas.append(read_profile(path)[1])
+        self.assertEqual({(m["group"], m["name"]) for m in metas}, {("NRLR - MGA B&W Recipes", "KP160 by A [NRLR]")})
+        self.assertEqual(len({m["uuid"] for m in metas}), len(texts))
+        for text in texts:
+            self.assertIn('<rdf:li xml:lang="x-default">KP160 [NRLR]</rdf:li>', text)
+
+    def test_relabelling_twice_keeps_the_names(self):
+        text = camera_profile(reference(identity(5)), "KP160", REFERENCE)
+        self.assertEqual(camera_profile(text, "KP160", REFERENCE), text)
 
 
 if __name__ == "__main__":

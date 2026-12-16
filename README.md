@@ -27,7 +27,7 @@ This project recreates the recipes in **Lightroom and Photoshop Camera Raw**. Ch
 
 1. Download the ZIP for your camera from the [latest release](https://github.com/b-z/Nikon-Recipes-to-LR-Profiles/releases/latest) and unzip it: `…-z8`, `-z9`, `-zf`, `-z6iii`, `-z5ii`, `-z50ii` or `-zr` for Nikon bodies with Camera Flexible Color, `…-adobe` for any other camera. If you only want a few recipes, download them one by one from the [gallery](https://nikon-recipes-to-lr-profiles.pages.dev/) instead.
 2. In Lightroom or Camera Raw, open the Profile Browser, choose **Import Profiles** and select the `.xmp` files. Restart Lightroom if they do not appear.
-3. Open a group whose name starts with **NRLR Y9** (camera packs) or **NRLR Y8** (Adobe pack), pick a recipe and adjust its strength with **Amount**: 100% gives the colors of the original recipe; 30–50% gives a subtle result.
+3. Open a group whose name starts with **NRLR** (the camera packs and the Adobe pack use the same groups and names), pick a recipe and adjust its strength with **Amount**: 100% gives the colors of the original recipe; 30–50% gives a subtle result.
 
 The camera packs are built on Camera Flexible Color and come closest to NX Studio; the Adobe pack is built on Adobe Standard and works with any camera. Each camera pack has color tables measured on that camera. More in [INSTALL](docs/en/INSTALL.md).
 

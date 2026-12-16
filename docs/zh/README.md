@@ -24,7 +24,7 @@
 
 1. 从[最新 Release](https://github.com/b-z/Nikon-Recipes-to-LR-Profiles/releases/latest) 下载与你相机对应的压缩包并解压：有「相机 Flexible Color」的尼康机身选 `…-z8`、`-z9`、`-zf`、`-z6iii`、`-z5ii`、`-z50ii` 或 `-zr`，其他相机选 `…-adobe`。
 2. 在 Lightroom 或 Camera Raw 的配置文件浏览器中选择「导入配置文件」，选中 `.xmp` 文件。如果没有出现，重启 Lightroom。
-3. 打开名称以 **NRLR Y9**（机型版）或 **NRLR Y8**（Adobe 通用版）开头的分组，选择配方并调整强度（「数量」滑块）；100% 为原版配方色彩；30–50% 效果较温和。
+3. 打开名称以 **NRLR** 开头的分组（机型版和 Adobe 通用版的分组和名称相同），选择配方并调整强度（「数量」滑块）；100% 为原版配方色彩；30–50% 效果较温和。
 
 各机型的压缩包以「相机 Flexible Color」为基础，最接近 NX Studio；Adobe 通用版以 Adobe Standard 为基础，适用于任何相机。各机型压缩包的色彩表都在该机型上测量。详见[安装说明](INSTALL.md)。
 

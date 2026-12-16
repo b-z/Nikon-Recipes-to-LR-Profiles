@@ -38,11 +38,16 @@ FLEX_CAMERAS = (
 )
 ADOBE = Camera("adobe", "Other cameras (Adobe Standard)", "")
 REFERENCE = FLEX_CAMERAS[0]
-# Profiles carry the project's short name and the method's code name, not the release number: groups such as
-# "NRLR Y9 - Stephen Morais" and names such as "KG200P1 by Stephen Morais [NRLR Y9]". Their UUIDs stay the same
-# from release to release, so importing a newer release replaces the older profiles in Lightroom.
-FLEX_CODE = "Y9"  # Camera Flexible Color packs
-ADOBE_CODE = "Y8"  # Adobe Standard pack
+# Profiles carry the project's short name, not the release number or the method's code name: groups such as
+# "NRLR - Stephen Morais" and names such as "KG200P1 by Stephen Morais [NRLR]". A recipe has the same group and
+# name in every camera pack and in the Adobe pack, so a photo whose camera has its own pack can show one entry
+# per recipe if Lightroom merges a camera-restricted profile with an unrestricted one of the same name. Their
+# UUIDs differ per pack and stay the same from release to release, so importing a newer release replaces the
+# older profiles in Lightroom.
+SERIES = "NRLR"
+FLEX_CODE = "Y9"  # code name of the Camera Flexible Color method (docs and website only)
+ADOBE_CODE = "Y8"  # code name of the Adobe Standard method (docs and website only)
+SUFFIX = f"[{SERIES}]"
 
 
 def _once(pattern, replacement, text):
@@ -63,25 +68,26 @@ def profile_uuid(camera, recipe):
 def short_group(group):
     """A recipe's creator group as one short Profile Browser group: "ThirdParty/MGA/Nikon B&W Recipes" -> "MGA B&W Recipes".
 
-    Groups that already carry this project's prefix ("NRLR Y9 - Andy Smith", written by
-    build_release_profiles.py) keep only the creator part, so relabelling never doubles the prefix.
+    Groups that already carry this project's prefix ("NRLR - Andy Smith", or "NRLR Y9 - Andy Smith" from
+    releases 1.2 and 1.3) keep only the creator part, so relabelling never doubles the prefix.
     """
-    group = re.sub(r"^(NRLR \S+ - |Nikon Recipes LR[^/]*/)?(ThirdParty/)?", "", group)
+    group = re.sub(r"^(NRLR (\S+ )?- |Nikon Recipes LR[^/]*/)?(ThirdParty/)?", "", group)
     return group.replace("MGA/Nikon ", "MGA ").replace("/", " ")
 
 
-def group_name(code, group):
-    return f"NRLR {code} - {short_group(group)}"
+def group_name(group):
+    """The Profile Browser group of a recipe, the same in every pack: "NRLR - <creator group>"."""
+    return f"{SERIES} - {short_group(group)}"
 
 
-def relabel(text, code, recipe, camera):
+def relabel(text, recipe, camera):
     """Give a release profile this project's names (suffix and group) and the camera pack's UUID."""
-    text, count = re.subn(r"\[NRLR [^\]]*\]", f"[NRLR {code}]", text)
+    text, count = re.subn(r"\[NRLR[^\]]*\]", lambda _: SUFFIX, text)
     if count != 3:
         raise ValueError("Expected the NRLR suffix in Name, ShortName and SortName")
     text, count = re.subn(
         r"(<crs:Group>\s*<rdf:Alt>\s*<rdf:li[^>]*>)([^<]*)(</rdf:li>)",
-        lambda m: m.group(1) + group_name(code, m.group(2)) + m.group(3),
+        lambda m: m.group(1) + group_name(m.group(2)) + m.group(3),
         text,
     )
     if count != 1:
@@ -107,7 +113,7 @@ def camera_profile(reference_text, recipe, camera, table_source=None):
     ``table_source`` is a profile fitted on that body's calibration kit; its color table replaces the
     reference table. Everything else (names, credits, description) comes from the reference profile.
     """
-    text = relabel(reference_text, FLEX_CODE, recipe, camera)
+    text = relabel(reference_text, recipe, camera)
     text = _once(r'crs:CameraModelRestriction="NIKON Z 8"', f'crs:CameraModelRestriction="{camera.restriction}"', text)
     # Release descriptions name the camera; replace it where present.
     text = text.replace("Camera Flexible Color, Nikon Z 8)", f"Camera Flexible Color, {camera.label})")
@@ -144,7 +150,7 @@ def table_sources(root, manifests):
 
 def adobe_profile(previous_text, recipe):
     """Relabel a 0.2 profile (Adobe Standard base, no restriction) as the universal pack."""
-    text = relabel(previous_text, ADOBE_CODE, recipe, ADOBE)
+    text = relabel(previous_text, recipe, ADOBE)
     if 'crs:CameraProfile="Adobe Standard"' not in text or 'crs:CameraModelRestriction=""' not in text:
         raise ValueError("Expected an unrestricted profile on Adobe Standard")
     return text

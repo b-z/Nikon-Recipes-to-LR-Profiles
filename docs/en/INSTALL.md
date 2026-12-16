@@ -13,7 +13,7 @@ Lightroom and Camera Raw profiles for 278 Nikon Imaging Cloud recipes. Compare t
 
 ### Use
 
-1. In the Profile Browser, open a group whose name starts with **NRLR Y9** (camera packs) or **NRLR Y8** (Adobe pack); there is one group per recipe creator and click a recipe.
+1. In the Profile Browser, open a group whose name starts with **NRLR** (there is one group per recipe creator) and click a recipe. The camera packs and the Adobe pack use the same groups and names.
 2. Set its strength with the **Amount** slider under the profile name: 100% gives the colors of the original recipe, 30–50% gives a subtle result, up to 200% strengthens it.
 3. Edit as usual. Exposure, white balance, curves and every other slider keep working. The profile contains the recipe's color and tone only; its sharpening, mid-range sharpening and clarity are not included.
 
@@ -24,5 +24,6 @@ If the profiles do not show up for a photo, the pack does not match the camera t
 ### Good to know
 
 - Banding can still appear in smooth skies and bokeh, especially at high Amount. Please report cases at https://github.com/b-z/Nikon-Recipes-to-LR-Profiles/issues
+- If you install a camera pack and the Adobe pack together, photos from that camera can see both versions of a recipe under the same name. Lightroom has no setting that hides the Adobe version for one camera; install only the packs you need.
 - `manifest.json` lists every profile with its creator and scores.
 - Recipes belong to their creators, who are credited in each profile. Original NP3 files are not included. The profiles are MIT-licensed with the attribution notes in PROFILE_LICENSE.md.
