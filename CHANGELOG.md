@@ -4,6 +4,9 @@ Notable changes to the released profiles and tools. Profile releases are on the 
 
 ## Unreleased
 
+### Documentation
+- The README, the install guide inside every release ZIP and the website now say that the profiles also work in Lightroom on iPad and phones. The mobile app cannot import profiles itself: import them in desktop Lightroom (formerly Lightroom CC) with sync on, and they sync to the mobile app signed in to the same Adobe ID.
+
 ### Website
 - **By tag** in the list menu groups recipes by their color-analysis tags (high contrast, warm, shadows green · highlights yellow, …), largest groups first; split toning, toned, selective-color and lighter/darker tags have one subgroup per combination. Search also matches tags.
 - The tone chart shows a reference gray scale above the recipe's grays.

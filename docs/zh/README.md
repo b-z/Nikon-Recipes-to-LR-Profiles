@@ -8,7 +8,7 @@
 
 [尼康云创](https://imagingcloud.nikon.com/)（Nikon Imaging Cloud）汇集了许多专业摄影师创作的色彩配方。不过，这些配方只作用于相机直出的 JPEG，不会改变 RAW 图像。如果你需要处理 RAW 文件，想在后期用上这些配方，就只能使用尼康官方的 NX Studio，而这与很多摄影师的工作流并不兼容。
 
-本项目在 **Lightroom 和 Photoshop Camera Raw** 中复刻了这些配方。在「配置文件」里选择配方，用「数量」滑块调整强度（0–200%）即可；曝光、白平衡、曲线等调整依然照常可用。云创配方除了颜色，还包含锐化、清晰度等设置；我们只复刻其中的色彩和影调（[详见下文](#配置文件包含什么)）。当前版本包含 **278 款配方**，经实测，大部分都能很好地还原原版配方的色彩。
+本项目在 **Lightroom Classic、Lightroom（桌面版和移动版）和 Photoshop Camera Raw** 中复刻了这些配方。在「配置文件」里选择配方，用「数量」滑块调整强度（0–200%）即可；曝光、白平衡、曲线等调整依然照常可用。云创配方除了颜色，还包含锐化、清晰度等设置；我们只复刻其中的色彩和影调（[详见下文](#配置文件包含什么)）。当前版本包含 **278 款配方**，经实测，大部分都能很好地还原原版配方的色彩。
 
 [![KG200P1 在四张测试照片上的效果。上排：NX Studio；下排：Lightroom 中使用转换后的配置文件。](../images/kg200p1-comparison.jpg)](https://nikon-recipes-to-lr-profiles.pages.dev/#KG200P1)
 
@@ -23,7 +23,7 @@
 ## 安装
 
 1. 从[最新 Release](https://github.com/b-z/Nikon-Recipes-to-LR-Profiles/releases/latest) 下载与你相机对应的压缩包并解压：有「相机 Flexible Color」的尼康机身选 `…-z8`、`-z9`、`-zf`、`-z6iii`、`-z5ii`、`-z50ii` 或 `-zr`，其他相机选 `…-adobe`。
-2. 在 Lightroom 或 Camera Raw 的配置文件浏览器中选择「导入配置文件」，选中 `.xmp` 文件。如果没有出现，重启 Lightroom。
+2. 在 Lightroom 或 Camera Raw 的配置文件浏览器中选择「导入配置文件」，选中 `.xmp` 文件。如果没有出现，重启 Lightroom。iPad 和手机上的 Lightroom 不能自己导入配置文件：请在桌面版 Lightroom（原 Lightroom CC，不是 Lightroom Classic）中用 **文件 › 导入配置文件和预设** 导入，并开启同步，移动版登录同一个 Adobe ID 后就能使用。
 3. 打开名称以 **NRLR Y9**（机型版）或 **NRLR Y8**（Adobe 通用版）开头的分组，选择配方并调整强度（「数量」滑块）；100% 为原版配方色彩；30–50% 效果较温和。
 
 各机型的压缩包以「相机 Flexible Color」为基础，最接近 NX Studio；Adobe 通用版以 Adobe Standard 为基础，适用于任何相机。各机型压缩包的色彩表都在该机型上测量。详见[安装说明](INSTALL.md)。
