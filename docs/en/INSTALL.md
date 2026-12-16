@@ -7,8 +7,9 @@ Lightroom and Camera Raw profiles for 278 Nikon Imaging Cloud recipes. Compare t
 1. Unzip this archive.
 2. Open the Profile Browser and import the `.xmp` files in `profiles/`:
    - Lightroom Classic: Develop module, Basic panel, click the four-square icon next to **Profile**, then **+** › **Import Profiles**.
-   - Lightroom: **File › Import Profiles & Presets**.
+   - Lightroom (desktop, formerly Lightroom CC): **File › Import Profiles & Presets**.
    - Camera Raw: Edit panel, Profile Browser, then the **…** menu › **Import Profiles & Presets**.
+   - Lightroom on iPad or phone: the mobile app cannot import profiles itself. Import them in desktop Lightroom as above (not Lightroom Classic) and make sure sync is on. Once the mobile app is signed in to the same Adobe ID, the profiles sync to it.
 3. Restart Lightroom if the profiles do not appear. No installer or separate DCP file is needed.
 
 ### Use

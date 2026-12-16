@@ -11,7 +11,7 @@
 
 [Nikon Imaging Cloud](https://imagingcloud.nikon.com/) offers color recipes created by professional photographers. A recipe only changes the JPEGs your camera records; the RAW file stays as it is. If you edit RAW files, the only official way to use a recipe is Nikon's NX Studio, which does not fit the workflow of many photographers.
 
-This project recreates the recipes in **Lightroom and Photoshop Camera Raw**. Choose a recipe in the Profile Browser and set its strength with the **Amount** slider (0–200%). Exposure, white balance, curves and every other adjustment keep working as usual. Besides color, a recipe also sets sharpening and clarity; the profiles recreate only its color and tone ([details](#what-a-profile-includes)). The current release contains **278 recipes**, and in our tests most of them reproduce the colors of the original closely.
+This project recreates the recipes in **Lightroom Classic, Lightroom (desktop and mobile) and Photoshop Camera Raw**. Choose a recipe in the Profile Browser and set its strength with the **Amount** slider (0–200%). Exposure, white balance, curves and every other adjustment keep working as usual. Besides color, a recipe also sets sharpening and clarity; the profiles recreate only its color and tone ([details](#what-a-profile-includes)). The current release contains **278 recipes**, and in our tests most of them reproduce the colors of the original closely.
 
 [![KG200P1 on four test photographs. Top row: NX Studio. Bottom row: Lightroom with the converted profile.](docs/images/kg200p1-comparison.jpg)](https://nikon-recipes-to-lr-profiles.pages.dev/#KG200P1)
 
@@ -26,7 +26,7 @@ This project recreates the recipes in **Lightroom and Photoshop Camera Raw**. Ch
 ## Install
 
 1. Download the ZIP for your camera from the [latest release](https://github.com/b-z/Nikon-Recipes-to-LR-Profiles/releases/latest) and unzip it: `…-z8`, `-z9`, `-zf`, `-z6iii`, `-z5ii`, `-z50ii` or `-zr` for Nikon bodies with Camera Flexible Color, `…-adobe` for any other camera. If you only want a few recipes, download them one by one from the [gallery](https://nikon-recipes-to-lr-profiles.pages.dev/) instead.
-2. In Lightroom or Camera Raw, open the Profile Browser, choose **Import Profiles** and select the `.xmp` files. Restart Lightroom if they do not appear.
+2. In Lightroom or Camera Raw, open the Profile Browser, choose **Import Profiles** and select the `.xmp` files. Restart Lightroom if they do not appear. Lightroom on iPad and phones cannot import profiles itself: import them in desktop Lightroom (formerly Lightroom CC, not Lightroom Classic) with **File › Import Profiles & Presets** and keep sync on, and they appear in the mobile app signed in to the same Adobe ID.
 3. Open a group whose name starts with **NRLR Y9** (camera packs) or **NRLR Y8** (Adobe pack), pick a recipe and adjust its strength with **Amount**: 100% gives the colors of the original recipe; 30–50% gives a subtle result.
 
 The camera packs are built on Camera Flexible Color and come closest to NX Studio; the Adobe pack is built on Adobe Standard and works with any camera. Each camera pack has color tables measured on that camera. More in [INSTALL](docs/en/INSTALL.md).
